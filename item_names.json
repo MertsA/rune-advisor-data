@@ -1629,6 +1629,10 @@
 "name": "Pantaloons",
 "config": "TRAIL_PANTALOONS"
 },
+"10440": {
+"name": "Saradomin crozier",
+"config": ""
+},
 "10448": {
 "name": "Guthix cloak",
 "config": "TRAIL_GUTHIX_CLOAK"
@@ -2561,6 +2565,10 @@
 "name": "Incandescent energy",
 "config": "DIV_ENERGY12"
 },
+"29543": {
+"name": "Dragon throwing axe",
+"config": ""
+},
 "29544": {
 "name": "Off-hand dragon throwing axe",
 "config": ""
@@ -2652,6 +2660,10 @@
 "31312": {
 "name": "Elder energy",
 "config": "EDIV_ENERGY85"
+},
+"31371": {
+"name": "Black pearl",
+"config": ""
 },
 "31427": {
 "name": "Crystal motherlode shard",
@@ -4632,6 +4644,14 @@
 "55446": {
 "name": "Deathdealer boots",
 "config": "NECRO_UNDERWORLD_POWER_FEET_T70"
+},
+"55448": {
+"name": "Augmented Deathdealer robe top (tier 70) charged",
+"config": ""
+},
+"55449": {
+"name": "Augmented Deathdealer robe bottom (tier 70) charged",
+"config": ""
 },
 "55540": {
 "name": "Death guard",
