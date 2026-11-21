@@ -1,0 +1,1013 @@
+{
+ "source": "RuneScape Wiki, Bucket:Infobox_familiar (CC BY-NC-SA 3.0)",
+ "familiars": {
+  "Abyssal demon": {
+   "pouch": "Binding contract (abyssal demon)",
+   "level": 85,
+   "points": 100,
+   "minutes": 64
+  },
+  "Abyssal lurker": {
+   "pouch": "Abyssal lurker pouch",
+   "level": 62,
+   "points": 70,
+   "minutes": 48
+  },
+  "Abyssal parasite": {
+   "pouch": "Abyssal parasite pouch",
+   "level": 54,
+   "points": 60,
+   "minutes": 32
+  },
+  "Abyssal titan": {
+   "pouch": "Abyssal titan pouch",
+   "level": 93,
+   "points": 100,
+   "minutes": 48
+  },
+  "Adamant minotaur": {
+   "pouch": "Adamant minotaur pouch",
+   "level": 76,
+   "points": 90,
+   "minutes": 64
+  },
+  "Adept bloodrager": {
+   "pouch": "Adept bloodrager pouch",
+   "level": 81,
+   "points": 90,
+   "minutes": 64
+  },
+  "Adept deathslinger": {
+   "pouch": "Adept deathslinger pouch",
+   "level": 82,
+   "points": 90,
+   "minutes": 64
+  },
+  "Adept hoardstalker": {
+   "pouch": "Adept hoardstalker pouch",
+   "level": 85,
+   "points": 90,
+   "minutes": 64
+  },
+  "Adept skinweaver": {
+   "pouch": "Adept skinweaver pouch",
+   "level": 89,
+   "points": 90,
+   "minutes": 64
+  },
+  "Adept stormbringer": {
+   "pouch": "Adept stormbringer pouch",
+   "level": 83,
+   "points": 90,
+   "minutes": 64
+  },
+  "Adept worldbearer": {
+   "pouch": "Adept worldbearer pouch",
+   "level": 87,
+   "points": 90,
+   "minutes": 64
+  },
+  "Albino rat": {
+   "pouch": "Albino rat pouch",
+   "level": 23,
+   "points": 30,
+   "minutes": 16
+  },
+  "Arctic bear": {
+   "pouch": "Arctic bear pouch",
+   "level": 71,
+   "points": 80,
+   "minutes": 32
+  },
+  "Barker toad": {
+   "pouch": "Barker toad pouch",
+   "level": 66,
+   "points": 70,
+   "minutes": 32
+  },
+  "Beaver": {
+   "pouch": "Beaver pouch",
+   "level": 33,
+   "points": 40,
+   "minutes": 32
+  },
+  "Bloated leech": {
+   "pouch": "Bloated leech pouch",
+   "level": 49,
+   "points": 50,
+   "minutes": 32
+  },
+  "Blood nihil": {
+   "pouch": "Blood nihil pouch",
+   "level": 87,
+   "points": 100,
+   "minutes": 96
+  },
+  "Blood reaver": {
+   "pouch": "Binding contract (blood reaver)",
+   "level": 73,
+   "points": 100,
+   "minutes": 64
+  },
+  "Brah bloodrager": {
+   "pouch": "Brah bloodrager pouch",
+   "level": 51,
+   "points": 60,
+   "minutes": 64
+  },
+  "Brah deathslinger": {
+   "pouch": "Brah deathslinger pouch",
+   "level": 52,
+   "points": 60,
+   "minutes": 64
+  },
+  "Brah hoardstalker": {
+   "pouch": "Brah hoardstalker pouch",
+   "level": 55,
+   "points": 60,
+   "minutes": 64
+  },
+  "Brah skinweaver": {
+   "pouch": "Brah skinweaver pouch",
+   "level": 59,
+   "points": 60,
+   "minutes": 64
+  },
+  "Brah stormbringer": {
+   "pouch": "Brah stormbringer pouch",
+   "level": 53,
+   "points": 60,
+   "minutes": 64
+  },
+  "Brah worldbearer": {
+   "pouch": "Brah worldbearer pouch",
+   "level": 57,
+   "points": 60,
+   "minutes": 64
+  },
+  "Brave bloodrager": {
+   "pouch": "Brave bloodrager pouch",
+   "level": 41,
+   "points": 50,
+   "minutes": 64
+  },
+  "Brave deathslinger": {
+   "pouch": "Brave deathslinger pouch",
+   "level": 42,
+   "points": 50,
+   "minutes": 64
+  },
+  "Brave hoardstalker": {
+   "pouch": "Brave hoardstalker pouch",
+   "level": 45,
+   "points": 50,
+   "minutes": 64
+  },
+  "Brave skinweaver": {
+   "pouch": "Brave skinweaver pouch",
+   "level": 49,
+   "points": 50,
+   "minutes": 64
+  },
+  "Brave stormbringer": {
+   "pouch": "Brave stormbringer pouch",
+   "level": 43,
+   "points": 50,
+   "minutes": 64
+  },
+  "Brave worldbearer": {
+   "pouch": "Brave worldbearer pouch",
+   "level": 47,
+   "points": 50,
+   "minutes": 64
+  },
+  "Bronze minotaur": {
+   "pouch": "Bronze minotaur pouch",
+   "level": 36,
+   "points": 90,
+   "minutes": 32
+  },
+  "Bull ant": {
+   "pouch": "Bull ant pouch",
+   "level": 40,
+   "points": 50,
+   "minutes": 32
+  },
+  "Bunyip": {
+   "pouch": "Bunyip pouch",
+   "level": 68,
+   "points": 70,
+   "minutes": 48
+  },
+  "Clay familiar (class 1)": {
+   "pouch": "Sacred clay pouch (class 1)",
+   "level": 1,
+   "points": 10,
+   "minutes": 32
+  },
+  "Clay familiar (class 2)": {
+   "pouch": "Sacred clay pouch (class 2)",
+   "level": 20,
+   "points": 30,
+   "minutes": 32
+  },
+  "Clay familiar (class 3)": {
+   "pouch": "Sacred clay pouch (class 3)",
+   "level": 40,
+   "points": 50,
+   "minutes": 32
+  },
+  "Clay familiar (class 4)": {
+   "pouch": "Sacred clay pouch (class 4)",
+   "level": 60,
+   "points": 70,
+   "minutes": 32
+  },
+  "Clay familiar (class 5)": {
+   "pouch": "Sacred clay pouch (class 5)",
+   "level": 80,
+   "points": 90,
+   "minutes": 32
+  },
+  "Compost mound": {
+   "pouch": "Compost mound pouch",
+   "level": 28,
+   "points": 60,
+   "minutes": 32
+  },
+  "Cub bloodrager": {
+   "pouch": "Cub bloodrager pouch",
+   "level": 1,
+   "points": 10,
+   "minutes": 64
+  },
+  "Cub deathslinger": {
+   "pouch": "Cub deathslinger pouch",
+   "level": 2,
+   "points": 10,
+   "minutes": 64
+  },
+  "Cub hoardstalker": {
+   "pouch": "Cub hoardstalker pouch",
+   "level": 5,
+   "points": 10,
+   "minutes": 64
+  },
+  "Cub skinweaver": {
+   "pouch": "Cub skinweaver pouch",
+   "level": 9,
+   "points": 10,
+   "minutes": 64
+  },
+  "Cub stormbringer": {
+   "pouch": "Cub stormbringer pouch",
+   "level": 3,
+   "points": 10,
+   "minutes": 64
+  },
+  "Cub worldbearer": {
+   "pouch": "Cub worldbearer pouch",
+   "level": 7,
+   "points": 10,
+   "minutes": 64
+  },
+  "Desert wyrm": {
+   "pouch": "Desert wyrm pouch",
+   "level": 18,
+   "points": 10,
+   "minutes": 16
+  },
+  "Dreadfowl": {
+   "pouch": "Dreadfowl pouch",
+   "level": 4,
+   "points": 10,
+   "minutes": 16
+  },
+  "Evil turnip": {
+   "pouch": "Evil turnip pouch",
+   "level": 42,
+   "points": 50,
+   "minutes": 32
+  },
+  "Fire titan": {
+   "pouch": "Fire titan pouch",
+   "level": 79,
+   "points": 90,
+   "minutes": 64
+  },
+  "Forge regent": {
+   "pouch": "Forge regent pouch",
+   "level": 76,
+   "points": 80,
+   "minutes": 48
+  },
+  "Fruit bat": {
+   "pouch": "Fruit bat pouch",
+   "level": 69,
+   "points": 70,
+   "minutes": 48
+  },
+  "Gargoyle": {
+   "pouch": "Binding contract (gargoyle)",
+   "level": 75,
+   "points": 100,
+   "minutes": 64
+  },
+  "Geyser titan": {
+   "pouch": "Geyser titan pouch",
+   "level": 89,
+   "points": 90,
+   "minutes": 64
+  },
+  "Ghast": {
+   "pouch": "Ghast pouch",
+   "level": 87,
+   "points": 10,
+   "minutes": 64
+  },
+  "Giant chinchompa": {
+   "pouch": "Giant chinchompa pouch",
+   "level": 29,
+   "points": 10,
+   "minutes": 32
+  },
+  "Giant ent": {
+   "pouch": "Giant ent pouch",
+   "level": 78,
+   "points": 80,
+   "minutes": 48
+  },
+  "Granite crab": {
+   "pouch": "Granite crab pouch",
+   "level": 16,
+   "points": 20,
+   "minutes": 16
+  },
+  "Granite lobster": {
+   "pouch": "Granite lobster pouch",
+   "level": 74,
+   "points": 80,
+   "minutes": 48
+  },
+  "Hellhound": {
+   "pouch": "Binding contract (hellhound)",
+   "level": 45,
+   "points": 100,
+   "minutes": 64
+  },
+  "Holy scarab": {
+   "pouch": "Holy scarab pouch",
+   "level": 80,
+   "points": 80,
+   "minutes": 64
+  },
+  "Honey badger": {
+   "pouch": "Honey badger pouch",
+   "level": 32,
+   "points": 40,
+   "minutes": 32
+  },
+  "Hydra": {
+   "pouch": "Hydra pouch",
+   "level": 80,
+   "points": 90,
+   "minutes": 48
+  },
+  "Ibis": {
+   "pouch": "Ibis pouch",
+   "level": 56,
+   "points": 60,
+   "minutes": 32
+  },
+  "Ice nihil": {
+   "pouch": "Ice nihil pouch",
+   "level": 87,
+   "points": 100,
+   "minutes": 96
+  },
+  "Ice titan": {
+   "pouch": "Ice titan pouch",
+   "level": 79,
+   "points": 90,
+   "minutes": 64
+  },
+  "Iron minotaur": {
+   "pouch": "Iron minotaur pouch",
+   "level": 46,
+   "points": 90,
+   "minutes": 32
+  },
+  "Iron titan": {
+   "pouch": "Iron titan pouch",
+   "level": 95,
+   "points": 100,
+   "minutes": 64
+  },
+  "Jackalope": {
+   "pouch": "Jackalope pouch",
+   "level": 30,
+   "points": 40,
+   "minutes": 16
+  },
+  "Kal'gerion demon": {
+   "pouch": "Binding contract (kal'gerion demon)",
+   "level": 90,
+   "points": 100,
+   "minutes": 64
+  },
+  "Karam. overlord": {
+   "pouch": "Karam. overlord pouch",
+   "level": 58,
+   "points": 60,
+   "minutes": 48
+  },
+  "Keen bloodrager": {
+   "pouch": "Keen bloodrager pouch",
+   "level": 31,
+   "points": 40,
+   "minutes": 64
+  },
+  "Keen deathslinger": {
+   "pouch": "Keen deathslinger pouch",
+   "level": 32,
+   "points": 40,
+   "minutes": 64
+  },
+  "Keen hoardstalker": {
+   "pouch": "Keen hoardstalker pouch",
+   "level": 35,
+   "points": 40,
+   "minutes": 64
+  },
+  "Keen skinweaver": {
+   "pouch": "Keen skinweaver pouch",
+   "level": 39,
+   "points": 40,
+   "minutes": 64
+  },
+  "Keen stormbringer": {
+   "pouch": "Keen stormbringer pouch",
+   "level": 33,
+   "points": 40,
+   "minutes": 64
+  },
+  "Keen worldbearer": {
+   "pouch": "Keen worldbearer pouch",
+   "level": 37,
+   "points": 40,
+   "minutes": 64
+  },
+  "Lava titan": {
+   "pouch": "Lava titan pouch",
+   "level": 83,
+   "points": 90,
+   "minutes": 64
+  },
+  "Lesser demon brawler": {
+   "pouch": "Brawler demon pouch",
+   "level": 82,
+   "points": 80,
+   "minutes": 32
+  },
+  "Lesser demon deacon": {
+   "pouch": "Deacon demon pouch",
+   "level": 82,
+   "points": 80,
+   "minutes": 32
+  },
+  "Lesser demon executioner": {
+   "pouch": "Executioner demon pouch",
+   "level": 82,
+   "points": 80,
+   "minutes": 32
+  },
+  "Light creature": {
+   "pouch": "Light creature pouch",
+   "level": 88,
+   "points": 100,
+   "minutes": 64
+  },
+  "Little bloodrager": {
+   "pouch": "Little bloodrager pouch",
+   "level": 11,
+   "points": 20,
+   "minutes": 64
+  },
+  "Little deathslinger": {
+   "pouch": "Little deathslinger pouch",
+   "level": 12,
+   "points": 20,
+   "minutes": 64
+  },
+  "Little hoardstalker": {
+   "pouch": "Little hoardstalker pouch",
+   "level": 15,
+   "points": 20,
+   "minutes": 64
+  },
+  "Little skinweaver": {
+   "pouch": "Little skinweaver pouch",
+   "level": 19,
+   "points": 20,
+   "minutes": 64
+  },
+  "Little stormbringer": {
+   "pouch": "Little stormbringer pouch",
+   "level": 13,
+   "points": 20,
+   "minutes": 64
+  },
+  "Little worldbearer": {
+   "pouch": "Little worldbearer pouch",
+   "level": 17,
+   "points": 20,
+   "minutes": 64
+  },
+  "Macaw": {
+   "pouch": "Macaw pouch",
+   "level": 41,
+   "points": 50,
+   "minutes": 32
+  },
+  "Magpie": {
+   "pouch": "Magpie pouch",
+   "level": 47,
+   "points": 50,
+   "minutes": 32
+  },
+  "Meerkats": {
+   "pouch": "Meerkats pouch",
+   "level": 4,
+   "points": 10,
+   "minutes": 48
+  },
+  "Mithril minotaur": {
+   "pouch": "Mithril minotaur pouch",
+   "level": 66,
+   "points": 90,
+   "minutes": 64
+  },
+  "Moss titan": {
+   "pouch": "Moss titan pouch",
+   "level": 79,
+   "points": 90,
+   "minutes": 64
+  },
+  "Naabe bloodrager": {
+   "pouch": "Naabe bloodrager pouch",
+   "level": 61,
+   "points": 70,
+   "minutes": 64
+  },
+  "Naabe deathslinger": {
+   "pouch": "Naabe deathslinger pouch",
+   "level": 62,
+   "points": 70,
+   "minutes": 64
+  },
+  "Naabe hoardstalker": {
+   "pouch": "Naabe hoardstalker pouch",
+   "level": 65,
+   "points": 70,
+   "minutes": 64
+  },
+  "Naabe skinweaver": {
+   "pouch": "Naabe skinweaver pouch",
+   "level": 69,
+   "points": 70,
+   "minutes": 64
+  },
+  "Naabe stormbringer": {
+   "pouch": "Naabe stormbringer pouch",
+   "level": 63,
+   "points": 70,
+   "minutes": 64
+  },
+  "Naabe worldbearer": {
+   "pouch": "Naabe worldbearer pouch",
+   "level": 67,
+   "points": 70,
+   "minutes": 64
+  },
+  "Na\u00efve bloodrager": {
+   "pouch": "Na\u00efve bloodrager pouch",
+   "level": 21,
+   "points": 30,
+   "minutes": 64
+  },
+  "Na\u00efve deathslinger": {
+   "pouch": "Na\u00efve deathslinger pouch",
+   "level": 22,
+   "points": 30,
+   "minutes": 64
+  },
+  "Na\u00efve hoardstalker": {
+   "pouch": "Na\u00efve hoardstalker pouch",
+   "level": 25,
+   "points": 30,
+   "minutes": 64
+  },
+  "Na\u00efve skinweaver": {
+   "pouch": "Na\u00efve skinweaver pouch",
+   "level": 29,
+   "points": 30,
+   "minutes": 64
+  },
+  "Na\u00efve stormbringer": {
+   "pouch": "Na\u00efve stormbringer pouch",
+   "level": 23,
+   "points": 30,
+   "minutes": 64
+  },
+  "Na\u00efve worldbearer": {
+   "pouch": "Na\u00efve worldbearer pouch",
+   "level": 27,
+   "points": 30,
+   "minutes": 64
+  },
+  "Nightmare muspah": {
+   "pouch": "Nightmare muspah pouch",
+   "level": 81,
+   "points": 100,
+   "minutes": 64
+  },
+  "Obsidian golem": {
+   "pouch": "Obsidian golem pouch",
+   "level": 73,
+   "points": 80,
+   "minutes": 64
+  },
+  "Pack mammoth": {
+   "pouch": "Pack mammoth pouch",
+   "level": 99,
+   "points": 100,
+   "minutes": 64
+  },
+  "Pack yak": {
+   "pouch": "Pack yak pouch",
+   "level": 96,
+   "points": 100,
+   "minutes": 64
+  },
+  "Phoenix": {
+   "pouch": "Phoenix pouch",
+   "level": 72,
+   "points": 80,
+   "minutes": 32
+  },
+  "Praying mantis": {
+   "pouch": "Praying mantis pouch",
+   "level": 75,
+   "points": 80,
+   "minutes": 64
+  },
+  "Pyrelord": {
+   "pouch": "Pyrelord pouch",
+   "level": 46,
+   "points": 50,
+   "minutes": 32
+  },
+  "Ravenous locust": {
+   "pouch": "Ravenous locust pouch",
+   "level": 70,
+   "points": 40,
+   "minutes": 32
+  },
+  "Reborn phoenix": {
+   "pouch": "Reborn phoenix pouch",
+   "level": 84,
+   "points": 80,
+   "minutes": 32
+  },
+  "Ripper Demon": {
+   "pouch": "Binding contract (ripper demon)",
+   "level": 96,
+   "points": 100,
+   "minutes": 64
+  },
+  "Rune minotaur": {
+   "pouch": "Rune minotaur pouch",
+   "level": 86,
+   "points": 90,
+   "minutes": 144
+  },
+  "Sachem bloodrager": {
+   "pouch": "Sachem bloodrager pouch",
+   "level": 91,
+   "points": 100,
+   "minutes": 64
+  },
+  "Sachem deathslinger": {
+   "pouch": "Sachem deathslinger pouch",
+   "level": 92,
+   "points": 100,
+   "minutes": 64
+  },
+  "Sachem hoardstalker": {
+   "pouch": "Sachem hoardstalker pouch",
+   "level": 95,
+   "points": 100,
+   "minutes": 64
+  },
+  "Sachem skinweaver": {
+   "pouch": "Sachem skinweaver pouch",
+   "level": 99,
+   "points": 100,
+   "minutes": 64
+  },
+  "Sachem stormbringer": {
+   "pouch": "Sachem stormbringer pouch",
+   "level": 93,
+   "points": 100,
+   "minutes": 64
+  },
+  "Sachem worldbearer": {
+   "pouch": "Sachem worldbearer pouch",
+   "level": 97,
+   "points": 100,
+   "minutes": 64
+  },
+  "Shadow nihil": {
+   "pouch": "Shadow nihil pouch",
+   "level": 87,
+   "points": 100,
+   "minutes": 96
+  },
+  "Smoke devil": {
+   "pouch": "Smoke devil pouch",
+   "level": 61,
+   "points": 70,
+   "minutes": 48
+  },
+  "Smoke nihil": {
+   "pouch": "Smoke nihil pouch",
+   "level": 87,
+   "points": 100,
+   "minutes": 96
+  },
+  "Spirit Tz-Kih": {
+   "pouch": "Spirit tz-kih pouch",
+   "level": 22,
+   "points": 30,
+   "minutes": 16
+  },
+  "Spirit cobra": {
+   "pouch": "Spirit cobra pouch",
+   "level": 63,
+   "points": 70,
+   "minutes": 64
+  },
+  "Spirit cockatrice": {
+   "pouch": "Spirit cockatrice pouch",
+   "level": 43,
+   "points": 50,
+   "minutes": 32
+  },
+  "Spirit coraxatrice": {
+   "pouch": "Spirit coraxatrice pouch",
+   "level": 43,
+   "points": 50,
+   "minutes": 32
+  },
+  "Spirit dagannoth": {
+   "pouch": "Spirit dagannoth pouch",
+   "level": 83,
+   "points": 90,
+   "minutes": 64
+  },
+  "Spirit graahk": {
+   "pouch": "Spirit graahk pouch",
+   "level": 57,
+   "points": 60,
+   "minutes": 48
+  },
+  "Spirit guthatrice": {
+   "pouch": "Spirit guthatrice pouch",
+   "level": 43,
+   "points": 50,
+   "minutes": 32
+  },
+  "Spirit jelly": {
+   "pouch": "Spirit jelly pouch",
+   "level": 55,
+   "points": 60,
+   "minutes": 48
+  },
+  "Spirit kalphite": {
+   "pouch": "Spirit kalphite pouch",
+   "level": 25,
+   "points": 30,
+   "minutes": 16
+  },
+  "Spirit kyatt": {
+   "pouch": "Spirit kyatt pouch",
+   "level": 57,
+   "points": 60,
+   "minutes": 48
+  },
+  "Spirit larupia": {
+   "pouch": "Spirit larupia pouch",
+   "level": 57,
+   "points": 60,
+   "minutes": 48
+  },
+  "Spirit mosquito": {
+   "pouch": "Spirit mosquito pouch",
+   "level": 17,
+   "points": 40,
+   "minutes": 16
+  },
+  "Spirit pack pig": {
+   "pouch": "Pack pig pouch",
+   "level": 14,
+   "points": 20,
+   "minutes": 16
+  },
+  "Spirit pengatrice": {
+   "pouch": "Spirit pengatrice pouch",
+   "level": 43,
+   "points": 50,
+   "minutes": 32
+  },
+  "Spirit prayer pig": {
+   "pouch": "Prayer pig pouch",
+   "level": 14,
+   "points": 20,
+   "minutes": 16
+  },
+  "Spirit saratrice": {
+   "pouch": "Spirit saratrice pouch",
+   "level": 43,
+   "points": 50,
+   "minutes": 32
+  },
+  "Spirit scorpion": {
+   "pouch": "Spirit scorpion pouch",
+   "level": 19,
+   "points": 20,
+   "minutes": 16
+  },
+  "Spirit spider": {
+   "pouch": "Spirit spider pouch",
+   "level": 10,
+   "points": 20,
+   "minutes": 16
+  },
+  "Spirit terrorbird": {
+   "pouch": "Spirit terrorbird pouch",
+   "level": 52,
+   "points": 60,
+   "minutes": 32
+  },
+  "Spirit vulatrice": {
+   "pouch": "Spirit vulatrice pouch",
+   "level": 43,
+   "points": 50,
+   "minutes": 32
+  },
+  "Spirit war pig": {
+   "pouch": "War pig pouch",
+   "level": 14,
+   "points": 20,
+   "minutes": 16
+  },
+  "Spirit wolf": {
+   "pouch": "Spirit wolf pouch",
+   "level": 1,
+   "points": 10,
+   "minutes": 16
+  },
+  "Spirit zamatrice": {
+   "pouch": "Spirit zamatrice pouch",
+   "level": 43,
+   "points": 50,
+   "minutes": 32
+  },
+  "Steel minotaur": {
+   "pouch": "Steel minotaur pouch",
+   "level": 56,
+   "points": 90,
+   "minutes": 48
+  },
+  "Steel titan": {
+   "pouch": "Steel titan pouch",
+   "level": 99,
+   "points": 100,
+   "minutes": 64
+  },
+  "Stranger plant": {
+   "pouch": "Stranger plant pouch",
+   "level": 64,
+   "points": 70,
+   "minutes": 48
+  },
+  "Swamp titan": {
+   "pouch": "Swamp titan pouch",
+   "level": 85,
+   "points": 90,
+   "minutes": 64
+  },
+  "Talon beast": {
+   "pouch": "Talon beast pouch",
+   "level": 77,
+   "points": 80,
+   "minutes": 48
+  },
+  "Thorny snail": {
+   "pouch": "Thorny snail pouch",
+   "level": 13,
+   "points": 20,
+   "minutes": 16
+  },
+  "Unicorn stallion": {
+   "pouch": "Unicorn stallion pouch",
+   "level": 88,
+   "points": 90,
+   "minutes": 64
+  },
+  "Vampyre bat": {
+   "pouch": "Vampyre bat pouch",
+   "level": 31,
+   "points": 40,
+   "minutes": 32
+  },
+  "Void ravager": {
+   "pouch": "Void ravager pouch",
+   "level": 34,
+   "points": 40,
+   "minutes": 32
+  },
+  "Void shifter": {
+   "pouch": "Void shifter pouch",
+   "level": 34,
+   "points": 40,
+   "minutes": 32
+  },
+  "Void spinner": {
+   "pouch": "Void spinner pouch",
+   "level": 34,
+   "points": 40,
+   "minutes": 32
+  },
+  "Void torcher": {
+   "pouch": "Void torcher pouch",
+   "level": 34,
+   "points": 40,
+   "minutes": 32
+  },
+  "War tortoise": {
+   "pouch": "War tortoise pouch",
+   "level": 67,
+   "points": 70,
+   "minutes": 48
+  },
+  "Waterfiend": {
+   "pouch": "Binding contract (waterfiend)",
+   "level": 50,
+   "points": 100,
+   "minutes": 64
+  },
+  "Wise bloodrager": {
+   "pouch": "Wise bloodrager pouch",
+   "level": 71,
+   "points": 80,
+   "minutes": 64
+  },
+  "Wise deathslinger": {
+   "pouch": "Wise deathslinger pouch",
+   "level": 72,
+   "points": 80,
+   "minutes": 64
+  },
+  "Wise hoardstalker": {
+   "pouch": "Wise hoardstalker pouch",
+   "level": 75,
+   "points": 80,
+   "minutes": 64
+  },
+  "Wise skinweaver": {
+   "pouch": "Wise skinweaver pouch",
+   "level": 79,
+   "points": 80,
+   "minutes": 64
+  },
+  "Wise stormbringer": {
+   "pouch": "Wise stormbringer pouch",
+   "level": 73,
+   "points": 80,
+   "minutes": 64
+  },
+  "Wise worldbearer": {
+   "pouch": "Wise worldbearer pouch",
+   "level": 77,
+   "points": 80,
+   "minutes": 64
+  },
+  "Wolpertinger": {
+   "pouch": "Wolpertinger pouch",
+   "level": 92,
+   "points": 100,
+   "minutes": 64
+  }
+ }
+}
