@@ -45,6 +45,10 @@
 "name": "Prayer potion (1)",
 "config": "_1DOSEPRAYERRESTORE"
 },
+"145": {
+"name": "Super attack (3)",
+"config": ""
+},
 "147": {
 "name": "Super attack (2)",
 "config": ""
@@ -80,6 +84,10 @@
 "175": {
 "name": "Antipoison (3)",
 "config": "_3DOSEANTIPOISON"
+},
+"199": {
+"name": "Grimy guam",
+"config": ""
 },
 "201": {
 "name": "Grimy marrentill",
@@ -281,6 +289,26 @@
 "name": "Tin ore",
 "config": ""
 },
+"444": {
+"name": "Gold ore",
+"config": ""
+},
+"447": {
+"name": "Mithril ore",
+"config": ""
+},
+"449": {
+"name": "Adamantite ore",
+"config": ""
+},
+"451": {
+"name": "Runite ore",
+"config": ""
+},
+"453": {
+"name": "Coal",
+"config": ""
+},
 "526": {
 "name": "Bones",
 "config": "BONES"
@@ -448,6 +476,10 @@
 "1399": {
 "name": "Earth battlestaff",
 "config": "EARTH_BATTLESTAFF"
+},
+"1403": {
+"name": "Mystic water staff",
+"config": ""
 },
 "1436": {
 "name": "Rune essence",
@@ -693,9 +725,41 @@
 "name": "Cooked meat",
 "config": ""
 },
+"2150": {
+"name": "Swamp toad",
+"config": ""
+},
+"2162": {
+"name": "King worm",
+"config": ""
+},
+"2349": {
+"name": "Bronze bar",
+"config": ""
+},
 "2353": {
 "name": "Steel bar",
 "config": "STEEL_BAR"
+},
+"2355": {
+"name": "Silver bar",
+"config": ""
+},
+"2357": {
+"name": "Gold bar",
+"config": ""
+},
+"2359": {
+"name": "Mithril bar",
+"config": ""
+},
+"2361": {
+"name": "Adamant bar",
+"config": ""
+},
+"2363": {
+"name": "Rune bar",
+"config": ""
 },
 "2398": {
 "name": "Cave nightshade",
@@ -989,6 +1053,10 @@
 "name": "Bolt rack",
 "config": "BARROWS_KARIL_AMMO"
 },
+"4812": {
+"name": "Zogre bones",
+"config": ""
+},
 "4824": {
 "name": "Rune nails",
 "config": "NAILS_RUNE"
@@ -996,6 +1064,10 @@
 "4827": {
 "name": "Ogre composite bow",
 "config": "ZOGRE_BOW"
+},
+"4830": {
+"name": "Fayrg bones",
+"config": ""
 },
 "5075": {
 "name": "Bird's nest (empty)",
@@ -1585,6 +1657,10 @@
 "name": "Box trap",
 "config": "HUNTING_BOX_TRAP"
 },
+"10010": {
+"name": "Butterfly net",
+"config": ""
+},
 "10034": {
 "name": "Red chinchompa",
 "config": "CHINCHOMPA_BIG_CAPTURED"
@@ -1616,6 +1692,10 @@
 "10310": {
 "name": "Black helm (h3)",
 "config": "TRAIL_HERALDIC_HELM_3_BLACK"
+},
+"10327": {
+"name": "White firelighter",
+"config": ""
 },
 "10366": {
 "name": "Amulet of magic (t)",
@@ -1948,6 +2028,10 @@
 "18788": {
 "name": "Climbing boots",
 "config": "DEATH_CLIMBINGBOOTS_QUEST"
+},
+"18832": {
+"name": "Frost dragon bones",
+"config": ""
 },
 "19152": {
 "name": "Saradomin arrows",
@@ -2353,6 +2437,10 @@
 "name": "Weapon poison+ (2)",
 "config": "_2DOSEWEAPONPOISONPLUS"
 },
+"25499": {
+"name": "Weapon poison+ (1)",
+"config": ""
+},
 "25501": {
 "name": "Weapon poison++ (4)",
 "config": "_4DOSEWEAPONPOISONPLUSPLUS"
@@ -2368,6 +2456,10 @@
 "25929": {
 "name": "Rune 2h crossbow",
 "config": "RUNE_2H_XBOW"
+},
+"25978": {
+"name": "Ganodermic gloves",
+"config": ""
 },
 "26313": {
 "name": "Rocktail soup",
@@ -2473,6 +2565,10 @@
 "name": "Prickly pear seed",
 "config": "PRICKLY_PEAR_SEED"
 },
+"28260": {
+"name": "Fly trap seed",
+"config": ""
+},
 "28261": {
 "name": "Sunchoke seed",
 "config": "SUNCHOKE_SEED"
@@ -2564,6 +2660,10 @@
 "29324": {
 "name": "Incandescent energy",
 "config": "DIV_ENERGY12"
+},
+"29522": {
+"name": "Imcando pickaxe",
+"config": ""
 },
 "29543": {
 "name": "Dragon throwing axe",
@@ -2676,6 +2776,22 @@
 "31525": {
 "name": "Honourable kyzaj",
 "config": "TMF_KYZAJ_70_HONOURED"
+},
+"31814": {
+"name": "Exoskeleton headband inventory",
+"config": ""
+},
+"31816": {
+"name": "Exoskeleton torso inventory",
+"config": ""
+},
+"31818": {
+"name": "Exoskeleton legs inventory",
+"config": ""
+},
+"31820": {
+"name": "Exoskeleton bracers inventory",
+"config": ""
 },
 "31846": {
 "name": "Grim gem",
@@ -2877,9 +2993,17 @@
 "name": "Super prayer renewal potion (3)",
 "config": "_3DOSECOMBOPRAYERRENEW"
 },
+"33184": {
+"name": "Super prayer renewal potion (5)",
+"config": ""
+},
 "33186": {
 "name": "Super prayer renewal potion (6)",
 "config": "_6DOSECOMBOPRAYERRENEW"
+},
+"33202": {
+"name": "Supreme overload potion (2)",
+"config": ""
 },
 "33206": {
 "name": "Supreme overload potion (4)",
@@ -2928,6 +3052,26 @@
 "34191": {
 "name": "Mask of Sliske, Light",
 "config": "SLISKE2_MASK_LIGHT"
+},
+"34215": {
+"name": "Fury shark head",
+"config": ""
+},
+"34216": {
+"name": "Fury shark body",
+"config": ""
+},
+"34217": {
+"name": "Fury shark legs",
+"config": ""
+},
+"34218": {
+"name": "Fury shark hands",
+"config": ""
+},
+"34219": {
+"name": "Fury shark feet",
+"config": ""
 },
 "34235": {
 "name": "Wild arrow",
@@ -3120,6 +3264,10 @@
 "37355": {
 "name": "Desert camouflage legs",
 "config": "TRH90_DESERT_LEGS"
+},
+"37357": {
+"name": "Desert camouflage feet",
+"config": ""
 },
 "37361": {
 "name": "Master camouflage hands",
@@ -3765,6 +3913,50 @@
 "name": "Metamorphic geode",
 "config": "MINING_GEODE_RARE"
 },
+"44820": {
+"name": "Luminite",
+"config": ""
+},
+"44822": {
+"name": "Orichalcite ore",
+"config": ""
+},
+"44824": {
+"name": "Drakolith",
+"config": ""
+},
+"44826": {
+"name": "Necrite ore",
+"config": ""
+},
+"44828": {
+"name": "Phasmatite",
+"config": ""
+},
+"44830": {
+"name": "Light animica",
+"config": ""
+},
+"44832": {
+"name": "Dark animica",
+"config": ""
+},
+"44838": {
+"name": "Orikalkum bar",
+"config": ""
+},
+"44840": {
+"name": "Necronium bar",
+"config": ""
+},
+"44842": {
+"name": "Bane bar",
+"config": ""
+},
+"45991": {
+"name": "Glorious bar",
+"config": ""
+},
 "47069": {
 "name": "Smithing autoheater",
 "config": "SMITHING_COAL_HEAT_CONSUMER"
@@ -3820,6 +4012,10 @@
 "47300": {
 "name": "Medium blunt rune salvage",
 "config": "BLUNT_SALVAGE_RUNE_MEDIUM"
+},
+"47302": {
+"name": "Large blunt rune salvage",
+"config": ""
 },
 "47304": {
 "name": "Huge blunt rune salvage",
@@ -3908,6 +4104,14 @@
 "48115": {
 "name": "Totem of Crystal middle",
 "config": "DINO_TOTEM_ELVES_PIECE_2"
+},
+"48116": {
+"name": "Totem of Crystal base",
+"config": ""
+},
+"48118": {
+"name": "Totem of the Abyss top",
+"config": ""
 },
 "48120": {
 "name": "Totem of the Abyss base",
@@ -4369,6 +4573,10 @@
 "name": "Manuscript of Wen",
 "config": "EGWD_WEN_BOOK_PAGE"
 },
+"51869": {
+"name": "Tiny bladed orikalkum salvage",
+"config": ""
+},
 "51888": {
 "name": "Funerary urn of blood (damaged)",
 "config": "ARCH_RESTORATION_FUNERARY_URN_OF_BLOOD_DAMAGED"
@@ -4380,6 +4588,10 @@
 "52018": {
 "name": "Glacor remnants",
 "config": "EGWD_WEN_BOSS_SHARD"
+},
+"52169": {
+"name": "Dwarf multicannon",
+"config": ""
 },
 "52317": {
 "name": "Calcified fungus",
@@ -4797,6 +5009,54 @@
 "name": "Primal ore box",
 "config": "MINING_OREBOX_PRIMAL"
 },
+"57174": {
+"name": "Primal stone spirit",
+"config": ""
+},
+"57175": {
+"name": "Novite ore",
+"config": ""
+},
+"57177": {
+"name": "Bathus ore",
+"config": ""
+},
+"57179": {
+"name": "Marmaros ore",
+"config": ""
+},
+"57181": {
+"name": "Kratonium ore",
+"config": ""
+},
+"57183": {
+"name": "Fractite ore",
+"config": ""
+},
+"57185": {
+"name": "Zephyrium ore",
+"config": ""
+},
+"57187": {
+"name": "Argonite ore",
+"config": ""
+},
+"57189": {
+"name": "Katagon ore",
+"config": ""
+},
+"57191": {
+"name": "Gorgonite ore",
+"config": ""
+},
+"57193": {
+"name": "Promethium ore",
+"config": ""
+},
+"57435": {
+"name": "Primal bar",
+"config": ""
+},
 "57527": {
 "name": "Amulet of Offerings",
 "config": "ELIDINIS_BOSS_OFFERINGS_AMULET"
@@ -4837,9 +5097,33 @@
 "name": "Honeycomb shards",
 "config": "EASTER_HUB_HONEYCOMB_SHARD"
 },
+"58976": {
+"name": "Starbloom flower seed",
+"config": ""
+},
+"59000": {
+"name": "Starbloom thread",
+"config": ""
+},
+"59001": {
+"name": "Starbloom cloth",
+"config": ""
+},
+"59207": {
+"name": "Platinum ore",
+"config": ""
+},
 "59759": {
 "name": "Meteorite dust",
 "config": "METEORITE_DUST"
+},
+"59764": {
+"name": "Magical meteorite chunk",
+"config": ""
+},
+"60296": {
+"name": "Havensilver bar",
+"config": ""
 },
 "60298": {
 "name": "Havensilver greatsword",
