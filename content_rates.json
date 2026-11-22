@@ -636,6 +636,120 @@
    "consumes": {
     "Juju hunter potion (3)": 2
    }
+  },
+  {
+   "level_max": 54,
+   "xp_per_hour_high": null,
+   "boosted": false,
+   "bought_supplies": false,
+   "solo": true,
+   "regular_training": true,
+   "low_high_meaning": "single",
+   "suspicious": false,
+   "skill": "Fishing",
+   "method": "Wendlewick fish farm (lobster pool)",
+   "level_min": 45,
+   "xp_per_hour_low": 66000,
+   "afk": false,
+   "figure": "typical",
+   "requirements": "Level 25 Farming. Trader Woes. The swordfish, shark and giant crayfish pools are repaired once with Construction 50/70/80 (assumed done).",
+   "yields": {
+    "Raw lobster": 600.0
+   },
+   "consumes": {
+    "Raw tuna": 120.0
+   },
+   "derivation": "The Fish farm page's xp an hour with lobster pool (66,000; the shark and crayfish figures say 'needs confirmation'): 5,500 xp a run (50 lobster at 110 xp, the maximum yield net of restocking) = 12.0 runs an hour. Each pool eats 10 lower-tier fish a run: tuna for the lobster pool (the page's ironman advice, Managing Miscellania), lobsters from the catch for the rest.",
+   "source": "https://runescape.wiki/w/Fish_farm",
+   "quote": "derived",
+   "activity": "Wendlewick fish farm"
+  },
+  {
+   "level_max": 78,
+   "xp_per_hour_high": null,
+   "boosted": false,
+   "bought_supplies": false,
+   "solo": true,
+   "regular_training": true,
+   "low_high_meaning": "single",
+   "suspicious": false,
+   "skill": "Fishing",
+   "method": "Wendlewick fish farm (lobster and swordfish pools)",
+   "level_min": 55,
+   "xp_per_hour_low": 110000,
+   "afk": false,
+   "figure": "typical",
+   "requirements": "Level 25 Farming. Trader Woes. The swordfish, shark and giant crayfish pools are repaired once with Construction 50/70/80 (assumed done).",
+   "yields": {
+    "Raw lobster": 369.7,
+    "Raw swordfish": 369.7
+   },
+   "consumes": {
+    "Raw tuna": 92.4
+   },
+   "derivation": "The Fish farm page's xp an hour with lobster and swordfish pools (110,000; the shark and crayfish figures say 'needs confirmation'): 11,900 xp a run (50 lobster at 110 xp, 40 swordfish at 160 xp, the maximum yield net of restocking) = 9.2 runs an hour. Each pool eats 10 lower-tier fish a run: tuna for the lobster pool (the page's ironman advice, Managing Miscellania), lobsters from the catch for the rest.",
+   "source": "https://runescape.wiki/w/Fish_farm",
+   "quote": "derived",
+   "activity": "Wendlewick fish farm"
+  },
+  {
+   "level_max": 83,
+   "xp_per_hour_high": null,
+   "boosted": false,
+   "bought_supplies": false,
+   "solo": true,
+   "regular_training": true,
+   "low_high_meaning": "single",
+   "suspicious": false,
+   "skill": "Fishing",
+   "method": "Wendlewick fish farm (lobster, swordfish and shark pools)",
+   "level_min": 79,
+   "xp_per_hour_low": 200000,
+   "afk": false,
+   "figure": "typical",
+   "requirements": "Level 25 Farming. Trader Woes. The swordfish, shark and giant crayfish pools are repaired once with Construction 50/70/80 (assumed done).",
+   "yields": {
+    "Raw lobster": 259.7,
+    "Raw swordfish": 346.3,
+    "Raw shark": 277.1
+   },
+   "consumes": {
+    "Raw tuna": 86.6
+   },
+   "derivation": "The Fish farm page's xp an hour with lobster, swordfish and shark pools (200,000; the shark and crayfish figures say 'needs confirmation'): 23,100 xp a run (50 lobster at 110 xp, 40 swordfish at 160 xp, 32 shark at 350 xp, the maximum yield net of restocking) = 8.7 runs an hour. Each pool eats 10 lower-tier fish a run: tuna for the lobster pool (the page's ironman advice, Managing Miscellania), lobsters from the catch for the rest.",
+   "source": "https://runescape.wiki/w/Fish_farm",
+   "quote": "derived",
+   "activity": "Wendlewick fish farm"
+  },
+  {
+   "level_max": null,
+   "xp_per_hour_high": null,
+   "boosted": false,
+   "bought_supplies": false,
+   "solo": true,
+   "regular_training": true,
+   "low_high_meaning": "single",
+   "suspicious": false,
+   "skill": "Fishing",
+   "method": "Wendlewick fish farm (all four pools)",
+   "level_min": 84,
+   "xp_per_hour_low": 250000,
+   "afk": false,
+   "figure": "typical",
+   "requirements": "Level 25 Farming. Trader Woes. The swordfish, shark and giant crayfish pools are repaired once with Construction 50/70/80 (assumed done).",
+   "yields": {
+    "Raw lobster": 135.5,
+    "Raw swordfish": 271.0,
+    "Raw shark": 216.8,
+    "Raw giant crayfish": 203.3
+   },
+   "consumes": {
+    "Raw tuna": 67.8
+   },
+   "derivation": "The Fish farm page's xp an hour with all four pools (250,000; the shark and crayfish figures say 'needs confirmation'): 36,900 xp a run (50 lobster at 110 xp, 40 swordfish at 160 xp, 32 shark at 350 xp, 30 giant crayfish at 460 xp, the maximum yield net of restocking) = 6.8 runs an hour. Each pool eats 10 lower-tier fish a run: tuna for the lobster pool (the page's ironman advice, Managing Miscellania), lobsters from the catch for the rest.",
+   "source": "https://runescape.wiki/w/Fish_farm",
+   "quote": "derived",
+   "activity": "Wendlewick fish farm"
   }
  ]
 }
