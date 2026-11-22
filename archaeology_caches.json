@@ -1,0 +1,548 @@
+{
+ "source": "RuneScape Wiki, Bucket:Infobox_excavation_hotspot (CC BY-NC-SA 3.0)",
+ "dig_site_soils": {
+  "Daemonheim Dig Site": "Volcanic ash",
+  "Everlight Dig Site": "Saltwater mud",
+  "Infernal Source Dig Site": "Fiery brimstone",
+  "Kharid-et Dig Site": "Ancient gravel",
+  "Moonrise Dig Site": "Mossy peat",
+  "Orthen Dig Site": "Volcanic ash",
+  "Senntisten Dig Site": "Ancient gravel",
+  "Stormguard Citadel Dig Site": "Aerated sediment",
+  "Warforge Dig Site": "Earthen clay"
+ },
+ "caches": [
+  {
+   "cache": "Material cache (Third Age iron)",
+   "level": 5,
+   "material": "Third Age iron",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (Zarosian insignia)",
+   "level": 5,
+   "material": "Zarosian insignia",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (Zarosian insignia) at Kharid-et Dig Site",
+   "level": 5,
+   "material": "Zarosian insignia",
+   "dig_site": "Kharid-et Dig Site",
+   "soil": "Ancient gravel"
+  },
+  {
+   "cache": "Material cache (imperial steel)",
+   "level": 12,
+   "material": "Imperial steel",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (imperial steel) at Kharid-et Dig Site",
+   "level": 12,
+   "material": "Imperial steel",
+   "dig_site": "Kharid-et Dig Site",
+   "soil": "Ancient gravel"
+  },
+  {
+   "cache": "Material cache (samite silk)",
+   "level": 12,
+   "material": "Samite silk",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (samite silk) at Kharid-et Dig Site",
+   "level": 12,
+   "material": "Samite silk",
+   "dig_site": "Kharid-et Dig Site",
+   "soil": "Ancient gravel"
+  },
+  {
+   "cache": "Material cache (white oak)",
+   "level": 17,
+   "material": "White oak",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (goldrune)",
+   "level": 20,
+   "material": "Goldrune",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (orthenglass)",
+   "level": 20,
+   "material": "Orthenglass",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (cadmium red)",
+   "level": 24,
+   "material": "Cadmium red",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (cadmium red) at Infernal Source Dig Site",
+   "level": 24,
+   "material": "Cadmium red",
+   "dig_site": "Infernal Source Dig Site",
+   "soil": "Fiery brimstone"
+  },
+  {
+   "cache": "Material cache (vellum)",
+   "level": 24,
+   "material": "Vellum",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (Tyrian purple)",
+   "level": 25,
+   "material": "Tyrian purple",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (Tyrian purple) at Kharid-et Dig Site",
+   "level": 25,
+   "material": "Tyrian purple",
+   "dig_site": "Kharid-et Dig Site",
+   "soil": "Ancient gravel"
+  },
+  {
+   "cache": "Material cache (ancient vis)",
+   "level": 25,
+   "material": "Ancient vis",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (ancient vis) at Kharid-et Dig Site",
+   "level": 25,
+   "material": "Ancient vis",
+   "dig_site": "Kharid-et Dig Site",
+   "soil": "Ancient gravel"
+  },
+  {
+   "cache": "Material cache (chaotic brimstone) at Daemonheim Dig Site",
+   "level": 29,
+   "material": "Chaotic brimstone",
+   "dig_site": "Daemonheim Dig Site",
+   "soil": "Volcanic ash"
+  },
+  {
+   "cache": "Material cache (chaotic brimstone) at Infernal Source Dig Site",
+   "level": 29,
+   "material": "Chaotic brimstone",
+   "dig_site": "Infernal Source Dig Site",
+   "soil": "Fiery brimstone"
+  },
+  {
+   "cache": "Material cache (demonhide)",
+   "level": 29,
+   "material": "Demonhide",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (demonhide) at Infernal Source Dig Site",
+   "level": 29,
+   "material": "Demonhide",
+   "dig_site": "Infernal Source Dig Site",
+   "soil": "Fiery brimstone"
+  },
+  {
+   "cache": "Material cache (leather scraps)",
+   "level": 29,
+   "material": "Leather scraps",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (Eye of Dagon) at Daemonheim Dig Site",
+   "level": 36,
+   "material": "Eye of Dagon",
+   "dig_site": "Daemonheim Dig Site",
+   "soil": "Volcanic ash"
+  },
+  {
+   "cache": "Material cache (Eye of Dagon) at Infernal Source Dig Site",
+   "level": 36,
+   "material": "Eye of Dagon",
+   "dig_site": "Infernal Source Dig Site",
+   "soil": "Fiery brimstone"
+  },
+  {
+   "cache": "Material cache (hellfire metal)",
+   "level": 36,
+   "material": "Hellfire metal",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (hellfire metal) at Infernal Source Dig Site",
+   "level": 36,
+   "material": "Hellfire metal",
+   "dig_site": "Infernal Source Dig Site",
+   "soil": "Fiery brimstone"
+  },
+  {
+   "cache": "Material cache (keramos)",
+   "level": 42,
+   "material": "Keramos",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (keramos) at Everlight Dig Site",
+   "level": 42,
+   "material": "Keramos",
+   "dig_site": "Everlight Dig Site",
+   "soil": "Saltwater mud"
+  },
+  {
+   "cache": "Material cache (white marble)",
+   "level": 42,
+   "material": "White marble",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (white marble) at Everlight Dig Site",
+   "level": 42,
+   "material": "White marble",
+   "dig_site": "Everlight Dig Site",
+   "soil": "Saltwater mud"
+  },
+  {
+   "cache": "Material cache (cobalt blue)",
+   "level": 48,
+   "material": "Cobalt blue",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (cobalt blue) at Everlight Dig Site",
+   "level": 48,
+   "material": "Cobalt blue",
+   "dig_site": "Everlight Dig Site",
+   "soil": "Saltwater mud"
+  },
+  {
+   "cache": "Material cache (Everlight silvthril)",
+   "level": 51,
+   "material": "Everlight silvthril",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (Everlight silvthril) at Everlight Dig Site",
+   "level": 51,
+   "material": "Everlight silvthril",
+   "dig_site": "Everlight Dig Site",
+   "soil": "Saltwater mud"
+  },
+  {
+   "cache": "Material cache (Star of Saradomin)",
+   "level": 51,
+   "material": "Star of Saradomin",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (Star of Saradomin) at Everlight Dig Site",
+   "level": 51,
+   "material": "Star of Saradomin",
+   "dig_site": "Everlight Dig Site",
+   "soil": "Saltwater mud"
+  },
+  {
+   "cache": "Material cache (banded limestone) at Moonrise Dig Site",
+   "level": 52,
+   "material": "Banded limestone",
+   "dig_site": "Moonrise Dig Site",
+   "soil": "Mossy peat"
+  },
+  {
+   "cache": "Material cache (ivory)",
+   "level": 52,
+   "material": "Ivory",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (triskelion)",
+   "level": 52,
+   "material": "Triskelion",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (Blood of Orcus)",
+   "level": 58,
+   "material": "Blood of Orcus",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (Blood of Orcus) at Kharid-et Dig Site",
+   "level": 58,
+   "material": "Blood of Orcus",
+   "dig_site": "Kharid-et Dig Site",
+   "soil": "Ancient gravel"
+  },
+  {
+   "cache": "Material cache (soapstone)",
+   "level": 60,
+   "material": "Soapstone",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (burnt umber) at Moonrise Dig Site",
+   "level": 66,
+   "material": "Burnt umber",
+   "dig_site": "Moonrise Dig Site",
+   "soil": "Mossy peat"
+  },
+  {
+   "cache": "Material cache (cashmere)",
+   "level": 66,
+   "material": "Cashmere",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (Stormguard steel)",
+   "level": 70,
+   "material": "Stormguard steel",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (Stormguard steel) at Stormguard Citadel Dig Site",
+   "level": 70,
+   "material": "Stormguard steel",
+   "dig_site": "Stormguard Citadel Dig Site",
+   "soil": "Aerated sediment"
+  },
+  {
+   "cache": "Material cache (Wings of War)",
+   "level": 70,
+   "material": "Wings of War",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (Wings of War) at Stormguard Citadel Dig Site",
+   "level": 70,
+   "material": "Wings of War",
+   "dig_site": "Stormguard Citadel Dig Site",
+   "soil": "Aerated sediment"
+  },
+  {
+   "cache": "Material cache (dragon metal)",
+   "level": 73,
+   "material": "Dragon metal",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (dragon metal) at Orthen Dig Site",
+   "level": 73,
+   "material": "Dragon metal",
+   "dig_site": "Orthen Dig Site",
+   "soil": "Volcanic ash"
+  },
+  {
+   "cache": "Material cache (orgone)",
+   "level": 73,
+   "material": "Orgone",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (orgone) at Orthen Dig Site",
+   "level": 73,
+   "material": "Orgone",
+   "dig_site": "Orthen Dig Site",
+   "soil": "Volcanic ash"
+  },
+  {
+   "cache": "Material cache (Armadylean yellow)",
+   "level": 76,
+   "material": "Armadylean yellow",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (Armadylean yellow) at Stormguard Citadel Dig Site",
+   "level": 76,
+   "material": "Armadylean yellow",
+   "dig_site": "Stormguard Citadel Dig Site",
+   "soil": "Aerated sediment"
+  },
+  {
+   "cache": "Material cache (Mark of the Kyzaj)",
+   "level": 76,
+   "material": "Mark of the Kyzaj",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (Mark of the Kyzaj) at Warforge Dig Site",
+   "level": 76,
+   "material": "Mark of the Kyzaj",
+   "dig_site": "Warforge Dig Site",
+   "soil": "Earthen clay"
+  },
+  {
+   "cache": "Material cache (animal furs)",
+   "level": 76,
+   "material": "Animal furs",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (malachite green)",
+   "level": 76,
+   "material": "Malachite green",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (malachite green) at Warforge Dig Site",
+   "level": 76,
+   "material": "Malachite green",
+   "dig_site": "Warforge Dig Site",
+   "soil": "Earthen clay"
+  },
+  {
+   "cache": "Material cache (vulcanised rubber)",
+   "level": 76,
+   "material": "Vulcanised rubber",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (vulcanised rubber) at Warforge Dig Site",
+   "level": 76,
+   "material": "Vulcanised rubber",
+   "dig_site": "Warforge Dig Site",
+   "soil": "Earthen clay"
+  },
+  {
+   "cache": "Material cache (warforged bronze)",
+   "level": 76,
+   "material": "Warforged bronze",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (warforged bronze) at Warforge Dig Site",
+   "level": 76,
+   "material": "Warforged bronze",
+   "dig_site": "Warforge Dig Site",
+   "soil": "Earthen clay"
+  },
+  {
+   "cache": "Material cache (compass rose)",
+   "level": 77,
+   "material": "Compass rose",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (compass rose) at Orthen Dig Site",
+   "level": 77,
+   "material": "Compass rose",
+   "dig_site": "Orthen Dig Site",
+   "soil": "Volcanic ash"
+  },
+  {
+   "cache": "Material cache (carbon black)",
+   "level": 78,
+   "material": "Carbon black",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (carbon black) at Orthen Dig Site",
+   "level": 78,
+   "material": "Carbon black",
+   "dig_site": "Orthen Dig Site",
+   "soil": "Volcanic ash"
+  },
+  {
+   "cache": "Material cache (felt)",
+   "level": 78,
+   "material": "Felt",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (felt) at Orthen Dig Site",
+   "level": 78,
+   "material": "Felt",
+   "dig_site": "Orthen Dig Site",
+   "soil": "Volcanic ash"
+  },
+  {
+   "cache": "Material cache (fossilised bone)",
+   "level": 81,
+   "material": "Fossilised bone",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (Yu'biusk clay)",
+   "level": 83,
+   "material": "Yu'biusk clay",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (Yu'biusk clay) at Warforge Dig Site",
+   "level": 83,
+   "material": "Yu'biusk clay",
+   "dig_site": "Warforge Dig Site",
+   "soil": "Earthen clay"
+  },
+  {
+   "cache": "Material cache (aetherium alloy)",
+   "level": 85,
+   "material": "Aetherium alloy",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (aetherium alloy) at Stormguard Citadel Dig Site",
+   "level": 85,
+   "material": "Aetherium alloy",
+   "dig_site": "Stormguard Citadel Dig Site",
+   "soil": "Aerated sediment"
+  },
+  {
+   "cache": "Material cache (quintessence)",
+   "level": 91,
+   "material": "Quintessence",
+   "dig_site": null,
+   "soil": null
+  },
+  {
+   "cache": "Material cache (quintessence) at Stormguard Citadel Dig Site",
+   "level": 91,
+   "material": "Quintessence",
+   "dig_site": "Stormguard Citadel Dig Site",
+   "soil": "Aerated sediment"
+  }
+ ]
+}
