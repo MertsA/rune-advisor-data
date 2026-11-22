@@ -2083,7 +2083,9 @@
   "review_note": "2,464,500 xp/h Hunter at lvl 110 looks implausibly high (extrapolated top of scaling)",
   "drop_sources": [
    "Giant chinchompa (Big Game Hunter)"
-  ]
+  ],
+  "actions_per_hour": 20,
+  "actions_note": "21,000 Hunter xp a catch (Giant chinchompa (Big Game Hunter) page) at the quoted 420,000 xp/h"
  },
  {
   "skill": "Hunter",

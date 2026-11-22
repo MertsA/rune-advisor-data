@@ -1,5 +1,5 @@
 {
- "source": "RuneScape Wiki, Remnant energy and Robust glass (CC BY-NC-SA 3.0), Refined components (junk refiner bands); hand-written: conversions the recipe bucket lacks",
+ "source": "RuneScape Wiki, Remnant energy and Robust glass (CC BY-NC-SA 3.0), Refined components (junk refiner bands); hand-written: conversions the recipe bucket lacks; Augmentor (the page's /Recipe template: one per energy, which the recipe bucket lacks)",
  "recipes": [
   {
    "skill": "Divination",
@@ -651,6 +651,650 @@
    "other_skills": [],
    "facility": "Backpack (junk refiner)",
    "conversion": false
+  },
+  {
+   "skill": "Invention",
+   "output": "Augmentor",
+   "output_qty": 1.0,
+   "level": 2,
+   "xp": 495.0,
+   "ticks": 5.0,
+   "materials": [
+    [
+     "Ancestral energy",
+     100.0
+    ],
+    [
+     "Base parts",
+     45.0
+    ],
+    [
+     "Flexible parts",
+     45.0
+    ],
+    [
+     "Tensile parts",
+     45.0
+    ],
+    [
+     "Enhancing components",
+     8.0
+    ],
+    [
+     "Powerful components",
+     7.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [
+    [
+     "Divination",
+     80
+    ]
+   ],
+   "facility": "Inventor's workbench",
+   "boostable": [
+    "Invention"
+   ]
+  },
+  {
+   "skill": "Invention",
+   "output": "Augmentor",
+   "output_qty": 1.0,
+   "level": 2,
+   "xp": 495.0,
+   "ticks": 5.0,
+   "materials": [
+    [
+     "Incandescent energy",
+     225.0
+    ],
+    [
+     "Base parts",
+     45.0
+    ],
+    [
+     "Flexible parts",
+     45.0
+    ],
+    [
+     "Tensile parts",
+     45.0
+    ],
+    [
+     "Enhancing components",
+     8.0
+    ],
+    [
+     "Powerful components",
+     7.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [
+    [
+     "Divination",
+     80
+    ]
+   ],
+   "facility": "Inventor's workbench",
+   "boostable": [
+    "Invention"
+   ]
+  },
+  {
+   "skill": "Invention",
+   "output": "Augmentor",
+   "output_qty": 1.0,
+   "level": 2,
+   "xp": 495.0,
+   "ticks": 5.0,
+   "materials": [
+    [
+     "Luminous energy",
+     350.0
+    ],
+    [
+     "Base parts",
+     45.0
+    ],
+    [
+     "Flexible parts",
+     45.0
+    ],
+    [
+     "Tensile parts",
+     45.0
+    ],
+    [
+     "Enhancing components",
+     8.0
+    ],
+    [
+     "Powerful components",
+     7.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [
+    [
+     "Divination",
+     80
+    ]
+   ],
+   "facility": "Inventor's workbench",
+   "boostable": [
+    "Invention"
+   ]
+  },
+  {
+   "skill": "Invention",
+   "output": "Augmentor",
+   "output_qty": 1.0,
+   "level": 2,
+   "xp": 495.0,
+   "ticks": 5.0,
+   "materials": [
+    [
+     "Radiant energy",
+     400.0
+    ],
+    [
+     "Base parts",
+     45.0
+    ],
+    [
+     "Flexible parts",
+     45.0
+    ],
+    [
+     "Tensile parts",
+     45.0
+    ],
+    [
+     "Enhancing components",
+     8.0
+    ],
+    [
+     "Powerful components",
+     7.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [
+    [
+     "Divination",
+     80
+    ]
+   ],
+   "facility": "Inventor's workbench",
+   "boostable": [
+    "Invention"
+   ]
+  },
+  {
+   "skill": "Invention",
+   "output": "Augmentor",
+   "output_qty": 1.0,
+   "level": 2,
+   "xp": 495.0,
+   "ticks": 5.0,
+   "materials": [
+    [
+     "Brilliant energy",
+     450.0
+    ],
+    [
+     "Base parts",
+     45.0
+    ],
+    [
+     "Flexible parts",
+     45.0
+    ],
+    [
+     "Tensile parts",
+     45.0
+    ],
+    [
+     "Enhancing components",
+     8.0
+    ],
+    [
+     "Powerful components",
+     7.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [
+    [
+     "Divination",
+     80
+    ]
+   ],
+   "facility": "Inventor's workbench",
+   "boostable": [
+    "Invention"
+   ]
+  },
+  {
+   "skill": "Invention",
+   "output": "Augmentor",
+   "output_qty": 1.0,
+   "level": 2,
+   "xp": 495.0,
+   "ticks": 5.0,
+   "materials": [
+    [
+     "Elder energy",
+     500.0
+    ],
+    [
+     "Base parts",
+     45.0
+    ],
+    [
+     "Flexible parts",
+     45.0
+    ],
+    [
+     "Tensile parts",
+     45.0
+    ],
+    [
+     "Enhancing components",
+     8.0
+    ],
+    [
+     "Powerful components",
+     7.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [
+    [
+     "Divination",
+     80
+    ]
+   ],
+   "facility": "Inventor's workbench",
+   "boostable": [
+    "Invention"
+   ]
+  },
+  {
+   "skill": "Invention",
+   "output": "Augmentor",
+   "output_qty": 1.0,
+   "level": 2,
+   "xp": 495.0,
+   "ticks": 5.0,
+   "materials": [
+    [
+     "Lustrous energy",
+     550.0
+    ],
+    [
+     "Base parts",
+     45.0
+    ],
+    [
+     "Flexible parts",
+     45.0
+    ],
+    [
+     "Tensile parts",
+     45.0
+    ],
+    [
+     "Enhancing components",
+     8.0
+    ],
+    [
+     "Powerful components",
+     7.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [
+    [
+     "Divination",
+     80
+    ]
+   ],
+   "facility": "Inventor's workbench",
+   "boostable": [
+    "Invention"
+   ]
+  },
+  {
+   "skill": "Invention",
+   "output": "Augmentor",
+   "output_qty": 1.0,
+   "level": 2,
+   "xp": 495.0,
+   "ticks": 5.0,
+   "materials": [
+    [
+     "Vibrant energy",
+     650.0
+    ],
+    [
+     "Base parts",
+     45.0
+    ],
+    [
+     "Flexible parts",
+     45.0
+    ],
+    [
+     "Tensile parts",
+     45.0
+    ],
+    [
+     "Enhancing components",
+     8.0
+    ],
+    [
+     "Powerful components",
+     7.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [
+    [
+     "Divination",
+     80
+    ]
+   ],
+   "facility": "Inventor's workbench",
+   "boostable": [
+    "Invention"
+   ]
+  },
+  {
+   "skill": "Invention",
+   "output": "Augmentor",
+   "output_qty": 1.0,
+   "level": 2,
+   "xp": 495.0,
+   "ticks": 5.0,
+   "materials": [
+    [
+     "Gleaming energy",
+     700.0
+    ],
+    [
+     "Base parts",
+     45.0
+    ],
+    [
+     "Flexible parts",
+     45.0
+    ],
+    [
+     "Tensile parts",
+     45.0
+    ],
+    [
+     "Enhancing components",
+     8.0
+    ],
+    [
+     "Powerful components",
+     7.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [
+    [
+     "Divination",
+     80
+    ]
+   ],
+   "facility": "Inventor's workbench",
+   "boostable": [
+    "Invention"
+   ]
+  },
+  {
+   "skill": "Invention",
+   "output": "Augmentor",
+   "output_qty": 1.0,
+   "level": 2,
+   "xp": 495.0,
+   "ticks": 5.0,
+   "materials": [
+    [
+     "Sparkling energy",
+     800.0
+    ],
+    [
+     "Base parts",
+     45.0
+    ],
+    [
+     "Flexible parts",
+     45.0
+    ],
+    [
+     "Tensile parts",
+     45.0
+    ],
+    [
+     "Enhancing components",
+     8.0
+    ],
+    [
+     "Powerful components",
+     7.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [
+    [
+     "Divination",
+     80
+    ]
+   ],
+   "facility": "Inventor's workbench",
+   "boostable": [
+    "Invention"
+   ]
+  },
+  {
+   "skill": "Invention",
+   "output": "Augmentor",
+   "output_qty": 1.0,
+   "level": 2,
+   "xp": 495.0,
+   "ticks": 5.0,
+   "materials": [
+    [
+     "Glowing energy",
+     850.0
+    ],
+    [
+     "Base parts",
+     45.0
+    ],
+    [
+     "Flexible parts",
+     45.0
+    ],
+    [
+     "Tensile parts",
+     45.0
+    ],
+    [
+     "Enhancing components",
+     8.0
+    ],
+    [
+     "Powerful components",
+     7.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [
+    [
+     "Divination",
+     80
+    ]
+   ],
+   "facility": "Inventor's workbench",
+   "boostable": [
+    "Invention"
+   ]
+  },
+  {
+   "skill": "Invention",
+   "output": "Augmentor",
+   "output_qty": 1.0,
+   "level": 2,
+   "xp": 495.0,
+   "ticks": 5.0,
+   "materials": [
+    [
+     "Bright energy",
+     900.0
+    ],
+    [
+     "Base parts",
+     45.0
+    ],
+    [
+     "Flexible parts",
+     45.0
+    ],
+    [
+     "Tensile parts",
+     45.0
+    ],
+    [
+     "Enhancing components",
+     8.0
+    ],
+    [
+     "Powerful components",
+     7.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [
+    [
+     "Divination",
+     80
+    ]
+   ],
+   "facility": "Inventor's workbench",
+   "boostable": [
+    "Invention"
+   ]
+  },
+  {
+   "skill": "Invention",
+   "output": "Augmentor",
+   "output_qty": 1.0,
+   "level": 2,
+   "xp": 495.0,
+   "ticks": 5.0,
+   "materials": [
+    [
+     "Flickering energy",
+     1000.0
+    ],
+    [
+     "Base parts",
+     45.0
+    ],
+    [
+     "Flexible parts",
+     45.0
+    ],
+    [
+     "Tensile parts",
+     45.0
+    ],
+    [
+     "Enhancing components",
+     8.0
+    ],
+    [
+     "Powerful components",
+     7.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [
+    [
+     "Divination",
+     80
+    ]
+   ],
+   "facility": "Inventor's workbench",
+   "boostable": [
+    "Invention"
+   ]
+  },
+  {
+   "skill": "Invention",
+   "output": "Augmentor",
+   "output_qty": 1.0,
+   "level": 2,
+   "xp": 495.0,
+   "ticks": 5.0,
+   "materials": [
+    [
+     "Pale energy",
+     2000.0
+    ],
+    [
+     "Base parts",
+     45.0
+    ],
+    [
+     "Flexible parts",
+     45.0
+    ],
+    [
+     "Tensile parts",
+     45.0
+    ],
+    [
+     "Enhancing components",
+     8.0
+    ],
+    [
+     "Powerful components",
+     7.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [
+    [
+     "Divination",
+     80
+    ]
+   ],
+   "facility": "Inventor's workbench",
+   "boostable": [
+    "Invention"
+   ]
   }
  ],
  "note": " Sign of the porter, Mechanised chinchompa and Ultracompost rows added 2026-10-30 from their wiki pages."
