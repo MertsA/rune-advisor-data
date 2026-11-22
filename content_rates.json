@@ -649,17 +649,17 @@
    "skill": "Fishing",
    "method": "Wendlewick fish farm (lobster pool)",
    "level_min": 45,
-   "xp_per_hour_low": 66000,
+   "xp_per_hour_low": 100600.0,
    "afk": false,
    "figure": "typical",
    "requirements": "Level 25 Farming. Trader Woes. The swordfish, shark and giant crayfish pools are repaired once with Construction 50/70/80 (assumed done).",
    "yields": {
-    "Raw lobster": 600.0
+    "Raw lobster": 762.3
    },
    "consumes": {
-    "Raw tuna": 120.0
+    "Raw tuna": 152.5
    },
-   "derivation": "The Fish farm page's xp an hour with lobster pool (66,000; the shark and crayfish figures say 'needs confirmation'): 5,500 xp a run (50 lobster at 110 xp, the maximum yield net of restocking) = 12.0 runs an hour. Each pool eats 10 lower-tier fish a run: tuna for the lobster pool (the page's ironman advice, Managing Miscellania), lobsters from the catch for the rest.",
+   "derivation": "A run is a fixed ~2 min active stage plus harvesting and repopulating, ~6 min with all four pools (the user's timing, 2026-11-22), scaled by fish caught two at a time (3.9 s a catch): 30 catches, 3.9 min a run, 15.2 runs an hour. Xp on every fish caught (60 lobster at 110: 6,600 a run; assumed per fish, unconfirmed); the page's own figure is 66,000/h ('needs confirmation' from sharks up). Yield is the catch less the fish put back to repopulate (10/10/8/6) and 10 lobsters a run feeding each higher pool; the lobster pool eats 10 tuna a run (the page's ironman advice: Managing Miscellania). Maya notes tuna and lobster from the start and each other fish after 250 of it are caught (the 'Like Farming Fish in a Pool' achievements), so no bank trips; the first 250 of each (deposit box by the fishing shop) aren't costed.",
    "source": "https://runescape.wiki/w/Fish_farm",
    "quote": "derived",
    "activity": "Wendlewick fish farm"
@@ -676,18 +676,18 @@
    "skill": "Fishing",
    "method": "Wendlewick fish farm (lobster and swordfish pools)",
    "level_min": 55,
-   "xp_per_hour_low": 110000,
+   "xp_per_hour_low": 157900.0,
    "afk": false,
    "figure": "typical",
    "requirements": "Level 25 Farming. Trader Woes. The swordfish, shark and giant crayfish pools are repaired once with Construction 50/70/80 (assumed done).",
    "yields": {
-    "Raw lobster": 369.7,
-    "Raw swordfish": 369.7
+    "Raw lobster": 432.6,
+    "Raw swordfish": 432.6
    },
    "consumes": {
-    "Raw tuna": 92.4
+    "Raw tuna": 108.1
    },
-   "derivation": "The Fish farm page's xp an hour with lobster and swordfish pools (110,000; the shark and crayfish figures say 'needs confirmation'): 11,900 xp a run (50 lobster at 110 xp, 40 swordfish at 160 xp, the maximum yield net of restocking) = 9.2 runs an hour. Each pool eats 10 lower-tier fish a run: tuna for the lobster pool (the page's ironman advice, Managing Miscellania), lobsters from the catch for the rest.",
+   "derivation": "A run is a fixed ~2 min active stage plus harvesting and repopulating, ~6 min with all four pools (the user's timing, 2026-11-22), scaled by fish caught two at a time (3.9 s a catch): 55 catches, 5.5 min a run, 10.8 runs an hour. Xp on every fish caught (60 lobster at 110, 50 swordfish at 160: 14,600 a run; assumed per fish, unconfirmed); the page's own figure is 110,000/h ('needs confirmation' from sharks up). Yield is the catch less the fish put back to repopulate (10/10/8/6) and 10 lobsters a run feeding each higher pool; the lobster pool eats 10 tuna a run (the page's ironman advice: Managing Miscellania). Maya notes tuna and lobster from the start and each other fish after 250 of it are caught (the 'Like Farming Fish in a Pool' achievements), so no bank trips; the first 250 of each (deposit box by the fishing shop) aren't costed.",
    "source": "https://runescape.wiki/w/Fish_farm",
    "quote": "derived",
    "activity": "Wendlewick fish farm"
@@ -704,19 +704,19 @@
    "skill": "Fishing",
    "method": "Wendlewick fish farm (lobster, swordfish and shark pools)",
    "level_min": 79,
-   "xp_per_hour_low": 200000,
+   "xp_per_hour_low": 250900.0,
    "afk": false,
    "figure": "typical",
    "requirements": "Level 25 Farming. Trader Woes. The swordfish, shark and giant crayfish pools are repaired once with Construction 50/70/80 (assumed done).",
    "yields": {
-    "Raw lobster": 259.7,
-    "Raw swordfish": 346.3,
-    "Raw shark": 277.1
+    "Raw lobster": 263.2,
+    "Raw swordfish": 350.9,
+    "Raw shark": 280.8
    },
    "consumes": {
-    "Raw tuna": 86.6
+    "Raw tuna": 87.7
    },
-   "derivation": "The Fish farm page's xp an hour with lobster, swordfish and shark pools (200,000; the shark and crayfish figures say 'needs confirmation'): 23,100 xp a run (50 lobster at 110 xp, 40 swordfish at 160 xp, 32 shark at 350 xp, the maximum yield net of restocking) = 8.7 runs an hour. Each pool eats 10 lower-tier fish a run: tuna for the lobster pool (the page's ironman advice, Managing Miscellania), lobsters from the catch for the rest.",
+   "derivation": "A run is a fixed ~2 min active stage plus harvesting and repopulating, ~6 min with all four pools (the user's timing, 2026-11-22), scaled by fish caught two at a time (3.9 s a catch): 75 catches, 6.8 min a run, 8.8 runs an hour. Xp on every fish caught (60 lobster at 110, 50 swordfish at 160, 40 shark at 350: 28,600 a run; assumed per fish, unconfirmed); the page's own figure is 200,000/h ('needs confirmation' from sharks up). Yield is the catch less the fish put back to repopulate (10/10/8/6) and 10 lobsters a run feeding each higher pool; the lobster pool eats 10 tuna a run (the page's ironman advice: Managing Miscellania). Maya notes tuna and lobster from the start and each other fish after 250 of it are caught (the 'Like Farming Fish in a Pool' achievements), so no bank trips; the first 250 of each (deposit box by the fishing shop) aren't costed.",
    "source": "https://runescape.wiki/w/Fish_farm",
    "quote": "derived",
    "activity": "Wendlewick fish farm"
@@ -733,20 +733,20 @@
    "skill": "Fishing",
    "method": "Wendlewick fish farm (all four pools)",
    "level_min": 84,
-   "xp_per_hour_low": 250000,
+   "xp_per_hour_low": 338700.0,
    "afk": false,
    "figure": "typical",
    "requirements": "Level 25 Farming. Trader Woes. The swordfish, shark and giant crayfish pools are repaired once with Construction 50/70/80 (assumed done).",
    "yields": {
-    "Raw lobster": 135.5,
-    "Raw swordfish": 271.0,
-    "Raw shark": 216.8,
-    "Raw giant crayfish": 203.3
+    "Raw lobster": 150.0,
+    "Raw swordfish": 300.0,
+    "Raw shark": 240.0,
+    "Raw giant crayfish": 225.0
    },
    "consumes": {
-    "Raw tuna": 67.8
+    "Raw tuna": 75.0
    },
-   "derivation": "The Fish farm page's xp an hour with all four pools (250,000; the shark and crayfish figures say 'needs confirmation'): 36,900 xp a run (50 lobster at 110 xp, 40 swordfish at 160 xp, 32 shark at 350 xp, 30 giant crayfish at 460 xp, the maximum yield net of restocking) = 6.8 runs an hour. Each pool eats 10 lower-tier fish a run: tuna for the lobster pool (the page's ironman advice, Managing Miscellania), lobsters from the catch for the rest.",
+   "derivation": "A run is a fixed ~2 min active stage plus harvesting and repopulating, ~6 min with all four pools (the user's timing, 2026-11-22), scaled by fish caught two at a time (3.9 s a catch): 93 catches, 8.0 min a run, 7.5 runs an hour. Xp on every fish caught (60 lobster at 110, 50 swordfish at 160, 40 shark at 350, 36 giant crayfish at 460: 45,160 a run; assumed per fish, unconfirmed); the page's own figure is 250,000/h ('needs confirmation' from sharks up). Yield is the catch less the fish put back to repopulate (10/10/8/6) and 10 lobsters a run feeding each higher pool; the lobster pool eats 10 tuna a run (the page's ironman advice: Managing Miscellania). Maya notes tuna and lobster from the start and each other fish after 250 of it are caught (the 'Like Farming Fish in a Pool' achievements), so no bank trips; the first 250 of each (deposit box by the fishing shop) aren't costed.",
    "source": "https://runescape.wiki/w/Fish_farm",
    "quote": "derived",
    "activity": "Wendlewick fish farm"
