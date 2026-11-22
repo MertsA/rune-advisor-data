@@ -1,0 +1,1583 @@
+{
+ "source": "RuneScape Wiki, Bucket:Infobox_artefact and collection pages (CC BY-NC-SA 3.0)",
+ "artefact_chronotes": {
+  "'Animate Dead' spell scroll": 942.0,
+  "'Consensus ad Idem' painting": 638.0,
+  "'Da Boss Man' sculpture": 1204.0,
+  "'Disorder' painting": 272.0,
+  "'Exsanguinate' spell scroll": 704.0,
+  "'Forged in War' sculpture": 844.0,
+  "'Friendship bracelet'": 706.0,
+  "'Frying pan'": 392.0,
+  "'Hallowed Be the Everlight' painting": 910.0,
+  "'Incite Fear' spell scroll": 508.0,
+  "'Lust' metal sculpture": 578.0,
+  "'Nosorog!' sculpture": 776.0,
+  "'Pandemonium' tapestry": 724.0,
+  "'Possession' metal sculpture": 894.0,
+  "'Prima Legio' painting": 1174.0,
+  "'Raksha' idol": 1220.0,
+  "'Smoke Cloud' spell scroll": 844.0,
+  "'Solem in Umbra' painting": 274.0,
+  "'The Enlightened Soul' scroll": 988.0,
+  "'The Eudoxian Elements' tablet": 988.0,
+  "'The Lake of Fire' painting": 578.0,
+  "'The Lord of Light' painting": 910.0,
+  "'The Pride of Padosan' painting": 910.0,
+  "'The Serpent's Fall' carving": 582.0,
+  "'Torment' metal sculpture": 724.0,
+  "Amphora": 744.0,
+  "Ancient globe": 1174.0,
+  "Ancient magic tablet": 942.0,
+  "Ancient timepiece": 416.0,
+  "Animal doll": 580.0,
+  "Apex cap": 540.0,
+  "Avian song-egg player": 628.0,
+  "Aviansie dreamcoat": 666.0,
+  "Backstrap loom": 580.0,
+  "Battle plans": 1174.0,
+  "Beastkeeper helm": 776.0,
+  "Blackfire lance": 878.0,
+  "Bloodletting dagger": 722.0,
+  "Bloodwine": 668.0,
+  "Branding iron": 412.0,
+  "Bronze Dominion medal": 572.0,
+  "Castle gatestone": 622.0,
+  "Centurion's dress sword": 0.0,
+  "Centurion's seal": 0.0,
+  "Ceremonial dragonkin device": 602.0,
+  "Ceremonial dragonkin tablet": 733.0,
+  "Ceremonial mace": 624.0,
+  "Ceremonial plume": 666.0,
+  "Ceremonial unicorn ornament": 418.0,
+  "Ceremonial unicorn saddle": 418.0,
+  "Chaos Elemental trophy": 1004.0,
+  "Chaos star": 584.0,
+  "Chuluu stone": 1174.0,
+  "Comfort gatestone": 942.0,
+  "Crest of Dagon": 272.0,
+  "Curse tablet": 540.0,
+  "Damaged soul beacon (base)": 0.0,
+  "Damaged soul beacon (core)": 0.0,
+  "Dayguard shield": 778.0,
+  "Death mask": 828.0,
+  "Decorative amphora": 560.0,
+  "Decorative vase": 606.0,
+  "Dominarian device": 686.0,
+  "Dominion discus": 556.0,
+  "Dominion javelin": 556.0,
+  "Dominion pelte shield": 556.0,
+  "Dominion torch": 572.0,
+  "Dorgeshuun spear": 844.0,
+  "Doru spear": 1158.0,
+  "Dragon burner": 862.0,
+  "Dragon scalpel": 860.0,
+  "Dragonkin calendar": 828.0,
+  "Dragonkin device": 450.0,
+  "Dragonkin staff": 828.0,
+  "Dragonkin tablet": 450.0,
+  "Drogokishuun hook sword": 1004.0,
+  "Ekeleshuun blinder mask": 628.0,
+  "Engraved ring of kinship": 622.0,
+  "Everlight harp": 466.0,
+  "Everlight trumpet": 466.0,
+  "Everlight violin": 466.0,
+  "Excavator portal mine": 644.0,
+  "Exploratory totem": 644.0,
+  "Fang of Kayazu": 722.0,
+  "Fishing trident": 686.0,
+  "Flat cap": 1020.0,
+  "Folded-arm figurine (female)": 490.0,
+  "Folded-arm figurine (male)": 490.0,
+  "Funerary urn of blood": 580.0,
+  "Funerary urn of ice": 560.0,
+  "Funerary urn of miasma": 582.0,
+  "Funerary urn of shadow": 540.0,
+  "Funerary urn of smoke": 558.0,
+  "Garagorshuun anchor": 810.0,
+  "Gladiator helmet": 580.0,
+  "Gladiator sword": 580.0,
+  "Gold dish": 1220.0,
+  "Golden projection 'needle'": 878.0,
+  "Golden scarab (Beneath Scabaras' Sands)": 0.0,
+  "Golem heart": 826.0,
+  "Golem instruction": 826.0,
+  "Greater demon mask": 282.0,
+  "Halak's cube": 942.0,
+  "Hallowed lantern": 392.0,
+  "Hand of the Ancients": 558.0,
+  "Hawkeye lens multi-vision scope": 688.0,
+  "Hellfire haladie": 826.0,
+  "Hellfire katar": 826.0,
+  "Hellfire zaghnal": 826.0,
+  "High priest crozier": 724.0,
+  "High priest mitre": 724.0,
+  "High priest orb": 724.0,
+  "Hobgoblin mansticker": 1004.0,
+  "Homely totem": 706.0,
+  "Hookah pipe": 250.0,
+  "Horogothgar cooking pot": 1204.0,
+  "Huzamogaarb chaos crown": 894.0,
+  "Idithuun horn ring": 776.0,
+  "Ikovian gerege": 602.0,
+  "Imp mask": 282.0,
+  "Incense burner": 584.0,
+  "Infula robes": 558.0,
+  "Initiate's kaunake": 580.0,
+  "Inquisitor's ceremonial armour": 562.0,
+  "Inquisitor's ceremonial mask": 562.0,
+  "Inquisitor's seal": 562.0,
+  "Ivory sickle": 468.0,
+  "Kal-i-kra chieftain crown": 1112.0,
+  "Kal-i-kra mace": 1112.0,
+  "Kal-i-kra warhorn": 1112.0,
+  "Kantharos cup": 606.0,
+  "Keshik drum": 628.0,
+  "Kilaya": 794.0,
+  "Kontos lance": 1158.0,
+  "Kopis dagger": 844.0,
+  "Larupia trophy": 666.0,
+  "Legatus Maximus figurine": 274.0,
+  "Legatus pendant": 416.0,
+  "Legionary gladius": 220.0,
+  "Legionary square shield": 220.0,
+  "Lesser demon mask": 282.0,
+  "Lingam stone": 958.0,
+  "Lion trophy": 666.0,
+  "Loarnab rod": 560.0,
+  "Lunar calendar": 468.0,
+  "Manacles": 412.0,
+  "Master control": 958.0,
+  "Meditation pipe": 912.0,
+  "Model chariot": 582.0,
+  "Morin khuur": 628.0,
+  "Nakkirian seal": 552.0,
+  "Narogoshuun 'Hob-da-Gob' ball": 628.0,
+  "Necromantic focus": 704.0,
+  "Night owl flight goggles": 1020.0,
+  "Nightguard shield": 878.0,
+  "Ninbaradari mural": 668.0,
+  "Offering bowl": 584.0,
+  "Ogre Kyzaj axe": 666.0,
+  "Opulent wine goblet": 250.0,
+  "Order of Dis robes": 352.0,
+  "Ork cleaver sword": 666.0,
+  "Orthenglass flask": 862.0,
+  "Ourg megahitter": 810.0,
+  "Ourg tower/goblin cower shield": 810.0,
+  "Pasaha": 726.0,
+  "Patera bowl": 606.0,
+  "Peacocking parasol": 666.0,
+  "Personal totem": 912.0,
+  "Plant seed satchel": 646.0,
+  "Pontifex Maximus figurine": 624.0,
+  "Pontifex censer": 666.0,
+  "Pontifex crozier": 666.0,
+  "Pontifex mitre": 666.0,
+  "Pontifex signet ring": 508.0,
+  "Portable phylactery": 942.0,
+  "Portable portal generator": 1066.0,
+  "Praetorian hood": 1096.0,
+  "Praetorian robes": 1096.0,
+  "Praetorian staff": 1096.0,
+  "Primis Elementis standard": 220.0,
+  "Projection attuner": 878.0,
+  "Protective goggles": 860.0,
+  "Prototype godbow": 1050.0,
+  "Prototype godstaff": 1050.0,
+  "Prototype godsword": 1050.0,
+  "Prototype gravimeter": 742.0,
+  "Quintessence counter": 1174.0,
+  "Reagent jar": 668.0,
+  "Rekeshuun war tether": 628.0,
+  "Ritual bell": 726.0,
+  "Ritual dagger": 352.0,
+  "Rod of Asclepius": 744.0,
+  "Royal Game of Ba": 552.0,
+  "Saragorgak star crown": 894.0,
+  "She-wolf trophy": 666.0,
+  "Silver Dominion medal": 572.0,
+  "Singing bowl": 912.0,
+  "Snuff box": 646.0,
+  "Songbird recorder": 742.0,
+  "Soul beacon": 592.0,
+  "Spear of Annihilation": 10730.0,
+  "Spent summoning charm": 706.0,
+  "Spherical astrolabe": 1174.0,
+  "Spiked dog collar": 584.0,
+  "Storage totem": 646.0,
+  "Stormguard gerege": 778.0,
+  "Talon-3 razor wing": 688.0,
+  "Teleportation crystal": 200.0,
+  "Tetracompass (powered)": 0.0,
+  "Tetracompass (unpowered)": 0.0,
+  "Tetracompass piece (dial)": 0.0,
+  "Tetracompass piece (left)": 0.0,
+  "Tetracompass piece (needle)": 0.0,
+  "Tetracompass piece (right)": 0.0,
+  "The Book of Blood": 704.0,
+  "The Book of Ice": 704.0,
+  "The Book of Shadow": 704.0,
+  "The Book of Smoke": 704.0,
+  "Thorobshuun battle standard": 684.0,
+  "Toy glider": 602.0,
+  "Toy war golem": 602.0,
+  "Trishula": 894.0,
+  "Tsutsaroth helm": 1142.0,
+  "Tsutsaroth pauldron": 1142.0,
+  "Tsutsaroth piercing": 894.0,
+  "Tsutsaroth urumi": 1142.0,
+  "Vazara": 794.0,
+  "Venator dagger": 206.0,
+  "Venator light crossbow": 206.0,
+  "Vigorem vial": 844.0,
+  "Virius trophy": 1004.0,
+  "Warped trinket": 1066.0,
+  "Wingsuit v1": 0.0,
+  "Wolf statuette": 468.0,
+  "Xiphos short sword": 844.0,
+  "Xolo hard hat": 1066.0,
+  "Xolo pickaxe": 1066.0,
+  "Xolo shield": 1204.0,
+  "Xolo spear": 1204.0,
+  "Yurkolgokh stink grenade": 684.0,
+  "Zaros effigy": 244.0,
+  "Zarosian ewer": 760.0,
+  "Zarosian stein": 760.0,
+  "Zarosian training dummy": 244.0
+ },
+ "collections": {
+  "Anarchic Abstraction": {
+   "artefacts": [
+    "'Disorder' painting",
+    "'The Lake of Fire' painting",
+    "'Pandemonium' tapestry"
+   ],
+   "bonus_chronotes": 1574.0,
+   "rewards": {},
+   "level": 89,
+   "members": true,
+   "chronotes": 3148.0
+  },
+  "Armadylean I": {
+   "artefacts": [
+    "Ikovian gerege",
+    "Toy glider",
+    "Toy war golem",
+    "Avian song-egg player",
+    "Keshik drum",
+    "Morin khuur",
+    "Aviansie dreamcoat",
+    "Ceremonial plume",
+    "Peacocking parasol"
+   ],
+   "bonus_chronotes": 5688.0,
+   "rewards": {
+    "Torn blueprint fragments (Howl's workshop)": 50.0
+   },
+   "level": 81,
+   "members": true,
+   "chronotes": 11376.0
+  },
+  "Armadylean II": {
+   "artefacts": [
+    "Hawkeye lens multi-vision scope",
+    "Talon-3 razor wing",
+    "Prototype gravimeter",
+    "Songbird recorder",
+    "Dayguard shield",
+    "Stormguard gerege",
+    "Golem heart",
+    "Golem instruction"
+   ],
+   "bonus_chronotes": 6068.0,
+   "rewards": {
+    "Torn blueprint fragments (Howl's workshop)": 75.0
+   },
+   "level": 98,
+   "members": true,
+   "chronotes": 12136.0
+  },
+  "Armadylean III": {
+   "artefacts": [
+    "Blackfire lance",
+    "Nightguard shield",
+    "Flat cap",
+    "Night owl flight goggles",
+    "Prototype godbow",
+    "Prototype godstaff",
+    "Prototype godsword",
+    "Chuluu stone",
+    "Quintessence counter",
+    "Spherical astrolabe"
+   ],
+   "bonus_chronotes": 10468.0,
+   "rewards": {
+    "Torn blueprint fragments (Howl's workshop)": 150.0
+   },
+   "level": 118,
+   "members": true,
+   "chronotes": 20936.0
+  },
+  "Blingy Fings": {
+   "artefacts": [
+    "Ancient timepiece",
+    "Legatus pendant",
+    "Pontifex signet ring",
+    "Bronze Dominion medal",
+    "Silver Dominion medal"
+   ],
+   "bonus_chronotes": 2484.0,
+   "rewards": {
+    "Robust glass": 20.0
+   },
+   "level": 69,
+   "members": true,
+   "chronotes": 4968.0
+  },
+  "Desperate for Artefacts": {
+   "artefacts": [
+    "Ceremonial dragonkin device",
+    "Ceremonial dragonkin tablet"
+   ],
+   "bonus_chronotes": 0.0,
+   "rewards": {},
+   "level": 90,
+   "members": true,
+   "chronotes": 1335.0
+  },
+  "Dragonkin I": {
+   "artefacts": [
+    "Pasaha",
+    "Ritual bell",
+    "Kilaya",
+    "Vazara",
+    "Death mask",
+    "Dragonkin calendar",
+    "Dragonkin staff"
+   ],
+   "bonus_chronotes": 5524.0,
+   "rewards": {
+    "Anachronia resource pack": 6.0
+   },
+   "level": 99,
+   "members": true,
+   "chronotes": 11048.0
+  },
+  "Dragonkin II": {
+   "artefacts": [
+    "Dragon scalpel",
+    "Protective goggles",
+    "Dragon burner",
+    "Orthenglass flask"
+   ],
+   "bonus_chronotes": 3444.0,
+   "rewards": {
+    "Rex skeleton fragments": 75.0
+   },
+   "level": 102,
+   "members": true,
+   "chronotes": 6888.0
+  },
+  "Dragonkin III": {
+   "artefacts": [
+    "Meditation pipe",
+    "Personal totem",
+    "Singing bowl",
+    "Lingam stone",
+    "Master control"
+   ],
+   "bonus_chronotes": 4652.0,
+   "rewards": {},
+   "level": 108,
+   "members": true,
+   "chronotes": 9304.0
+  },
+  "Dragonkin IV": {
+   "artefacts": [
+    "Xolo hard hat",
+    "Xolo pickaxe",
+    "Xolo shield",
+    "Xolo spear",
+    "Gold dish",
+    "'Raksha' idol"
+   ],
+   "bonus_chronotes": 6980.0,
+   "rewards": {
+    "Rex skeleton fragments": 150.0
+   },
+   "level": 120,
+   "members": true,
+   "chronotes": 13960.0
+  },
+  "Dragonkin V": {
+   "artefacts": [
+    "Castle gatestone",
+    "Engraved ring of kinship",
+    "Exploratory totem",
+    "Excavator portal mine"
+   ],
+   "bonus_chronotes": 2532.0,
+   "rewards": {
+    "Large dungeoneering token box": 2.0
+   },
+   "level": 77,
+   "members": true,
+   "chronotes": 5064.0
+  },
+  "Dragonkin VI": {
+   "artefacts": [
+    "Storage totem",
+    "Plant seed satchel",
+    "Snuff box",
+    "Spent summoning charm",
+    "'Friendship bracelet'",
+    "Homely totem"
+   ],
+   "bonus_chronotes": 4056.0,
+   "rewards": {
+    "Large dungeoneering token box": 2.0
+   },
+   "level": 87,
+   "members": true,
+   "chronotes": 8112.0
+  },
+  "Dragonkin VII": {
+   "artefacts": [
+    "Projection attuner",
+    "Golden projection 'needle'",
+    "Comfort gatestone",
+    "Halak's cube",
+    "Portable portal generator",
+    "Warped trinket"
+   ],
+   "bonus_chronotes": 0.0,
+   "rewards": {
+    "Tetracompass piece (left)": 1.0,
+    "Tetracompass piece (right)": 1.0,
+    "Tetracompass piece (dial)": 1.0,
+    "Tetracompass piece (needle)": 1.0
+   },
+   "level": 113,
+   "members": true,
+   "chronotes": 5772.0
+  },
+  "Entertaining the Masses": {
+   "artefacts": [
+    "Decorative amphora",
+    "Gladiator helmet",
+    "Gladiator sword",
+    "Model chariot"
+   ],
+   "bonus_chronotes": 2302.0,
+   "rewards": {},
+   "level": 67,
+   "members": true,
+   "chronotes": 4604.0
+  },
+  "Finery of the Inquisition": {
+   "artefacts": [
+    "Inquisitor's ceremonial armour",
+    "Inquisitor's ceremonial mask",
+    "Inquisitor's seal"
+   ],
+   "bonus_chronotes": 1686.0,
+   "rewards": {},
+   "level": 64,
+   "members": true,
+   "chronotes": 3372.0
+  },
+  "Green Gobbo Goodies I": {
+   "artefacts": [
+    "Ekeleshuun blinder mask",
+    "Narogoshuun 'Hob-da-Gob' ball",
+    "Rekeshuun war tether",
+    "Thorobshuun battle standard",
+    "Yurkolgokh stink grenade"
+   ],
+   "bonus_chronotes": 3252.0,
+   "rewards": {
+    "Tetracompass piece (left)": 1.0,
+    "Tetracompass piece (right)": 1.0,
+    "Tetracompass piece (dial)": 1.0,
+    "Tetracompass piece (needle)": 1.0
+   },
+   "level": 83,
+   "members": true,
+   "chronotes": 6504.0
+  },
+  "Green Gobbo Goodies II": {
+   "artefacts": [
+    "High priest crozier",
+    "High priest mitre",
+    "High priest orb",
+    "Idithuun horn ring",
+    "Garagorshuun anchor"
+   ],
+   "bonus_chronotes": 3758.0,
+   "rewards": {
+    "Tetracompass piece (left)": 1.0,
+    "Tetracompass piece (right)": 1.0,
+    "Tetracompass piece (dial)": 1.0,
+    "Tetracompass piece (needle)": 1.0
+   },
+   "level": 97,
+   "members": true,
+   "chronotes": 7516.0
+  },
+  "Green Gobbo Goodies III": {
+   "artefacts": [
+    "Dorgeshuun spear",
+    "Huzamogaarb chaos crown",
+    "Saragorgak star crown",
+    "Drogokishuun hook sword",
+    "Horogothgar cooking pot",
+    "'Da Boss Man' sculpture"
+   ],
+   "bonus_chronotes": 6044.0,
+   "rewards": {
+    "Tetracompass piece (left)": 1.0,
+    "Tetracompass piece (right)": 1.0,
+    "Tetracompass piece (dial)": 1.0,
+    "Tetracompass piece (needle)": 1.0
+   },
+   "level": 119,
+   "members": true,
+   "chronotes": 12088.0
+  },
+  "Guthixian I": {
+   "artefacts": [
+    "Lunar calendar",
+    "Wolf statuette",
+    "Ivory sickle",
+    "Nakkirian seal",
+    "Royal Game of Ba",
+    "Backstrap loom",
+    "Animal doll",
+    "Initiate's kaunake"
+   ],
+   "bonus_chronotes": 4248.0,
+   "rewards": {
+    "Tetracompass piece (left)": 1.0,
+    "Tetracompass piece (right)": 1.0,
+    "Tetracompass piece (dial)": 1.0,
+    "Tetracompass piece (needle)": 1.0
+   },
+   "level": 66,
+   "members": true,
+   "chronotes": 8496.0
+  },
+  "Guthixian II": {
+   "artefacts": [
+    "Incense burner",
+    "Offering bowl",
+    "Bloodwine",
+    "Reagent jar",
+    "Ninbaradari mural",
+    "Bloodletting dagger",
+    "Fang of Kayazu"
+   ],
+   "bonus_chronotes": 4628.0,
+   "rewards": {
+    "Tetracompass piece (left)": 1.0,
+    "Tetracompass piece (right)": 1.0,
+    "Tetracompass piece (dial)": 1.0,
+    "Tetracompass piece (needle)": 1.0
+   },
+   "level": 88,
+   "members": true,
+   "chronotes": 9244.0
+  },
+  "Hat Hoarder": {
+   "artefacts": [
+    "Lesser demon mask",
+    "Greater demon mask",
+    "Ceremonial unicorn ornament",
+    "Pontifex mitre",
+    "Saragorgak star crown",
+    "Kal-i-kra chieftain crown",
+    "Tsutsaroth helm"
+   ],
+   "bonus_chronotes": 5995.0,
+   "rewards": {},
+   "level": 116,
+   "members": true,
+   "chronotes": 10791.0
+  },
+  "Hat Problem": {
+   "artefacts": [
+    "Imp mask",
+    "Ekeleshuun blinder mask",
+    "High priest mitre",
+    "Beastkeeper helm",
+    "Huzamogaarb chaos crown",
+    "Flat cap",
+    "Praetorian hood"
+   ],
+   "bonus_chronotes": 6775.0,
+   "rewards": {},
+   "level": 114,
+   "members": true,
+   "chronotes": 12195.0
+  },
+  "Hitty Fings": {
+   "artefacts": [
+    "Ceremonial mace",
+    "Pontifex crozier",
+    "Fishing trident",
+    "High priest crozier",
+    "High priest orb"
+   ],
+   "bonus_chronotes": 5136.0,
+   "rewards": {
+    "Robust glass": 40.0
+   },
+   "level": 89,
+   "members": true,
+   "chronotes": 8560.0
+  },
+  "Imperial Impressionism": {
+   "artefacts": [
+    "'Solem in Umbra' painting",
+    "'Consensus ad Idem' painting",
+    "'Prima Legio' painting"
+   ],
+   "bonus_chronotes": 2086.0,
+   "rewards": {},
+   "level": 118,
+   "members": true,
+   "chronotes": 4172.0
+  },
+  "Imperial Sorcery": {
+   "artefacts": [
+    "'Incite Fear' spell scroll",
+    "Curse tablet",
+    "Hand of the Ancients",
+    "'Exsanguinate' spell scroll",
+    "Necromantic focus",
+    "'Smoke Cloud' spell scroll",
+    "Ancient magic tablet",
+    "'Animate Dead' spell scroll"
+   ],
+   "bonus_chronotes": 5742.0,
+   "rewards": {},
+   "level": 107,
+   "members": true,
+   "chronotes": 11484.0
+  },
+  "Knowledge is Power": {
+   "artefacts": [
+    "Crest of Dagon",
+    "Ikovian gerege",
+    "Necromantic focus",
+    "Golem instruction",
+    "'The Enlightened Soul' scroll",
+    "'The Eudoxian Elements' tablet",
+    "'Da Boss Man' sculpture"
+   ],
+   "bonus_chronotes": 5584.0,
+   "rewards": {},
+   "level": 119,
+   "members": true,
+   "chronotes": 11168.0
+  },
+  "Magic Man": {
+   "artefacts": [
+    "Legatus Maximus figurine",
+    "Ritual dagger",
+    "Ancient timepiece",
+    "'Incite Fear' spell scroll",
+    "'Exsanguinate' spell scroll",
+    "High priest mitre",
+    "'Smoke Cloud' spell scroll",
+    "'Animate Dead' spell scroll",
+    "Portable phylactery",
+    "Chuluu stone"
+   ],
+   "bonus_chronotes": 8600.0,
+   "rewards": {},
+   "level": 118,
+   "members": true,
+   "chronotes": 15480.0
+  },
+  "Museum - Armadylean I": {
+   "artefacts": [
+    "Ikovian gerege",
+    "Toy glider",
+    "Toy war golem",
+    "Avian song-egg player",
+    "Keshik drum",
+    "Morin khuur",
+    "Aviansie dreamcoat",
+    "Ceremonial plume",
+    "Peacocking parasol"
+   ],
+   "bonus_chronotes": 7110.0,
+   "rewards": {},
+   "level": 81,
+   "members": true,
+   "chronotes": 12798.0
+  },
+  "Museum - Armadylean II": {
+   "artefacts": [
+    "Hawkeye lens multi-vision scope",
+    "Talon-3 razor wing",
+    "Prototype gravimeter",
+    "Songbird recorder",
+    "Dayguard shield",
+    "Stormguard gerege",
+    "Golem heart",
+    "Golem instruction"
+   ],
+   "bonus_chronotes": 7585.0,
+   "rewards": {},
+   "level": 98,
+   "members": true,
+   "chronotes": 13653.0
+  },
+  "Museum - Armadylean III": {
+   "artefacts": [
+    "Blackfire lance",
+    "Nightguard shield",
+    "Flat cap",
+    "Night owl flight goggles",
+    "Prototype godbow",
+    "Prototype godstaff",
+    "Prototype godsword",
+    "Chuluu stone",
+    "Quintessence counter",
+    "Spherical astrolabe"
+   ],
+   "bonus_chronotes": 13085.0,
+   "rewards": {},
+   "level": 118,
+   "members": true,
+   "chronotes": 23553.0
+  },
+  "Museum - Bandosian I": {
+   "artefacts": [
+    "Ekeleshuun blinder mask",
+    "Narogoshuun 'Hob-da-Gob' ball",
+    "Rekeshuun war tether",
+    "Ogre Kyzaj axe",
+    "Ork cleaver sword",
+    "Thorobshuun battle standard",
+    "Yurkolgokh stink grenade",
+    "High priest crozier",
+    "High priest mitre",
+    "High priest orb"
+   ],
+   "bonus_chronotes": 8445.0,
+   "rewards": {},
+   "level": 89,
+   "members": true,
+   "chronotes": 15201.0
+  },
+  "Museum - Bandosian II": {
+   "artefacts": [
+    "Beastkeeper helm",
+    "Idithuun horn ring",
+    "'Nosorog!' sculpture",
+    "Ourg megahitter",
+    "Ourg tower/goblin cower shield",
+    "Garagorshuun anchor",
+    "Dorgeshuun spear",
+    "'Forged in War' sculpture"
+   ],
+   "bonus_chronotes": 8057.0,
+   "rewards": {},
+   "level": 100,
+   "members": true,
+   "chronotes": 14503.0
+  },
+  "Museum - Bandosian III": {
+   "artefacts": [
+    "Huzamogaarb chaos crown",
+    "Saragorgak star crown",
+    "Drogokishuun hook sword",
+    "Hobgoblin mansticker",
+    "Kal-i-kra chieftain crown",
+    "Kal-i-kra mace",
+    "Kal-i-kra warhorn",
+    "'Da Boss Man' sculpture",
+    "Horogothgar cooking pot"
+   ],
+   "bonus_chronotes": 11925.0,
+   "rewards": {},
+   "level": 119,
+   "members": true,
+   "chronotes": 21465.0
+  },
+  "Museum - Dragonkin I": {
+   "artefacts": [
+    "Pasaha",
+    "Ritual bell",
+    "Kilaya",
+    "Vazara",
+    "Death mask",
+    "Dragonkin calendar",
+    "Dragonkin staff"
+   ],
+   "bonus_chronotes": 6905.0,
+   "rewards": {},
+   "level": 99,
+   "members": true,
+   "chronotes": 12429.0
+  },
+  "Museum - Dragonkin II": {
+   "artefacts": [
+    "Dragon scalpel",
+    "Protective goggles",
+    "Dragon burner",
+    "Orthenglass flask"
+   ],
+   "bonus_chronotes": 4305.0,
+   "rewards": {},
+   "level": 102,
+   "members": true,
+   "chronotes": 7749.0
+  },
+  "Museum - Dragonkin III": {
+   "artefacts": [
+    "Meditation pipe",
+    "Personal totem",
+    "Singing bowl",
+    "Lingam stone",
+    "Master control"
+   ],
+   "bonus_chronotes": 5815.0,
+   "rewards": {},
+   "level": 108,
+   "members": true,
+   "chronotes": 10467.0
+  },
+  "Museum - Dragonkin IV": {
+   "artefacts": [
+    "Xolo hard hat",
+    "Xolo pickaxe",
+    "Xolo shield",
+    "Xolo spear",
+    "Gold dish",
+    "'Raksha' idol"
+   ],
+   "bonus_chronotes": 8725.0,
+   "rewards": {},
+   "level": 120,
+   "members": true,
+   "chronotes": 15705.0
+  },
+  "Museum - Dragonkin V": {
+   "artefacts": [
+    "Castle gatestone",
+    "Engraved ring of kinship",
+    "Exploratory totem",
+    "Excavator portal mine"
+   ],
+   "bonus_chronotes": 3165.0,
+   "rewards": {},
+   "level": 77,
+   "members": true,
+   "chronotes": 5697.0
+  },
+  "Museum - Dragonkin VI": {
+   "artefacts": [
+    "Storage totem",
+    "Plant seed satchel",
+    "Snuff box",
+    "Spent summoning charm",
+    "'Friendship bracelet'",
+    "Homely totem"
+   ],
+   "bonus_chronotes": 5070.0,
+   "rewards": {},
+   "level": 87,
+   "members": true,
+   "chronotes": 9126.0
+  },
+  "Museum - Dragonkin VII": {
+   "artefacts": [
+    "Projection attuner",
+    "Golden projection 'needle'",
+    "Comfort gatestone",
+    "Halak's cube",
+    "Portable portal generator",
+    "Warped trinket"
+   ],
+   "bonus_chronotes": 7215.0,
+   "rewards": {},
+   "level": 113,
+   "members": true,
+   "chronotes": 12987.0
+  },
+  "Museum - Guthixian I": {
+   "artefacts": [
+    "Lunar calendar",
+    "Wolf statuette",
+    "Ivory sickle",
+    "Nakkirian seal",
+    "Royal Game of Ba",
+    "Backstrap loom",
+    "Animal doll",
+    "Initiate's kaunake"
+   ],
+   "bonus_chronotes": 5310.0,
+   "rewards": {},
+   "level": 66,
+   "members": true,
+   "chronotes": 9558.0
+  },
+  "Museum - Guthixian II": {
+   "artefacts": [
+    "Incense burner",
+    "Offering bowl",
+    "Bloodwine",
+    "Reagent jar",
+    "Ninbaradari mural",
+    "Bloodletting dagger",
+    "Fang of Kayazu"
+   ],
+   "bonus_chronotes": 5785.0,
+   "rewards": {},
+   "level": 88,
+   "members": true,
+   "chronotes": 10401.0
+  },
+  "Museum - Saradominist I": {
+   "artefacts": [
+    "'Frying pan'",
+    "Hallowed lantern",
+    "Ceremonial unicorn ornament",
+    "Ceremonial unicorn saddle",
+    "Everlight harp",
+    "Everlight trumpet",
+    "Everlight violin",
+    "Folded-arm figurine (female)",
+    "Folded-arm figurine (male)"
+   ],
+   "bonus_chronotes": 4997.0,
+   "rewards": {},
+   "level": 56,
+   "members": true,
+   "chronotes": 8995.0
+  },
+  "Museum - Saradominist II": {
+   "artefacts": [
+    "Dominion discus",
+    "Dominion javelin",
+    "Dominion pelte shield",
+    "Bronze Dominion medal",
+    "Silver Dominion medal",
+    "Dominion torch",
+    "Decorative vase",
+    "Kantharos cup",
+    "Patera bowl"
+   ],
+   "bonus_chronotes": 6502.0,
+   "rewards": {},
+   "level": 72,
+   "members": true,
+   "chronotes": 11704.0
+  },
+  "Museum - Saradominist III": {
+   "artefacts": [
+    "Dominarian device",
+    "Fishing trident",
+    "Amphora",
+    "Rod of Asclepius|Kopis dagger",
+    "Xiphos short sword"
+   ],
+   "bonus_chronotes": 5685.0,
+   "rewards": {},
+   "level": 100,
+   "members": true,
+   "chronotes": 8645.0
+  },
+  "Museum - Saradominist IV": {
+   "artefacts": [
+    "'Hallowed Be the Everlight' painting",
+    "'The Lord of Light' painting",
+    "'The Pride of Padosan' painting",
+    "'The Enlightened Soul' scroll",
+    "'The Eudoxian Elements' tablet",
+    "Doru spear",
+    "Kontos lance"
+   ],
+   "bonus_chronotes": 8777.0,
+   "rewards": {},
+   "level": 117,
+   "members": true,
+   "chronotes": 15799.0
+  },
+  "Museum - Zamorakian I": {
+   "artefacts": [
+    "Hookah pipe",
+    "Opulent wine goblet",
+    "Crest of Dagon",
+    "'Disorder' painting",
+    "Imp mask",
+    "Lesser demon mask",
+    "Greater demon mask",
+    "Order of Dis robes",
+    "Ritual dagger"
+   ],
+   "bonus_chronotes": 3242.0,
+   "rewards": {},
+   "level": 36,
+   "members": true,
+   "chronotes": 5836.0
+  },
+  "Museum - Zamorakian II": {
+   "artefacts": [
+    "Branding iron",
+    "Manacles",
+    "'The Lake of Fire' painting",
+    "'Lust' metal sculpture",
+    "Chaos star",
+    "Spiked dog collar",
+    "Larupia trophy",
+    "Lion trophy",
+    "She-wolf trophy"
+   ],
+   "bonus_chronotes": 6432.0,
+   "rewards": {},
+   "level": 81,
+   "members": true,
+   "chronotes": 11578.0
+  },
+  "Museum - Zamorakian III": {
+   "artefacts": [
+    "'Torment' metal sculpture",
+    "'Pandemonium' tapestry",
+    "Hellfire haladie",
+    "Hellfire katar",
+    "Hellfire zaghnal",
+    "'Possession' metal sculpture",
+    "Trishula",
+    "Tsutsaroth piercing"
+   ],
+   "bonus_chronotes": 8260.0,
+   "rewards": {},
+   "level": 104,
+   "members": true,
+   "chronotes": 14868.0
+  },
+  "Museum - Zamorakian IV": {
+   "artefacts": [
+    "Chaos Elemental trophy",
+    "Virius trophy",
+    "Tsutsaroth helm",
+    "Tsutsaroth pauldron",
+    "Tsutsaroth urumi"
+   ],
+   "bonus_chronotes": 6792.0,
+   "rewards": {},
+   "level": 116,
+   "members": true,
+   "chronotes": 12226.0
+  },
+  "Museum - Zarosian I": {
+   "artefacts": [
+    "Venator dagger",
+    "Venator light crossbow",
+    "Primis Elementis standard",
+    "Legionary gladius",
+    "Legionary square shield",
+    "Zaros effigy",
+    "Zarosian training dummy",
+    "Legatus Maximus figurine",
+    "'Solem in Umbra' painting"
+   ],
+   "bonus_chronotes": 2635.0,
+   "rewards": {},
+   "level": 25,
+   "members": true,
+   "chronotes": 4743.0
+  },
+  "Museum - Zarosian II": {
+   "artefacts": [
+    "Ancient timepiece",
+    "Legatus pendant",
+    "'Incite Fear' spell scroll",
+    "Pontifex signet ring",
+    "Ceremonial mace",
+    "Pontifex Maximus figurine",
+    "'Consensus ad Idem' painting",
+    "Pontifex censer",
+    "Pontifex crozier",
+    "Pontifex mitre"
+   ],
+   "bonus_chronotes": 7165.0,
+   "rewards": {},
+   "level": 81,
+   "members": true,
+   "chronotes": 12897.0
+  },
+  "Museum - Zarosian III": {
+   "artefacts": [
+    "'Exsanguinate' spell scroll",
+    "Necromantic focus",
+    "Zarosian ewer",
+    "Zarosian stein",
+    "'Smoke Cloud' spell scroll",
+    "Vigorem vial",
+    "Ancient magic tablet",
+    "'Animate Dead' spell scroll",
+    "Portable phylactery"
+   ],
+   "bonus_chronotes": 9302.0,
+   "rewards": {},
+   "level": 107,
+   "members": true,
+   "chronotes": 16744.0
+  },
+  "Museum - Zarosian IV": {
+   "artefacts": [
+    "Praetorian hood",
+    "Praetorian robes",
+    "Praetorian staff",
+    "Ancient globe",
+    "Battle plans",
+    "'Prima Legio' painting"
+   ],
+   "bonus_chronotes": 8512.0,
+   "rewards": {},
+   "level": 118,
+   "members": true,
+   "chronotes": 15322.0
+  },
+  "Museum - Zarosian V": {
+   "artefacts": [
+    "Apex cap",
+    "Curse tablet",
+    "Funerary urn of shadow",
+    "Infula robes",
+    "Funerary urn of smoke",
+    "Hand of the Ancients"
+   ],
+   "bonus_chronotes": 4117.0,
+   "rewards": {},
+   "level": 62,
+   "members": true,
+   "chronotes": 7411.0
+  },
+  "Museum - Zarosian VI": {
+   "artefacts": [
+    "Decorative amphora",
+    "Funerary urn of ice",
+    "Loarnab rod",
+    "Inquisitor's ceremonial armour",
+    "Inquisitor's ceremonial mask",
+    "Inquisitor's seal"
+   ],
+   "bonus_chronotes": 4207.0,
+   "rewards": {},
+   "level": 64,
+   "members": true,
+   "chronotes": 7573.0
+  },
+  "Museum - Zarosian VII": {
+   "artefacts": [
+    "Gladiator helmet",
+    "Gladiator sword",
+    "Funerary urn of blood",
+    "Funerary urn of miasma",
+    "Model chariot",
+    "'The Serpent's Fall' carving"
+   ],
+   "bonus_chronotes": 4357.0,
+   "rewards": {},
+   "level": 67,
+   "members": true,
+   "chronotes": 7843.0
+  },
+  "Radiant Renaissance": {
+   "artefacts": [
+    "'Hallowed Be the Everlight' painting",
+    "'The Lord of Light' painting",
+    "'The Pride of Padosan' painting"
+   ],
+   "bonus_chronotes": 2730.0,
+   "rewards": {},
+   "level": 105,
+   "members": true,
+   "chronotes": 5460.0
+  },
+  "Red Rum Relics I": {
+   "artefacts": [
+    "Ork cleaver sword",
+    "Ogre Kyzaj axe",
+    "Beastkeeper helm",
+    "'Nosorog!' sculpture"
+   ],
+   "bonus_chronotes": 2884.0,
+   "rewards": {
+    "Tetracompass piece (left)": 1.0,
+    "Tetracompass piece (right)": 1.0,
+    "Tetracompass piece (dial)": 1.0,
+    "Tetracompass piece (needle)": 1.0
+   },
+   "level": 94,
+   "members": true,
+   "chronotes": 5768.0
+  },
+  "Red Rum Relics II": {
+   "artefacts": [
+    "Ourg megahitter",
+    "Ourg tower/goblin cower shield",
+    "'Forged in War' sculpture",
+    "Hobgoblin mansticker"
+   ],
+   "bonus_chronotes": 3468.0,
+   "rewards": {
+    "Tetracompass piece (left)": 1.0,
+    "Tetracompass piece (right)": 1.0,
+    "Tetracompass piece (dial)": 1.0,
+    "Tetracompass piece (needle)": 1.0
+   },
+   "level": 110,
+   "members": true,
+   "chronotes": 6936.0
+  },
+  "Red Rum Relics III": {
+   "artefacts": [
+    "Kal-i-kra chieftain crown",
+    "Kal-i-kra mace",
+    "Kal-i-kra warhorn",
+    "'Da Boss Man' sculpture"
+   ],
+   "bonus_chronotes": 4540.0,
+   "rewards": {
+    "Tetracompass piece (left)": 1.0,
+    "Tetracompass piece (right)": 1.0,
+    "Tetracompass piece (dial)": 1.0,
+    "Tetracompass piece (needle)": 1.0
+   },
+   "level": 119,
+   "members": true,
+   "chronotes": 9080.0
+  },
+  "Religious Iconography": {
+   "artefacts": [
+    "Apex cap",
+    "Infula robes",
+    "Loarnab rod",
+    "'The Serpent's Fall' carving"
+   ],
+   "bonus_chronotes": 2240.0,
+   "rewards": {},
+   "level": 67,
+   "members": true,
+   "chronotes": 4480.0
+  },
+  "Saradominist I": {
+   "artefacts": [
+    "'Frying pan'",
+    "Hallowed lantern",
+    "Ceremonial unicorn ornament",
+    "Ceremonial unicorn saddle",
+    "Everlight harp",
+    "Everlight trumpet",
+    "Everlight violin",
+    "Folded-arm figurine (female)",
+    "Folded-arm figurine (male)"
+   ],
+   "bonus_chronotes": 3998.0,
+   "rewards": {},
+   "level": 56,
+   "members": true,
+   "chronotes": 7996.0
+  },
+  "Saradominist II": {
+   "artefacts": [
+    "Dominion discus",
+    "Dominion javelin",
+    "Dominion pelte shield",
+    "Bronze Dominion medal",
+    "Silver Dominion medal",
+    "Dominion torch",
+    "Decorative vase",
+    "Kantharos cup",
+    "Patera bowl"
+   ],
+   "bonus_chronotes": 5202.0,
+   "rewards": {
+    "Tetracompass piece (left)": 1.0,
+    "Tetracompass piece (right)": 1.0,
+    "Tetracompass piece (dial)": 1.0,
+    "Tetracompass piece (needle)": 1.0
+   },
+   "level": 72,
+   "members": true,
+   "chronotes": 10404.0
+  },
+  "Saradominist III": {
+   "artefacts": [
+    "Dominarian device",
+    "Fishing trident",
+    "Amphora",
+    "Rod of Asclepius",
+    "Kopis dagger",
+    "Xiphos short sword"
+   ],
+   "bonus_chronotes": 4548.0,
+   "rewards": {
+    "Tetracompass piece (left)": 1.0,
+    "Tetracompass piece (right)": 1.0,
+    "Tetracompass piece (dial)": 1.0,
+    "Tetracompass piece (needle)": 1.0
+   },
+   "level": 100,
+   "members": true,
+   "chronotes": 9096.0
+  },
+  "Saradominist IV": {
+   "artefacts": [
+    "'Hallowed Be the Everlight' painting",
+    "'The Lord of Light' painting",
+    "'The Pride of Padosan' painting",
+    "'The Enlightened Soul' scroll",
+    "'The Eudoxian Elements' tablet",
+    "Doru spear",
+    "Kontos lance"
+   ],
+   "bonus_chronotes": 7022.0,
+   "rewards": {
+    "Tetracompass piece (left)": 1.0,
+    "Tetracompass piece (right)": 1.0,
+    "Tetracompass piece (dial)": 1.0,
+    "Tetracompass piece (needle)": 1.0
+   },
+   "level": 117,
+   "members": true,
+   "chronotes": 14044.0
+  },
+  "Showy Fings": {
+   "artefacts": [
+    "Crest of Dagon",
+    "Legatus Maximus figurine",
+    "'Lust' metal sculpture",
+    "Pontifex Maximus figurine",
+    "Ceremonial plume",
+    "Rod of Asclepius"
+   ],
+   "bonus_chronotes": 3158.0,
+   "rewards": {
+    "Robust glass": 40.0
+   },
+   "level": 92,
+   "members": true,
+   "chronotes": 6316.0
+  },
+  "Smoky Fings": {
+   "artefacts": [
+    "Hookah pipe",
+    "Opulent wine goblet",
+    "Everlight trumpet",
+    "Dominion torch",
+    "Pontifex censer"
+   ],
+   "bonus_chronotes": 2204.0,
+   "rewards": {
+    "Robust glass": 40.0
+   },
+   "level": 81,
+   "members": true,
+   "chronotes": 4408.0
+  },
+  "Urns of the Empire": {
+   "artefacts": [
+    "Funerary urn of shadow",
+    "Funerary urn of smoke",
+    "Funerary urn of ice",
+    "Funerary urn of blood",
+    "Funerary urn of miasma"
+   ],
+   "bonus_chronotes": 2820.0,
+   "rewards": {
+    "Tetracompass piece (left)": 1.0,
+    "Tetracompass piece (right)": 1.0,
+    "Tetracompass piece (dial)": 1.0,
+    "Tetracompass piece (needle)": 1.0
+   },
+   "level": 67,
+   "members": true,
+   "chronotes": 5640.0
+  },
+  "Wise Am the Music Man": {
+   "artefacts": [
+    "Everlight harp",
+    "Everlight trumpet",
+    "Everlight violin",
+    "Avian song-egg player",
+    "Keshik drum",
+    "Morin khuur",
+    "Songbird recorder"
+   ],
+   "bonus_chronotes": 4024.0,
+   "rewards": {},
+   "level": 91,
+   "members": true,
+   "chronotes": 8048.0
+  },
+  "Zamorakian I": {
+   "artefacts": [
+    "Hookah pipe",
+    "Opulent wine goblet",
+    "Crest of Dagon",
+    "'Disorder' painting",
+    "Imp mask",
+    "Lesser demon mask",
+    "Greater demon mask",
+    "Order of Dis robes",
+    "Ritual dagger"
+   ],
+   "bonus_chronotes": 2594.0,
+   "rewards": {},
+   "level": 36,
+   "members": true,
+   "chronotes": 5188.0
+  },
+  "Zamorakian II": {
+   "artefacts": [
+    "Branding iron",
+    "Manacles",
+    "'The Lake of Fire' painting",
+    "'Lust' metal sculpture",
+    "Chaos star",
+    "Spiked dog collar",
+    "Larupia trophy",
+    "Lion trophy",
+    "She-wolf trophy"
+   ],
+   "bonus_chronotes": 5146.0,
+   "rewards": {
+    "Tetracompass piece (left)": 1.0,
+    "Tetracompass piece (right)": 1.0,
+    "Tetracompass piece (dial)": 1.0,
+    "Tetracompass piece (needle)": 1.0
+   },
+   "level": 81,
+   "members": true,
+   "chronotes": 10292.0
+  },
+  "Zamorakian III": {
+   "artefacts": [
+    "'Torment' metal sculpture",
+    "'Pandemonium' tapestry",
+    "Hellfire haladie",
+    "Hellfire katar",
+    "Hellfire zaghnal",
+    "'Possession' metal sculpture",
+    "Trishula",
+    "Tsutsaroth piercing"
+   ],
+   "bonus_chronotes": 6608.0,
+   "rewards": {
+    "Tetracompass piece (left)": 1.0,
+    "Tetracompass piece (right)": 1.0,
+    "Tetracompass piece (dial)": 1.0,
+    "Tetracompass piece (needle)": 1.0
+   },
+   "level": 104,
+   "members": true,
+   "chronotes": 13216.0
+  },
+  "Zamorakian IV": {
+   "artefacts": [
+    "Chaos Elemental trophy",
+    "Virius trophy",
+    "Tsutsaroth helm",
+    "Tsutsaroth pauldron",
+    "Tsutsaroth urumi"
+   ],
+   "bonus_chronotes": 5434.0,
+   "rewards": {
+    "Tetracompass piece (left)": 1.0,
+    "Tetracompass piece (right)": 1.0,
+    "Tetracompass piece (dial)": 1.0,
+    "Tetracompass piece (needle)": 1.0
+   },
+   "level": 116,
+   "members": true,
+   "chronotes": 10868.0
+  },
+  "Zarosian I": {
+   "artefacts": [
+    "Venator dagger",
+    "Venator light crossbow",
+    "Primis Elementis standard",
+    "Legionary gladius",
+    "Legionary square shield",
+    "Zaros effigy",
+    "Zarosian training dummy",
+    "Legatus Maximus figurine",
+    "'Solem in Umbra' painting"
+   ],
+   "bonus_chronotes": 2108.0,
+   "rewards": {
+    "Pylon battery": 20.0
+   },
+   "level": 25,
+   "members": true,
+   "chronotes": 4216.0
+  },
+  "Zarosian II": {
+   "artefacts": [
+    "Ancient timepiece",
+    "Legatus pendant",
+    "'Incite Fear' spell scroll",
+    "Pontifex signet ring",
+    "Ceremonial mace",
+    "Pontifex Maximus figurine",
+    "'Consensus ad Idem' painting",
+    "Pontifex censer",
+    "Pontifex crozier",
+    "Pontifex mitre"
+   ],
+   "bonus_chronotes": 5732.0,
+   "rewards": {
+    "Pylon battery": 50.0
+   },
+   "level": 81,
+   "members": true,
+   "chronotes": 11464.0
+  },
+  "Zarosian III": {
+   "artefacts": [
+    "'Exsanguinate' spell scroll",
+    "Necromantic focus",
+    "Zarosian ewer",
+    "Zarosian stein",
+    "'Smoke Cloud' spell scroll",
+    "Vigorem vial",
+    "Ancient magic tablet",
+    "'Animate Dead' spell scroll",
+    "Portable phylactery"
+   ],
+   "bonus_chronotes": 7442.0,
+   "rewards": {
+    "Pylon battery": 100.0
+   },
+   "level": 107,
+   "members": true,
+   "chronotes": 14884.0
+  },
+  "Zarosian IV": {
+   "artefacts": [
+    "Praetorian hood",
+    "Praetorian robes",
+    "Praetorian staff",
+    "Ancient globe",
+    "Battle plans",
+    "'Prima Legio' painting"
+   ],
+   "bonus_chronotes": 6810.0,
+   "rewards": {
+    "Pylon battery": 100.0
+   },
+   "level": 118,
+   "members": true,
+   "chronotes": 13620.0
+  }
+ }
+}
