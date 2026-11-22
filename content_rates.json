@@ -657,9 +657,9 @@
     "Raw lobster": 762.3
    },
    "consumes": {
-    "Raw tuna": 152.5
+    "Fish farm feed": 152.5
    },
-   "derivation": "A run is a fixed ~2 min active stage plus harvesting and repopulating, ~6 min with all four pools (the user's timing, 2026-11-22), scaled by fish caught two at a time (3.9 s a catch): 30 catches, 3.9 min a run, 15.2 runs an hour. Xp on every fish caught (60 lobster at 110: 6,600 a run; assumed per fish, unconfirmed); the page's own figure is 66,000/h ('needs confirmation' from sharks up). Yield is the catch less the fish put back to repopulate (10/10/8/6) and 10 lobsters a run feeding each higher pool; the lobster pool eats 10 tuna a run (the page's ironman advice: Managing Miscellania). Maya notes tuna and lobster from the start and each other fish after 250 of it are caught (the 'Like Farming Fish in a Pool' achievements), so no bank trips; the first 250 of each (deposit box by the fishing shop) aren't costed.",
+   "derivation": "A run is a fixed ~2 min active stage plus harvesting and repopulating, ~6 min with all four pools (the user's timing, 2026-11-22), scaled by fish caught two at a time (3.9 s a catch): 30 catches, 3.9 min a run, 15.2 runs an hour. Xp on every fish caught (60 lobster at 110: 6,600 a run; per fish, the user 2026-11-22); the page's own figure is 66,000/h ('needs confirmation' from sharks up). Yield is the catch less the fish put back to repopulate (10/10/8/6) and 10 lobsters a run feeding each higher pool; the lobster pool eats 10 tuna a run: Fish farm feed, any raw fish below lobster (data/conversions.json: banked fish, Miscellania tuna, or anchovies/shrimps from the net spot just east); Maya's 10% fee to un-note tuna isn't costed. Maya notes tuna and lobster from the start and each other fish after 250 of it are caught (the 'Like Farming Fish in a Pool' achievements), so no bank trips; before that, the first 250 of each go to the deposit box by the fishing shop (a one-time few minutes of trips, not costed). The page's lower rates likely include banking.",
    "source": "https://runescape.wiki/w/Fish_farm",
    "quote": "derived",
    "activity": "Wendlewick fish farm"
@@ -685,9 +685,9 @@
     "Raw swordfish": 432.6
    },
    "consumes": {
-    "Raw tuna": 108.1
+    "Fish farm feed": 108.1
    },
-   "derivation": "A run is a fixed ~2 min active stage plus harvesting and repopulating, ~6 min with all four pools (the user's timing, 2026-11-22), scaled by fish caught two at a time (3.9 s a catch): 55 catches, 5.5 min a run, 10.8 runs an hour. Xp on every fish caught (60 lobster at 110, 50 swordfish at 160: 14,600 a run; assumed per fish, unconfirmed); the page's own figure is 110,000/h ('needs confirmation' from sharks up). Yield is the catch less the fish put back to repopulate (10/10/8/6) and 10 lobsters a run feeding each higher pool; the lobster pool eats 10 tuna a run (the page's ironman advice: Managing Miscellania). Maya notes tuna and lobster from the start and each other fish after 250 of it are caught (the 'Like Farming Fish in a Pool' achievements), so no bank trips; the first 250 of each (deposit box by the fishing shop) aren't costed.",
+   "derivation": "A run is a fixed ~2 min active stage plus harvesting and repopulating, ~6 min with all four pools (the user's timing, 2026-11-22), scaled by fish caught two at a time (3.9 s a catch): 55 catches, 5.5 min a run, 10.8 runs an hour. Xp on every fish caught (60 lobster at 110, 50 swordfish at 160: 14,600 a run; per fish, the user 2026-11-22); the page's own figure is 110,000/h ('needs confirmation' from sharks up). Yield is the catch less the fish put back to repopulate (10/10/8/6) and 10 lobsters a run feeding each higher pool; the lobster pool eats 10 tuna a run: Fish farm feed, any raw fish below lobster (data/conversions.json: banked fish, Miscellania tuna, or anchovies/shrimps from the net spot just east); Maya's 10% fee to un-note tuna isn't costed. Maya notes tuna and lobster from the start and each other fish after 250 of it are caught (the 'Like Farming Fish in a Pool' achievements), so no bank trips; before that, the first 250 of each go to the deposit box by the fishing shop (a one-time few minutes of trips, not costed). The page's lower rates likely include banking.",
    "source": "https://runescape.wiki/w/Fish_farm",
    "quote": "derived",
    "activity": "Wendlewick fish farm"
@@ -714,9 +714,9 @@
     "Raw shark": 280.8
    },
    "consumes": {
-    "Raw tuna": 87.7
+    "Fish farm feed": 87.7
    },
-   "derivation": "A run is a fixed ~2 min active stage plus harvesting and repopulating, ~6 min with all four pools (the user's timing, 2026-11-22), scaled by fish caught two at a time (3.9 s a catch): 75 catches, 6.8 min a run, 8.8 runs an hour. Xp on every fish caught (60 lobster at 110, 50 swordfish at 160, 40 shark at 350: 28,600 a run; assumed per fish, unconfirmed); the page's own figure is 200,000/h ('needs confirmation' from sharks up). Yield is the catch less the fish put back to repopulate (10/10/8/6) and 10 lobsters a run feeding each higher pool; the lobster pool eats 10 tuna a run (the page's ironman advice: Managing Miscellania). Maya notes tuna and lobster from the start and each other fish after 250 of it are caught (the 'Like Farming Fish in a Pool' achievements), so no bank trips; the first 250 of each (deposit box by the fishing shop) aren't costed.",
+   "derivation": "A run is a fixed ~2 min active stage plus harvesting and repopulating, ~6 min with all four pools (the user's timing, 2026-11-22), scaled by fish caught two at a time (3.9 s a catch): 75 catches, 6.8 min a run, 8.8 runs an hour. Xp on every fish caught (60 lobster at 110, 50 swordfish at 160, 40 shark at 350: 28,600 a run; per fish, the user 2026-11-22); the page's own figure is 200,000/h ('needs confirmation' from sharks up). Yield is the catch less the fish put back to repopulate (10/10/8/6) and 10 lobsters a run feeding each higher pool; the lobster pool eats 10 tuna a run: Fish farm feed, any raw fish below lobster (data/conversions.json: banked fish, Miscellania tuna, or anchovies/shrimps from the net spot just east); Maya's 10% fee to un-note tuna isn't costed. Maya notes tuna and lobster from the start and each other fish after 250 of it are caught (the 'Like Farming Fish in a Pool' achievements), so no bank trips; before that, the first 250 of each go to the deposit box by the fishing shop (a one-time few minutes of trips, not costed). The page's lower rates likely include banking.",
    "source": "https://runescape.wiki/w/Fish_farm",
    "quote": "derived",
    "activity": "Wendlewick fish farm"
@@ -744,9 +744,9 @@
     "Raw giant crayfish": 225.0
    },
    "consumes": {
-    "Raw tuna": 75.0
+    "Fish farm feed": 75.0
    },
-   "derivation": "A run is a fixed ~2 min active stage plus harvesting and repopulating, ~6 min with all four pools (the user's timing, 2026-11-22), scaled by fish caught two at a time (3.9 s a catch): 93 catches, 8.0 min a run, 7.5 runs an hour. Xp on every fish caught (60 lobster at 110, 50 swordfish at 160, 40 shark at 350, 36 giant crayfish at 460: 45,160 a run; assumed per fish, unconfirmed); the page's own figure is 250,000/h ('needs confirmation' from sharks up). Yield is the catch less the fish put back to repopulate (10/10/8/6) and 10 lobsters a run feeding each higher pool; the lobster pool eats 10 tuna a run (the page's ironman advice: Managing Miscellania). Maya notes tuna and lobster from the start and each other fish after 250 of it are caught (the 'Like Farming Fish in a Pool' achievements), so no bank trips; the first 250 of each (deposit box by the fishing shop) aren't costed.",
+   "derivation": "A run is a fixed ~2 min active stage plus harvesting and repopulating, ~6 min with all four pools (the user's timing, 2026-11-22), scaled by fish caught two at a time (3.9 s a catch): 93 catches, 8.0 min a run, 7.5 runs an hour. Xp on every fish caught (60 lobster at 110, 50 swordfish at 160, 40 shark at 350, 36 giant crayfish at 460: 45,160 a run; per fish, the user 2026-11-22); the page's own figure is 250,000/h ('needs confirmation' from sharks up). Yield is the catch less the fish put back to repopulate (10/10/8/6) and 10 lobsters a run feeding each higher pool; the lobster pool eats 10 tuna a run: Fish farm feed, any raw fish below lobster (data/conversions.json: banked fish, Miscellania tuna, or anchovies/shrimps from the net spot just east); Maya's 10% fee to un-note tuna isn't costed. Maya notes tuna and lobster from the start and each other fish after 250 of it are caught (the 'Like Farming Fish in a Pool' achievements), so no bank trips; before that, the first 250 of each go to the deposit box by the fishing shop (a one-time few minutes of trips, not costed). The page's lower rates likely include banking.",
    "source": "https://runescape.wiki/w/Fish_farm",
    "quote": "derived",
    "activity": "Wendlewick fish farm"

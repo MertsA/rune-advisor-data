@@ -1295,7 +1295,292 @@
    "boostable": [
     "Invention"
    ]
+  },
+  {
+   "skill": "",
+   "output": "Fish farm feed",
+   "output_qty": 1.0,
+   "level": 1,
+   "xp": 0.0,
+   "ticks": 1.0,
+   "materials": [
+    [
+     "Raw shrimps",
+     1.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [],
+   "facility": "Wendlewick fish farm food hatch",
+   "conversion": true
+  },
+  {
+   "skill": "",
+   "output": "Fish farm feed",
+   "output_qty": 1.0,
+   "level": 1,
+   "xp": 0.0,
+   "ticks": 1.0,
+   "materials": [
+    [
+     "Raw crayfish",
+     1.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [],
+   "facility": "Wendlewick fish farm food hatch",
+   "conversion": true
+  },
+  {
+   "skill": "",
+   "output": "Fish farm feed",
+   "output_qty": 1.0,
+   "level": 1,
+   "xp": 0.0,
+   "ticks": 1.0,
+   "materials": [
+    [
+     "Raw sardine",
+     1.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [],
+   "facility": "Wendlewick fish farm food hatch",
+   "conversion": true
+  },
+  {
+   "skill": "",
+   "output": "Fish farm feed",
+   "output_qty": 1.0,
+   "level": 1,
+   "xp": 0.0,
+   "ticks": 1.0,
+   "materials": [
+    [
+     "Raw karambwanji",
+     1.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [],
+   "facility": "Wendlewick fish farm food hatch",
+   "conversion": true
+  },
+  {
+   "skill": "",
+   "output": "Fish farm feed",
+   "output_qty": 1.0,
+   "level": 1,
+   "xp": 0.0,
+   "ticks": 1.0,
+   "materials": [
+    [
+     "Raw herring",
+     1.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [],
+   "facility": "Wendlewick fish farm food hatch",
+   "conversion": true
+  },
+  {
+   "skill": "",
+   "output": "Fish farm feed",
+   "output_qty": 1.0,
+   "level": 1,
+   "xp": 0.0,
+   "ticks": 1.0,
+   "materials": [
+    [
+     "Raw anchovies",
+     1.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [],
+   "facility": "Wendlewick fish farm food hatch",
+   "conversion": true
+  },
+  {
+   "skill": "",
+   "output": "Fish farm feed",
+   "output_qty": 1.0,
+   "level": 1,
+   "xp": 0.0,
+   "ticks": 1.0,
+   "materials": [
+    [
+     "Raw mackerel",
+     1.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [],
+   "facility": "Wendlewick fish farm food hatch",
+   "conversion": true
+  },
+  {
+   "skill": "",
+   "output": "Fish farm feed",
+   "output_qty": 1.0,
+   "level": 1,
+   "xp": 0.0,
+   "ticks": 1.0,
+   "materials": [
+    [
+     "Raw trout",
+     1.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [],
+   "facility": "Wendlewick fish farm food hatch",
+   "conversion": true
+  },
+  {
+   "skill": "",
+   "output": "Fish farm feed",
+   "output_qty": 1.0,
+   "level": 1,
+   "xp": 0.0,
+   "ticks": 1.0,
+   "materials": [
+    [
+     "Raw cod",
+     1.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [],
+   "facility": "Wendlewick fish farm food hatch",
+   "conversion": true
+  },
+  {
+   "skill": "",
+   "output": "Fish farm feed",
+   "output_qty": 1.0,
+   "level": 1,
+   "xp": 0.0,
+   "ticks": 1.0,
+   "materials": [
+    [
+     "Raw pike",
+     1.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [],
+   "facility": "Wendlewick fish farm food hatch",
+   "conversion": true
+  },
+  {
+   "skill": "",
+   "output": "Fish farm feed",
+   "output_qty": 1.0,
+   "level": 1,
+   "xp": 0.0,
+   "ticks": 1.0,
+   "materials": [
+    [
+     "Raw slimy eel",
+     1.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [],
+   "facility": "Wendlewick fish farm food hatch",
+   "conversion": true
+  },
+  {
+   "skill": "",
+   "output": "Fish farm feed",
+   "output_qty": 1.0,
+   "level": 1,
+   "xp": 0.0,
+   "ticks": 1.0,
+   "materials": [
+    [
+     "Raw salmon",
+     1.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [],
+   "facility": "Wendlewick fish farm food hatch",
+   "conversion": true
+  },
+  {
+   "skill": "",
+   "output": "Fish farm feed",
+   "output_qty": 1.0,
+   "level": 1,
+   "xp": 0.0,
+   "ticks": 1.0,
+   "materials": [
+    [
+     "Raw tuna",
+     1.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [],
+   "facility": "Wendlewick fish farm food hatch",
+   "conversion": true
+  },
+  {
+   "skill": "",
+   "output": "Fish farm feed",
+   "output_qty": 1.0,
+   "level": 1,
+   "xp": 0.0,
+   "ticks": 1.0,
+   "materials": [
+    [
+     "Raw rainbow fish",
+     1.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [],
+   "facility": "Wendlewick fish farm food hatch",
+   "conversion": true
+  },
+  {
+   "skill": "",
+   "output": "Fish farm feed",
+   "output_qty": 1.0,
+   "level": 1,
+   "xp": 0.0,
+   "ticks": 1.0,
+   "materials": [
+    [
+     "Raw cave eel",
+     1.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [],
+   "facility": "Wendlewick fish farm food hatch",
+   "conversion": true
   }
  ],
- "note": " Sign of the porter, Mechanised chinchompa and Ultracompost rows added 2026-10-30 from their wiki pages."
+ "note": " Sign of the porter, Mechanised chinchompa and Ultracompost rows added 2026-10-30 from their wiki pages. Fish farm feed (2026-11-22, the Fish farm page): any raw fish of a lower Fishing level than the pool's (Magnetic minnows excepted); listed for the lobster pool (below 40), the one pool the catch can't feed."
 }
