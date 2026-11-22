@@ -1,0 +1,328 @@
+{
+ "source": "https://runescape.wiki/w/Reaper_task (CC BY-NC-SA 3.0); normal mode, solo, not extended; kills are the range's midpoint",
+ "weekly_cap": 300,
+ "bosses": [
+  {
+   "boss": "Amascut, the Devourer",
+   "combat": 130,
+   "kills": 2.5,
+   "slayer_xp": 30000.0,
+   "points": 24.0
+  },
+  {
+   "boss": "The Ambassador",
+   "combat": 110,
+   "kills": 2.0,
+   "slayer_xp": 50000.0,
+   "points": 23.0
+  },
+  {
+   "boss": "Araxxi",
+   "combat": 115,
+   "kills": 3.5,
+   "slayer_xp": 20000.0,
+   "points": 20.0
+  },
+  {
+   "boss": "Arch-Glacor",
+   "combat": 110,
+   "kills": 6.0,
+   "slayer_xp": 15000.0,
+   "points": 15.0
+  },
+  {
+   "boss": "The Barrows: Rise of the Six",
+   "combat": 120,
+   "kills": 3.5,
+   "slayer_xp": 25000.0,
+   "points": 20.0
+  },
+  {
+   "boss": "Black stone dragon",
+   "combat": 0,
+   "kills": 2.0,
+   "slayer_xp": 50000.0,
+   "points": 23.0
+  },
+  {
+   "boss": "Chaos Elemental",
+   "combat": 60,
+   "kills": 4.5,
+   "slayer_xp": 12500.0,
+   "points": 7.0
+  },
+  {
+   "boss": "Commander Zilyana",
+   "combat": 80,
+   "kills": 10.0,
+   "slayer_xp": 15000.0,
+   "points": 12.0
+  },
+  {
+   "boss": "Corporeal Beast",
+   "combat": 90,
+   "kills": 6.5,
+   "slayer_xp": 15000.0,
+   "points": 15.0
+  },
+  {
+   "boss": "Croesus",
+   "combat": 0,
+   "kills": 3.0,
+   "slayer_xp": 12500.0,
+   "points": 8.0
+  },
+  {
+   "boss": "Dagannoth Kings",
+   "combat": 90,
+   "kills": 10.0,
+   "slayer_xp": 12500.0,
+   "points": 15.0
+  },
+  {
+   "boss": "Flesh-hatcher Mhekarnahz",
+   "combat": 60,
+   "kills": 5.5,
+   "slayer_xp": 12500.0,
+   "points": 8.0
+  },
+  {
+   "boss": "The Gate of Elidinis",
+   "combat": 75,
+   "kills": 4.0,
+   "slayer_xp": 12500.0,
+   "points": 10.0
+  },
+  {
+   "boss": "General Graardor",
+   "combat": 80,
+   "kills": 10.0,
+   "slayer_xp": 15000.0,
+   "points": 12.0
+  },
+  {
+   "boss": "Giant mole",
+   "combat": 60,
+   "kills": 4.5,
+   "slayer_xp": 8750.0,
+   "points": 7.0
+  },
+  {
+   "boss": "Gregorovic",
+   "combat": 110,
+   "kills": 7.5,
+   "slayer_xp": 21250.0,
+   "points": 18.0
+  },
+  {
+   "boss": "Har-Aken",
+   "combat": 100,
+   "kills": 1.0,
+   "slayer_xp": 18750.0,
+   "points": 15.0
+  },
+  {
+   "boss": "Helwyr",
+   "combat": 110,
+   "kills": 7.5,
+   "slayer_xp": 21250.0,
+   "points": 18.0
+  },
+  {
+   "boss": "Hermod, the Spirit of War",
+   "combat": 90,
+   "kills": 8.0,
+   "slayer_xp": 18125.0,
+   "points": 15.0
+  },
+  {
+   "boss": "Ivar, King of Bones",
+   "combat": 50,
+   "kills": 5.5,
+   "slayer_xp": 4000.0,
+   "points": 4.0
+  },
+  {
+   "boss": "Kalphite King",
+   "combat": 110,
+   "kills": 8.5,
+   "slayer_xp": 18750.0,
+   "points": 18.0
+  },
+  {
+   "boss": "Kalphite Queen",
+   "combat": 80,
+   "kills": 5.0,
+   "slayer_xp": 18750.0,
+   "points": 10.0
+  },
+  {
+   "boss": "Kerapac, the bound",
+   "combat": 110,
+   "kills": 6.0,
+   "slayer_xp": 27500.0,
+   "points": 21.0
+  },
+  {
+   "boss": "King Black Dragon",
+   "combat": 65,
+   "kills": 5.0,
+   "slayer_xp": 8750.0,
+   "points": 8.0
+  },
+  {
+   "boss": "Kree'arra",
+   "combat": 80,
+   "kills": 10.0,
+   "slayer_xp": 15000.0,
+   "points": 12.0
+  },
+  {
+   "boss": "K'ril Tsutsaroth",
+   "combat": 80,
+   "kills": 10.0,
+   "slayer_xp": 15000.0,
+   "points": 12.0
+  },
+  {
+   "boss": "Legiones",
+   "combat": 100,
+   "kills": 12.5,
+   "slayer_xp": 18750.0,
+   "points": 15.0
+  },
+  {
+   "boss": "The Magister",
+   "combat": 100,
+   "kills": 5.0,
+   "slayer_xp": 22500.0,
+   "points": 15.0
+  },
+  {
+   "boss": "Nakatra, Devourer Eternal",
+   "combat": 110,
+   "kills": 2.0,
+   "slayer_xp": 25000.0,
+   "points": 21.0
+  },
+  {
+   "boss": "Nex",
+   "combat": 110,
+   "kills": 6.0,
+   "slayer_xp": 21250.0,
+   "points": 18.0
+  },
+  {
+   "boss": "Nex, Angel of Death",
+   "combat": 125,
+   "kills": 4.5,
+   "slayer_xp": 37500.0,
+   "points": 25.0
+  },
+  {
+   "boss": "Queen Black Dragon",
+   "combat": 90,
+   "kills": 5.0,
+   "slayer_xp": 12500.0,
+   "points": 15.0
+  },
+  {
+   "boss": "Raksha, the Shadow Colossus",
+   "combat": 120,
+   "kills": 3.5,
+   "slayer_xp": 27500.0,
+   "points": 22.0
+  },
+  {
+   "boss": "Rasial, the First Necromancer",
+   "combat": 120,
+   "kills": 5.0,
+   "slayer_xp": 27500.0,
+   "points": 21.0
+  },
+  {
+   "boss": "Rex Matriarchs",
+   "combat": 105,
+   "kills": 8.0,
+   "slayer_xp": 21250.0,
+   "points": 18.0
+  },
+  {
+   "boss": "Seiryu the Azure Serpent",
+   "combat": 110,
+   "kills": 2.0,
+   "slayer_xp": 50000.0,
+   "points": 23.0
+  },
+  {
+   "boss": "Silverquill, the Dreadhog",
+   "combat": 50,
+   "kills": 5.5,
+   "slayer_xp": 5000.0,
+   "points": 5.0
+  },
+  {
+   "boss": "Solak, Guardian of the Grove",
+   "combat": 125,
+   "kills": 3.0,
+   "slayer_xp": 40000.0,
+   "points": 27.0
+  },
+  {
+   "boss": "Telos, the Warden",
+   "combat": 120,
+   "kills": 3.5,
+   "slayer_xp": 28750.0,
+   "points": 23.0
+  },
+  {
+   "boss": "The Twin Furies",
+   "combat": 110,
+   "kills": 7.5,
+   "slayer_xp": 21250.0,
+   "points": 18.0
+  },
+  {
+   "boss": "TzKal-Zuk",
+   "combat": 110,
+   "kills": 1.5,
+   "slayer_xp": 27500.0,
+   "points": 21.0
+  },
+  {
+   "boss": "TzTok-Jad",
+   "combat": 85,
+   "kills": 1.0,
+   "slayer_xp": 12500.0,
+   "points": 12.0
+  },
+  {
+   "boss": "Vindicta & Gorvek",
+   "combat": 110,
+   "kills": 7.5,
+   "slayer_xp": 21250.0,
+   "points": 18.0
+  },
+  {
+   "boss": "Vorago",
+   "combat": 120,
+   "kills": 2.5,
+   "slayer_xp": 25000.0,
+   "points": 21.0
+  },
+  {
+   "boss": "Zamorak, Lord of Chaos",
+   "combat": 130,
+   "kills": 2.0,
+   "slayer_xp": 27500.0,
+   "points": 23.0
+  },
+  {
+   "boss": "Zemouregal & Vorkath",
+   "combat": 125,
+   "kills": 4.0,
+   "slayer_xp": 27500.0,
+   "points": 22.0
+  }
+ ]
+}
