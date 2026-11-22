@@ -453,10 +453,10 @@
    ],
    "bonus_chronotes": 0.0,
    "rewards": {
-    "Tetracompass piece (left)": 1.0,
-    "Tetracompass piece (right)": 1.0,
-    "Tetracompass piece (dial)": 1.0,
-    "Tetracompass piece (needle)": 1.0
+    "Tetracompass piece (left)": 0.25,
+    "Tetracompass piece (right)": 0.25,
+    "Tetracompass piece (dial)": 0.25,
+    "Tetracompass piece (needle)": 0.25
    },
    "level": 113,
    "members": true,
@@ -497,10 +497,10 @@
    ],
    "bonus_chronotes": 3252.0,
    "rewards": {
-    "Tetracompass piece (left)": 1.0,
-    "Tetracompass piece (right)": 1.0,
-    "Tetracompass piece (dial)": 1.0,
-    "Tetracompass piece (needle)": 1.0
+    "Tetracompass piece (left)": 0.25,
+    "Tetracompass piece (right)": 0.25,
+    "Tetracompass piece (dial)": 0.25,
+    "Tetracompass piece (needle)": 0.25
    },
    "level": 83,
    "members": true,
@@ -516,10 +516,10 @@
    ],
    "bonus_chronotes": 3758.0,
    "rewards": {
-    "Tetracompass piece (left)": 1.0,
-    "Tetracompass piece (right)": 1.0,
-    "Tetracompass piece (dial)": 1.0,
-    "Tetracompass piece (needle)": 1.0
+    "Tetracompass piece (left)": 0.25,
+    "Tetracompass piece (right)": 0.25,
+    "Tetracompass piece (dial)": 0.25,
+    "Tetracompass piece (needle)": 0.25
    },
    "level": 97,
    "members": true,
@@ -536,10 +536,10 @@
    ],
    "bonus_chronotes": 6044.0,
    "rewards": {
-    "Tetracompass piece (left)": 1.0,
-    "Tetracompass piece (right)": 1.0,
-    "Tetracompass piece (dial)": 1.0,
-    "Tetracompass piece (needle)": 1.0
+    "Tetracompass piece (left)": 0.25,
+    "Tetracompass piece (right)": 0.25,
+    "Tetracompass piece (dial)": 0.25,
+    "Tetracompass piece (needle)": 0.25
    },
    "level": 119,
    "members": true,
@@ -558,10 +558,10 @@
    ],
    "bonus_chronotes": 4248.0,
    "rewards": {
-    "Tetracompass piece (left)": 1.0,
-    "Tetracompass piece (right)": 1.0,
-    "Tetracompass piece (dial)": 1.0,
-    "Tetracompass piece (needle)": 1.0
+    "Tetracompass piece (left)": 0.25,
+    "Tetracompass piece (right)": 0.25,
+    "Tetracompass piece (dial)": 0.25,
+    "Tetracompass piece (needle)": 0.25
    },
    "level": 66,
    "members": true,
@@ -579,10 +579,10 @@
    ],
    "bonus_chronotes": 4628.0,
    "rewards": {
-    "Tetracompass piece (left)": 1.0,
-    "Tetracompass piece (right)": 1.0,
-    "Tetracompass piece (dial)": 1.0,
-    "Tetracompass piece (needle)": 1.0
+    "Tetracompass piece (left)": 0.25,
+    "Tetracompass piece (right)": 0.25,
+    "Tetracompass piece (dial)": 0.25,
+    "Tetracompass piece (needle)": 0.25
    },
    "level": 88,
    "members": true,
@@ -1211,10 +1211,10 @@
    ],
    "bonus_chronotes": 2884.0,
    "rewards": {
-    "Tetracompass piece (left)": 1.0,
-    "Tetracompass piece (right)": 1.0,
-    "Tetracompass piece (dial)": 1.0,
-    "Tetracompass piece (needle)": 1.0
+    "Tetracompass piece (left)": 0.25,
+    "Tetracompass piece (right)": 0.25,
+    "Tetracompass piece (dial)": 0.25,
+    "Tetracompass piece (needle)": 0.25
    },
    "level": 94,
    "members": true,
@@ -1229,10 +1229,10 @@
    ],
    "bonus_chronotes": 3468.0,
    "rewards": {
-    "Tetracompass piece (left)": 1.0,
-    "Tetracompass piece (right)": 1.0,
-    "Tetracompass piece (dial)": 1.0,
-    "Tetracompass piece (needle)": 1.0
+    "Tetracompass piece (left)": 0.25,
+    "Tetracompass piece (right)": 0.25,
+    "Tetracompass piece (dial)": 0.25,
+    "Tetracompass piece (needle)": 0.25
    },
    "level": 110,
    "members": true,
@@ -1247,10 +1247,10 @@
    ],
    "bonus_chronotes": 4540.0,
    "rewards": {
-    "Tetracompass piece (left)": 1.0,
-    "Tetracompass piece (right)": 1.0,
-    "Tetracompass piece (dial)": 1.0,
-    "Tetracompass piece (needle)": 1.0
+    "Tetracompass piece (left)": 0.25,
+    "Tetracompass piece (right)": 0.25,
+    "Tetracompass piece (dial)": 0.25,
+    "Tetracompass piece (needle)": 0.25
    },
    "level": 119,
    "members": true,
@@ -1301,10 +1301,10 @@
    ],
    "bonus_chronotes": 5202.0,
    "rewards": {
-    "Tetracompass piece (left)": 1.0,
-    "Tetracompass piece (right)": 1.0,
-    "Tetracompass piece (dial)": 1.0,
-    "Tetracompass piece (needle)": 1.0
+    "Tetracompass piece (left)": 0.25,
+    "Tetracompass piece (right)": 0.25,
+    "Tetracompass piece (dial)": 0.25,
+    "Tetracompass piece (needle)": 0.25
    },
    "level": 72,
    "members": true,
@@ -1321,10 +1321,10 @@
    ],
    "bonus_chronotes": 4548.0,
    "rewards": {
-    "Tetracompass piece (left)": 1.0,
-    "Tetracompass piece (right)": 1.0,
-    "Tetracompass piece (dial)": 1.0,
-    "Tetracompass piece (needle)": 1.0
+    "Tetracompass piece (left)": 0.25,
+    "Tetracompass piece (right)": 0.25,
+    "Tetracompass piece (dial)": 0.25,
+    "Tetracompass piece (needle)": 0.25
    },
    "level": 100,
    "members": true,
@@ -1342,10 +1342,10 @@
    ],
    "bonus_chronotes": 7022.0,
    "rewards": {
-    "Tetracompass piece (left)": 1.0,
-    "Tetracompass piece (right)": 1.0,
-    "Tetracompass piece (dial)": 1.0,
-    "Tetracompass piece (needle)": 1.0
+    "Tetracompass piece (left)": 0.25,
+    "Tetracompass piece (right)": 0.25,
+    "Tetracompass piece (dial)": 0.25,
+    "Tetracompass piece (needle)": 0.25
    },
    "level": 117,
    "members": true,
@@ -1394,10 +1394,10 @@
    ],
    "bonus_chronotes": 2820.0,
    "rewards": {
-    "Tetracompass piece (left)": 1.0,
-    "Tetracompass piece (right)": 1.0,
-    "Tetracompass piece (dial)": 1.0,
-    "Tetracompass piece (needle)": 1.0
+    "Tetracompass piece (left)": 0.25,
+    "Tetracompass piece (right)": 0.25,
+    "Tetracompass piece (dial)": 0.25,
+    "Tetracompass piece (needle)": 0.25
    },
    "level": 67,
    "members": true,
@@ -1451,10 +1451,10 @@
    ],
    "bonus_chronotes": 5146.0,
    "rewards": {
-    "Tetracompass piece (left)": 1.0,
-    "Tetracompass piece (right)": 1.0,
-    "Tetracompass piece (dial)": 1.0,
-    "Tetracompass piece (needle)": 1.0
+    "Tetracompass piece (left)": 0.25,
+    "Tetracompass piece (right)": 0.25,
+    "Tetracompass piece (dial)": 0.25,
+    "Tetracompass piece (needle)": 0.25
    },
    "level": 81,
    "members": true,
@@ -1473,10 +1473,10 @@
    ],
    "bonus_chronotes": 6608.0,
    "rewards": {
-    "Tetracompass piece (left)": 1.0,
-    "Tetracompass piece (right)": 1.0,
-    "Tetracompass piece (dial)": 1.0,
-    "Tetracompass piece (needle)": 1.0
+    "Tetracompass piece (left)": 0.25,
+    "Tetracompass piece (right)": 0.25,
+    "Tetracompass piece (dial)": 0.25,
+    "Tetracompass piece (needle)": 0.25
    },
    "level": 104,
    "members": true,
@@ -1492,10 +1492,10 @@
    ],
    "bonus_chronotes": 5434.0,
    "rewards": {
-    "Tetracompass piece (left)": 1.0,
-    "Tetracompass piece (right)": 1.0,
-    "Tetracompass piece (dial)": 1.0,
-    "Tetracompass piece (needle)": 1.0
+    "Tetracompass piece (left)": 0.25,
+    "Tetracompass piece (right)": 0.25,
+    "Tetracompass piece (dial)": 0.25,
+    "Tetracompass piece (needle)": 0.25
    },
    "level": 116,
    "members": true,
