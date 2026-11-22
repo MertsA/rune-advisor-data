@@ -293,6 +293,349 @@
    ],
    "derivation": "page Vyrelord: the Sunspear cremates each kill for 210 Prayer xp (280 at 90 Prayer) and 150 Firemaking xp (200 at 90); 'about 350,000' Prayer xp/h at the six-vyre tree without Morytania legs 4 (+50% worn, figure unstated); ~1,250 kills/h implied",
    "source": "https://runescape.wiki/w/Vyrelord"
+  },
+  {
+   "level_max": null,
+   "xp_per_hour_high": null,
+   "boosted": false,
+   "bought_supplies": false,
+   "solo": true,
+   "regular_training": true,
+   "low_high_meaning": "single",
+   "suspicious": false,
+   "skill": "Hunter",
+   "method": "Common jadinkos (Herblore Habitat, marasamaw traps)",
+   "level_min": 70,
+   "xp_per_hour_low": 40000,
+   "afk": false,
+   "figure": "typical",
+   "requirements": "",
+   "yields": {
+    "Withered vine": 200.0
+   },
+   "derivation": "200 Hunter xp and one Withered vine a catch; the page's ~40,000 xp an hour at level 70 = 200 catches an hour. The attracting plants are taken as kept planted (gathering.KEPT_PLANTED) and the environmental feature as built.",
+   "source": "https://runescape.wiki/w/Common_jadinko",
+   "quote": "derived"
+  },
+  {
+   "level_max": 98,
+   "xp_per_hour_high": null,
+   "boosted": false,
+   "bought_supplies": false,
+   "solo": true,
+   "regular_training": true,
+   "low_high_meaning": "single",
+   "suspicious": false,
+   "skill": "Hunter",
+   "method": "Igneous jadinkos (Herblore Habitat, marasamaw traps)",
+   "level_min": 74,
+   "xp_per_hour_low": 90000,
+   "afk": false,
+   "figure": "typical",
+   "requirements": "",
+   "yields": {
+    "Marble vine": 180.0
+   },
+   "derivation": "500 Hunter xp and one Marble vine a catch; the page's ~90,000 xp an hour at level 74 = 180 catches an hour. The attracting plants are taken as kept planted (gathering.KEPT_PLANTED) and the environmental feature as built.",
+   "source": "https://runescape.wiki/w/Igneous_jadinko",
+   "quote": "derived"
+  },
+  {
+   "level_max": null,
+   "xp_per_hour_high": null,
+   "boosted": false,
+   "bought_supplies": false,
+   "solo": true,
+   "regular_training": true,
+   "low_high_meaning": "single",
+   "suspicious": false,
+   "skill": "Hunter",
+   "method": "Igneous jadinkos (Herblore Habitat, marasamaw traps)",
+   "level_min": 99,
+   "xp_per_hour_low": 145000,
+   "afk": false,
+   "figure": "typical",
+   "requirements": "",
+   "yields": {
+    "Marble vine": 290.0
+   },
+   "derivation": "500 Hunter xp and one Marble vine a catch; the page's ~145,000 xp an hour at level 99 = 290 catches an hour. The attracting plants are taken as kept planted (gathering.KEPT_PLANTED) and the environmental feature as built.",
+   "source": "https://runescape.wiki/w/Igneous_jadinko",
+   "quote": "derived"
+  },
+  {
+   "level_max": 98,
+   "xp_per_hour_high": null,
+   "boosted": false,
+   "bought_supplies": false,
+   "solo": true,
+   "regular_training": true,
+   "low_high_meaning": "single",
+   "suspicious": false,
+   "skill": "Hunter",
+   "method": "Cannibal jadinkos (Herblore Habitat, marasamaw traps)",
+   "level_min": 75,
+   "xp_per_hour_low": 92000,
+   "afk": false,
+   "figure": "typical",
+   "requirements": "",
+   "yields": {
+    "Plant teeth": 180.4
+   },
+   "derivation": "510 Hunter xp and one Plant teeth a catch; the page's ~92,000 xp an hour at level 75 = 180 catches an hour. The attracting plants are taken as kept planted (gathering.KEPT_PLANTED) and the environmental feature as built. A juju hunter potion dose on the blossom lasts 10 minutes: 6 doses (2 potions) an hour.",
+   "source": "https://runescape.wiki/w/Cannibal_jadinko",
+   "quote": "derived",
+   "consumes": {
+    "Juju hunter potion (3)": 2
+   }
+  },
+  {
+   "level_max": null,
+   "xp_per_hour_high": null,
+   "boosted": false,
+   "bought_supplies": false,
+   "solo": true,
+   "regular_training": true,
+   "low_high_meaning": "single",
+   "suspicious": false,
+   "skill": "Hunter",
+   "method": "Cannibal jadinkos (Herblore Habitat, marasamaw traps)",
+   "level_min": 99,
+   "xp_per_hour_low": 148000,
+   "afk": false,
+   "figure": "typical",
+   "requirements": "",
+   "yields": {
+    "Plant teeth": 290.2
+   },
+   "derivation": "510 Hunter xp and one Plant teeth a catch; the page's ~148,000 xp an hour at level 99 = 290 catches an hour. The attracting plants are taken as kept planted (gathering.KEPT_PLANTED) and the environmental feature as built. A juju hunter potion dose on the blossom lasts 10 minutes: 6 doses (2 potions) an hour.",
+   "source": "https://runescape.wiki/w/Cannibal_jadinko",
+   "quote": "derived",
+   "consumes": {
+    "Juju hunter potion (3)": 2
+   }
+  },
+  {
+   "level_max": 98,
+   "xp_per_hour_high": null,
+   "boosted": false,
+   "bought_supplies": false,
+   "solo": true,
+   "regular_training": true,
+   "low_high_meaning": "single",
+   "suspicious": false,
+   "skill": "Hunter",
+   "method": "Aquatic jadinkos (Herblore Habitat, marasamaw traps)",
+   "level_min": 76,
+   "xp_per_hour_low": 103000,
+   "afk": false,
+   "figure": "typical",
+   "requirements": "",
+   "yields": {
+    "Aquatic vine": 180.7
+   },
+   "derivation": "570 Hunter xp and one Aquatic vine a catch; the page's ~103,000 xp an hour at level 76 = 181 catches an hour. The attracting plants are taken as kept planted (gathering.KEPT_PLANTED) and the environmental feature as built. A juju hunter potion dose on the blossom lasts 10 minutes: 6 doses (2 potions) an hour.",
+   "source": "https://runescape.wiki/w/Aquatic_jadinko",
+   "quote": "derived",
+   "consumes": {
+    "Juju hunter potion (3)": 2
+   }
+  },
+  {
+   "level_max": null,
+   "xp_per_hour_high": null,
+   "boosted": false,
+   "bought_supplies": false,
+   "solo": true,
+   "regular_training": true,
+   "low_high_meaning": "single",
+   "suspicious": false,
+   "skill": "Hunter",
+   "method": "Aquatic jadinkos (Herblore Habitat, marasamaw traps)",
+   "level_min": 99,
+   "xp_per_hour_low": 165000,
+   "afk": false,
+   "figure": "typical",
+   "requirements": "",
+   "yields": {
+    "Aquatic vine": 289.5
+   },
+   "derivation": "570 Hunter xp and one Aquatic vine a catch; the page's ~165,000 xp an hour at level 99 = 289 catches an hour. The attracting plants are taken as kept planted (gathering.KEPT_PLANTED) and the environmental feature as built. A juju hunter potion dose on the blossom lasts 10 minutes: 6 doses (2 potions) an hour.",
+   "source": "https://runescape.wiki/w/Aquatic_jadinko",
+   "quote": "derived",
+   "consumes": {
+    "Juju hunter potion (3)": 2
+   }
+  },
+  {
+   "level_max": 98,
+   "xp_per_hour_high": null,
+   "boosted": false,
+   "bought_supplies": false,
+   "solo": true,
+   "regular_training": true,
+   "low_high_meaning": "single",
+   "suspicious": false,
+   "skill": "Hunter",
+   "method": "Amphibious jadinkos (Herblore Habitat, marasamaw traps)",
+   "level_min": 77,
+   "xp_per_hour_low": 83000,
+   "afk": false,
+   "figure": "typical",
+   "requirements": "",
+   "yields": {
+    "Oily vine": 184.4
+   },
+   "derivation": "450 Hunter xp and one Oily vine a catch; the page's ~83,000 xp an hour at level 77 = 184 catches an hour. The attracting plants are taken as kept planted (gathering.KEPT_PLANTED) and the environmental feature as built.",
+   "source": "https://runescape.wiki/w/Amphibious_jadinko",
+   "quote": "derived"
+  },
+  {
+   "level_max": null,
+   "xp_per_hour_high": null,
+   "boosted": false,
+   "bought_supplies": false,
+   "solo": true,
+   "regular_training": true,
+   "low_high_meaning": "single",
+   "suspicious": false,
+   "skill": "Hunter",
+   "method": "Amphibious jadinkos (Herblore Habitat, marasamaw traps)",
+   "level_min": 99,
+   "xp_per_hour_low": 137000,
+   "afk": false,
+   "figure": "typical",
+   "requirements": "",
+   "yields": {
+    "Oily vine": 304.4
+   },
+   "derivation": "450 Hunter xp and one Oily vine a catch; the page's ~137,000 xp an hour at level 99 = 304 catches an hour. The attracting plants are taken as kept planted (gathering.KEPT_PLANTED) and the environmental feature as built.",
+   "source": "https://runescape.wiki/w/Amphibious_jadinko",
+   "quote": "derived"
+  },
+  {
+   "level_max": 98,
+   "xp_per_hour_high": null,
+   "boosted": false,
+   "bought_supplies": false,
+   "solo": true,
+   "regular_training": true,
+   "low_high_meaning": "single",
+   "suspicious": false,
+   "skill": "Hunter",
+   "method": "Draconic jadinkos (Herblore Habitat, marasamaw traps)",
+   "level_min": 80,
+   "xp_per_hour_low": 100000,
+   "afk": false,
+   "figure": "typical",
+   "requirements": "",
+   "yields": {
+    "Draconic vine": 180.5
+   },
+   "derivation": "554 Hunter xp and one Draconic vine a catch; the page's ~100,000 xp an hour at level 80 = 181 catches an hour. The attracting plants are taken as kept planted (gathering.KEPT_PLANTED) and the environmental feature as built. A juju hunter potion dose on the blossom lasts 10 minutes: 6 doses (2 potions) an hour.",
+   "source": "https://runescape.wiki/w/Draconic_jadinko",
+   "quote": "derived",
+   "consumes": {
+    "Juju hunter potion (3)": 2
+   }
+  },
+  {
+   "level_max": null,
+   "xp_per_hour_high": null,
+   "boosted": false,
+   "bought_supplies": false,
+   "solo": true,
+   "regular_training": true,
+   "low_high_meaning": "single",
+   "suspicious": false,
+   "skill": "Hunter",
+   "method": "Draconic jadinkos (Herblore Habitat, marasamaw traps)",
+   "level_min": 99,
+   "xp_per_hour_low": 150000,
+   "afk": false,
+   "figure": "typical",
+   "requirements": "",
+   "yields": {
+    "Draconic vine": 270.8
+   },
+   "derivation": "554 Hunter xp and one Draconic vine a catch; the page's ~150,000 xp an hour at level 99 = 271 catches an hour. The attracting plants are taken as kept planted (gathering.KEPT_PLANTED) and the environmental feature as built. A juju hunter potion dose on the blossom lasts 10 minutes: 6 doses (2 potions) an hour.",
+   "source": "https://runescape.wiki/w/Draconic_jadinko",
+   "quote": "derived",
+   "consumes": {
+    "Juju hunter potion (3)": 2
+   }
+  },
+  {
+   "level_max": null,
+   "xp_per_hour_high": null,
+   "boosted": false,
+   "bought_supplies": false,
+   "solo": true,
+   "regular_training": true,
+   "low_high_meaning": "single",
+   "suspicious": false,
+   "skill": "Hunter",
+   "method": "Shadow jadinkos (Herblore Habitat, tracked with a noose wand)",
+   "level_min": 71,
+   "xp_per_hour_low": 36000,
+   "afk": false,
+   "figure": "assumed",
+   "requirements": "",
+   "yields": {
+    "Shadow vine": 60.0
+   },
+   "derivation": "600 Hunter xp and one Shadow vine a catch; no rate on the page: 60 catches an hour assumed. The attracting plants are taken as kept planted (gathering.KEPT_PLANTED) and the environmental feature as built.",
+   "source": "https://runescape.wiki/w/Shadow_jadinko",
+   "quote": "derived"
+  },
+  {
+   "level_max": null,
+   "xp_per_hour_high": null,
+   "boosted": false,
+   "bought_supplies": false,
+   "solo": true,
+   "regular_training": true,
+   "low_high_meaning": "single",
+   "suspicious": false,
+   "skill": "Hunter",
+   "method": "Diseased jadinkos (Herblore Habitat, tracked with a noose wand)",
+   "level_min": 78,
+   "xp_per_hour_low": 57000,
+   "afk": false,
+   "figure": "assumed",
+   "requirements": "",
+   "yields": {
+    "Corrupt vine": 60.0
+   },
+   "derivation": "950 Hunter xp and one Corrupt vine a catch; no rate on the page: 60 catches an hour assumed. The attracting plants are taken as kept planted (gathering.KEPT_PLANTED) and the environmental feature as built.",
+   "source": "https://runescape.wiki/w/Diseased_jadinko",
+   "quote": "derived"
+  },
+  {
+   "level_max": null,
+   "xp_per_hour_high": null,
+   "boosted": false,
+   "bought_supplies": false,
+   "solo": true,
+   "regular_training": true,
+   "low_high_meaning": "single",
+   "suspicious": false,
+   "skill": "Hunter",
+   "method": "Camouflaged jadinkos (Herblore Habitat, tracked with a noose wand)",
+   "level_min": 79,
+   "xp_per_hour_low": 58500,
+   "afk": false,
+   "figure": "assumed",
+   "requirements": "",
+   "yields": {
+    "Striped vine": 60.0
+   },
+   "derivation": "975 Hunter xp and one Striped vine a catch; no rate on the page: 60 catches an hour assumed. The attracting plants are taken as kept planted (gathering.KEPT_PLANTED) and the environmental feature as built. A juju hunter potion dose on the blossom lasts 10 minutes: 6 doses (2 potions) an hour.",
+   "source": "https://runescape.wiki/w/Camouflaged_jadinko",
+   "quote": "derived",
+   "consumes": {
+    "Juju hunter potion (3)": 2
+   }
   }
  ]
 }
