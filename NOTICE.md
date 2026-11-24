@@ -10,6 +10,7 @@ This content is not endorsed by or affiliated with Jagex.
 |---|---|---|
 | Game data built from the RuneScape Wiki, and the project's hand-written tables | everything not listed below | CC BY-NC-SA 3.0, see `LICENSE` |
 | Quest and achievement definitions read from the game client | `game_configs/` | Jagex's; not licensed by this project, see below |
+| The list of quest titles, as Jagex's Adventurer's Log API returns it | `wiki_tables/quest_titles.json` | Jagex's names; not licensed by this project |
 
 ## Data from the RuneScape Wiki
 
@@ -24,7 +25,7 @@ use them commercially.
 
 Tables written by hand for this project (training rates, reset and claim schedules, conversions, shop
 restocking and the like), largely from what the wiki's pages say, are shared by the Rune Advisor authors
-under the same licence, so that everything outside `game_configs/` has one licence and one attribution.
+under the same licence, so that everything outside `game_configs/` and the quest title list has one licence and one attribution.
 
 ## Game definitions
 
