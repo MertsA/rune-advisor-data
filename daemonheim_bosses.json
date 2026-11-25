@@ -1,0 +1,62 @@
+{
+  "source": "https://runescape.wiki/w/Dungeoneering/Bosses/Table, https://runescape.wiki/w/Dungeoneering_journals, https://runescape.wiki/w/The_Home_of_Daemons, https://runescape.wiki/w/Kal'gerion_battle_commendation, https://runescape.wiki/w/Elite_Daemonheim_achievements (CC BY-NC-SA 3.0), read 2026-11-25; boss names as The Home of Daemons' requirement descriptions spell them, journal names as the lore achievements' requirement descriptions spell them",
+  "perk": {
+    "task_set": "Daemonheim Set Tasks - Easy",
+    "text": "Ability to choose which boss is faced in a dungeon, once per day (must be a boss that can be accessed on that floor): an Easy Daemonheim reward since the Aura Overhaul (13 April 2026)",
+    "master_cape": "the Dungeoneering master cape adds a chance to choose the boss (8% on small floors, 16% on medium, halved at low complexity) and better lore drop chances"
+  },
+  "kills_achievement": "The Home of Daemons",
+  "titles_achievement": "Kal'gerion Commander",
+  "rules": [
+    "boss journals drop by the exit ladder after the floor's boss is beaten, only from the boss they describe; once picked up a journal never drops again; complexity doesn't matter, so a rushed low-complexity floor will do",
+    "the boss of a floor is drawn from the bosses that can appear on that floor; the planner assumes each is equally likely (the wiki gives no weights)",
+    "Kal'gerion battle commendations drop from the Kal'gerion demons outside Daemonheim; a title can only be read after beating its boss's Daemonheim form, in order"
+  ],
+  "bosses": [
+    {"name": "Gluttonous behemoth", "floors": [[1, 11]], "journal": ["Behemoth Notes", "Behemoth notes (part 1)"]},
+    {"name": "Astea Frostweb", "floors": [[1, 11]], "journal": ["Miscellaneous Notes", "Astea Frostweb's journal"]},
+    {"name": "Icy Bones", "floors": [[1, 11]], "journal": ["Miscellaneous Notes", "Troll scrawlings"]},
+    {"name": "Luminescent icefiend", "floors": [[3, 11]], "journal": ["Miscellaneous Notes", "Environmental Effects (part 1)"]},
+    {"name": "Plane-freezer Lakhrahnaz", "floors": [[6, 11]], "journal": ["Stalker Notes", "Stalker notes (part 1)"]},
+    {"name": "To'Kash the Bloodchiller", "floors": [[9, 11]], "journal": ["Kal'gerion Notes", "Kal'gerion notes (part 1)"], "title": "Bloodchiller"},
+    {"name": "Skeletal Horde/Divine skinweaver", "floors": [[12, 17], [30, 35]], "journal": ["Miscellaneous Notes", "Divine Skinweaver's journal"]},
+    {"name": "Hobgoblin Geomancer", "floors": [[12, 17], [30, 35]], "journal": ["Miscellaneous Notes", "Hobgoblin scrawlings"]},
+    {"name": "Bulwark beast", "floors": [[12, 17], [30, 35]], "journal": ["Behemoth Notes", "Behemoth notes (part 2)"]},
+    {"name": "Unholy cursebearer", "floors": [[15, 17], [30, 35]], "journal": ["Miscellaneous Notes", "The Price of Betrayal"]},
+    {"name": "Rammernaut", "floors": [[18, 29]], "journal": ["Miscellaneous Notes", "Equipment requisition orders"],
+     "feats": {"Nice to Meet You, Wall": "kill it without getting charged, or make it stun itself"}},
+    {"name": "Stomp", "floors": [[18, 29]], "journal": ["Behemoth Notes", "Behemoth notes (part 3)"]},
+    {"name": "Har'Lakk the Riftsplitter", "floors": [[18, 29]], "journal": ["Kal'gerion Notes", "Kal'gerion notes (part 2)"], "title": "Riftsplitter"},
+    {"name": "Lexicus Runewright", "floors": [[20, 29]], "journal": ["Miscellaneous Notes", "Lexicus Runewright's journal"]},
+    {"name": "Sagittare", "floors": [[23, 29]], "journal": ["Miscellaneous Notes", "Ammunition requisition orders"]},
+    {"name": "Night-gazer Khighorahk", "floors": [[26, 29]], "journal": ["Stalker Notes", "Stalker notes (part 2)"]},
+    {"name": "Shadow-forger Ihlakhizan", "floors": [[30, 35]], "journal": ["Stalker Notes", "Stalker notes (part 3)"]},
+    {"name": "Bal'lak the Pummeller", "floors": [[33, 35]], "journal": ["Kal'gerion Notes", "Kal'gerion notes (part 3)"], "title": "Pummeller",
+     "feats": {"Hoof Rot": "make it walk onto its own rifts, solo"}},
+    {"name": "Skeletal trio", "floors": [[36, 47]], "journal": ["Miscellaneous Notes", "Bellefleur's journal"]},
+    {"name": "Runebound behemoth", "floors": [[36, 47]], "journal": ["Behemoth Notes", "Behemoth notes (part 4)"]},
+    {"name": "Gravecreeper", "floors": [[36, 47]], "journal": ["Miscellaneous Notes", "Tombstone transcription"]},
+    {"name": "Necrolord", "floors": [[39, 47]], "journal": ["Miscellaneous Notes", "Arch Necrolord request"]},
+    {"name": "Flesh-spoiler Haasghenahk", "floors": [[42, 47]], "journal": ["Stalker Notes", "Stalker notes (part 4)"]},
+    {"name": "Yk'Lagor the Thunderous", "floors": [[45, 47]], "journal": ["Kal'gerion Notes", "Kal'gerion notes (part 4)"], "title": "Thunderous"},
+    {"name": "Blink", "floors": [[48, 60]], "journal": ["Miscellaneous Notes", "Blink's scribblings"],
+     "feats": {"Without Blinking An Eye": "kill it solo without dying"}},
+    {"name": "Warped Gulega", "floors": [[48, 60]], "journal": ["Miscellaneous Notes", "Gulega missive"],
+     "feats": {"Gulega-d to Rest": "avoid its 1 life point attack, solo"}},
+    {"name": "Dreadnaut", "floors": [[48, 60]], "journal": ["Miscellaneous Notes", "Resource requisition orders"]},
+    {"name": "Hope devourer", "floors": [[51, 60]], "journal": ["Behemoth Notes", "Behemoth notes (part 5)"]},
+    {"name": "World-gorger Shukarhazh", "floors": [[54, 60]], "journal": ["Stalker Notes", "Stalker notes (part 5)"]},
+    {"name": "Kal'Ger the Warmonger", "floors": [[57, 60]], "journal": ["Kal'gerion Notes", "Kal'gerion notes (part 5)"], "title": "Warmonger"}
+  ],
+  "floor_lore": {
+    "chronicles": {"achievement": "History of Bilrach", "chance": 0.25,
+                   "note": "Mysterious chronicle (part n) drops only on floors 2n - 1 and 2n, 1/4 a floor from the floor's boss, whichever boss it is"},
+    "letters": {"achievement": "Marmaros and Thok Letters", "chance_per_kill": 0.001,
+                "note": "1/1,000 per monster killed on the letter's floors, any complexity",
+                "floors": {"M. and Thok letter (part 1)": [1, 5], "M. and Thok letter (part 2)": [6, 11],
+                           "M. and Thok letter (part 3)": [12, 14], "M. and Thok letter (part 4)": [15, 17],
+                           "M. and Thok letter (part 5)": [18, 22], "M. and Thok letter (part 6)": [23, 29],
+                           "M. and Thok letter (part 7)": [36, 40], "M. and Thok letter (part 8)": [42, 47],
+                           "M. and Thok letter (part 9)": [48, 53], "M. and Thok letter (part 10)": [54, 60]}}
+  }
+}
