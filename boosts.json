@@ -1588,6 +1588,47 @@
    "percent": 0.0,
    "static": true,
    "daily_minutes": 30
+  },
+  {
+   "name": "Wild pie",
+   "label": "Wild pie (Slayer +5)",
+   "skills": [
+    "Slayer"
+   ],
+   "flat": 5,
+   "percent": 0.0,
+   "static": false
+  },
+  {
+   "name": "Wild pie",
+   "label": "Wild pie (Ranged +4)",
+   "skills": [
+    "Ranged"
+   ],
+   "flat": 4,
+   "percent": 0.0,
+   "static": false
+  },
+  {
+   "name": "Wilder pie",
+   "label": "Wilder pie (Slayer +6, held 6 minutes)",
+   "skills": [
+    "Slayer"
+   ],
+   "flat": 6,
+   "percent": 0.0,
+   "static": true,
+   "minutes": 6
+  },
+  {
+   "name": "Wilder pie",
+   "label": "Wilder pie (Ranged +5)",
+   "skills": [
+    "Ranged"
+   ],
+   "flat": 5,
+   "percent": 0.0,
+   "static": false
   }
  ]
 }
