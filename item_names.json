@@ -9,6 +9,14 @@
 "name": "White candle",
 "config": "UNLIT_CANDLE"
 },
+"41": {
+"name": "Steel arrowheads",
+"config": "STEEL_ARROWHEADS"
+},
+"43": {
+"name": "Adamant arrowheads",
+"config": "ADAMANT_ARROWHEADS"
+},
 "52": {
 "name": "Shaft",
 "config": "ARROW_SHAFT"
@@ -261,6 +269,10 @@
 "name": "Raw shark",
 "config": "RAW_SHARK"
 },
+"384": {
+"name": "Raw shark",
+"config": "CERT_RAW_SHARK"
+},
 "385": {
 "name": "Shark",
 "config": "SHARK"
@@ -288,6 +300,10 @@
 "438": {
 "name": "Tin ore",
 "config": ""
+},
+"440": {
+"name": "Iron ore",
+"config": "IRON_ORE"
 },
 "444": {
 "name": "Gold ore",
@@ -452,6 +468,18 @@
 "1249": {
 "name": "Dragon spear",
 "config": "DRAGON_SPEAR"
+},
+"1381": {
+"name": "Staff of air",
+"config": "STAFF_OF_AIR"
+},
+"1383": {
+"name": "Staff of water",
+"config": "STAFF_OF_WATER"
+},
+"1385": {
+"name": "Staff of earth",
+"config": "STAFF_OF_EARTH"
 },
 "1387": {
 "name": "Staff of fire",
@@ -637,6 +665,14 @@
 "name": "Cowhide",
 "config": "COW_HIDE"
 },
+"1741": {
+"name": "Leather",
+"config": "LEATHER"
+},
+"1743": {
+"name": "Hard leather",
+"config": "HARD_LEATHER"
+},
 "1747": {
 "name": "Black dragonhide",
 "config": "DRAGONHIDE_BLACK"
@@ -736,6 +772,10 @@
 "2349": {
 "name": "Bronze bar",
 "config": ""
+},
+"2351": {
+"name": "Iron bar",
+"config": "IRON_BAR"
 },
 "2353": {
 "name": "Steel bar",
@@ -856,6 +896,10 @@
 "3024": {
 "name": "Super restore (4)",
 "config": "_4DOSE2RESTORE"
+},
+"3028": {
+"name": "Super restore (2)",
+"config": "_2DOSE2RESTORE"
 },
 "3034": {
 "name": "Agility potion (3)",
@@ -1509,9 +1553,17 @@
 "name": "Blue boater",
 "config": "STRAWBOATER_BLUE"
 },
+"7329": {
+"name": "Red firelighter",
+"config": "GNOMISH_FIRELIGHTER_RED"
+},
 "7364": {
 "name": "Studded body (t)",
 "config": "STUDDED_BODY_TRIM_FUR"
+},
+"7388": {
+"name": "Wizard robe skirt (t)",
+"config": "BLUE_SKIRT_TRIM"
 },
 "7390": {
 "name": "Wizard robe top (g)",
@@ -1613,9 +1665,17 @@
 "name": "Lunar ring",
 "config": "LUNAR_RING"
 },
+"9143": {
+"name": "Adamant bolts",
+"config": "XBOWS_CROSSBOW_BOLTS_ADAMANTITE"
+},
 "9190": {
 "name": "Emerald bolt tips",
 "config": "XBOWS_BOLT_TIPS_EMERALD"
+},
+"9193": {
+"name": "Dragonstone bolt tips",
+"config": "XBOWS_BOLT_TIPS_DRAGONSTONE"
 },
 "9194": {
 "name": "Onyx bolt tips",
@@ -1693,6 +1753,18 @@
 "name": "Black helm (h3)",
 "config": "TRAIL_HERALDIC_HELM_3_BLACK"
 },
+"10312": {
+"name": "Black helm (h4)",
+"config": "TRAIL_HERALDIC_HELM_4_BLACK"
+},
+"10316": {
+"name": "Bob shirt (red)",
+"config": "TRAIL_BOB_SHIRT_RED"
+},
+"10326": {
+"name": "Purple firelighter",
+"config": "TRAIL_GNOMISH_FIRELIGHTER_PURPLE"
+},
 "10327": {
 "name": "White firelighter",
 "config": ""
@@ -1716,6 +1788,10 @@
 "10448": {
 "name": "Guthix cloak",
 "config": "TRAIL_GUTHIX_CLOAK"
+},
+"10452": {
+"name": "Saradomin mitre",
+"config": "TRAIL_SARADOMIN_MITRE"
 },
 "10456": {
 "name": "Zamorak mitre",
@@ -1852,6 +1928,10 @@
 "13006": {
 "name": "Dragon gauntlets",
 "config": "HVH_DRAGON_GAUNTLETS"
+},
+"13081": {
+"name": "Black crossbow",
+"config": "TRAIL_BLACK_CROSSBOW"
 },
 "13566": {
 "name": "Jennica's ring",
@@ -2041,6 +2121,10 @@
 "name": "Zamorak arrows",
 "config": ""
 },
+"19169": {
+"name": "Black platelegs (h1)",
+"config": "TRAIL_HERALDIC_PLATELEGS_1_BLACK"
+},
 "19194": {
 "name": "Adamant platebody (h2)",
 "config": "TRAIL_HERALDIC_PLATEBODY_2_ADAMANT"
@@ -2056,6 +2140,10 @@
 "19463": {
 "name": "Blessed dragonhide chaps (Armadyl)",
 "config": "TRAIL_ARMADYL_CHAPS"
+},
+"19467": {
+"name": "Holy biscuits",
+"config": "TRAIL_BISCUITS"
 },
 "19475": {
 "name": "Pollnivneach Teleport",
@@ -2085,6 +2173,10 @@
 "name": "Armadyl page 1",
 "config": "HOLY_BOOK_A_PAGE1"
 },
+"19607": {
+"name": "Armadyl page 4",
+"config": "HOLY_BOOK_A_PAGE4"
+},
 "19609": {
 "name": "Ancient page 2",
 "config": "HOLY_BOOK_ZS_PAGE2"
@@ -2092,6 +2184,14 @@
 "19610": {
 "name": "Ancient page 3",
 "config": "HOLY_BOOK_ZS_PAGE3"
+},
+"19621": {
+"name": "Meerkat scroll (Fetch Casket)",
+"config": "LORE_FETCH_CASKET"
+},
+"19622": {
+"name": "Meerkats pouch",
+"config": "LORE_MEERKATS"
 },
 "19675": {
 "name": "Herbicide",
@@ -2276,6 +2376,10 @@
 "21776": {
 "name": "Shards of Armadyl",
 "config": ""
+},
+"21778": {
+"name": "Banite ore",
+"config": "MAH5_BANE_ORE"
 },
 "22332": {
 "name": "Wicked hood",
@@ -2776,6 +2880,26 @@
 "31525": {
 "name": "Honourable kyzaj",
 "config": "TMF_KYZAJ_70_HONOURED"
+},
+"31590": {
+"name": "Magic golem head",
+"config": "TRH19_MAGIC_HEAD"
+},
+"31591": {
+"name": "Magic golem torso",
+"config": "TRH19_MAGIC_BODY"
+},
+"31592": {
+"name": "Magic golem legs",
+"config": "TRH19_MAGIC_LEGS"
+},
+"31593": {
+"name": "Magic golem gloves",
+"config": "TRH19_MAGIC_HANDS"
+},
+"31594": {
+"name": "Magic golem boots",
+"config": "TRH19_MAGIC_FEET"
 },
 "31814": {
 "name": "Exoskeleton headband inventory",
@@ -3357,6 +3481,10 @@
 "name": "Abandoned gorajan trailblazer head",
 "config": "TRH103_ABANDONED_HEAD"
 },
+"38533": {
+"name": "Abandoned gorajan trailblazer legs",
+"config": "TRH103_ABANDONED_LEGS"
+},
 "38534": {
 "name": "Abandoned gorajan trailblazer hands",
 "config": "TRH103_ABANDONED_HANDS"
@@ -3368,6 +3496,14 @@
 "38540": {
 "name": "Occult gorajan trailblazer feet",
 "config": "TRH103_OCCULT_FEET"
+},
+"38541": {
+"name": "Warped gorajan trailblazer head",
+"config": "TRH103_WARPED_HEAD"
+},
+"38542": {
+"name": "Warped gorajan trailblazer body",
+"config": "TRH103_WARPED_BODY"
 },
 "38602": {
 "name": "Sea shell",
@@ -3533,6 +3669,10 @@
 "name": "Heka",
 "config": "OZAN2_TOMB_RELIC_HET"
 },
+"40681": {
+"name": "Anti-poison totem",
+"config": "RAND_REWARD_ANTI_POISON_TOTEM_POCKET"
+},
 "40840": {
 "name": "Decorated farming urn (empty)",
 "config": "URNS_FARMING5_RUNE"
@@ -3573,6 +3713,10 @@
 "name": "Stalker essence",
 "config": "STALKER_ESSENCE"
 },
+"41802": {
+"name": "Gu'Tanoth Teleport",
+"config": "TRAIL_SCROLL_GUTANOTHTELEPORT"
+},
 "41948": {
 "name": "Gilded cavalier",
 "config": "TRAIL17_CAVALIER_GILDED"
@@ -3584,6 +3728,10 @@
 "42249": {
 "name": "Raw sailfish",
 "config": "DSF_RAW_SAILFISH"
+},
+"42250": {
+"name": "Raw sailfish",
+"config": "CERT_DSF_RAW_SAILFISH"
 },
 "42251": {
 "name": "Sailfish",
@@ -3953,9 +4101,21 @@
 "name": "Bane bar",
 "config": ""
 },
+"44844": {
+"name": "Elder rune bar",
+"config": "ELDER_RUNE_BAR"
+},
+"45970": {
+"name": "Masterwork melee platebody",
+"config": "MASTERWORK_PLATEBODY"
+},
 "45991": {
 "name": "Glorious bar",
 "config": ""
+},
+"46003": {
+"name": "Masterwork rivets",
+"config": "MASTERWORK_RIVETS"
 },
 "47069": {
 "name": "Smithing autoheater",
@@ -3973,17 +4133,37 @@
 "name": "Small bladed mithril salvage",
 "config": "BLADED_SALVAGE_MITHRIL_SMALL"
 },
+"47200": {
+"name": "Medium bladed mithril salvage",
+"config": "BLADED_SALVAGE_MITHRIL_MEDIUM"
+},
 "47230": {
 "name": "Medium plated mithril salvage",
 "config": "PLATED_SALVAGE_MITHRIL_MEDIUM"
+},
+"47234": {
+"name": "Huge plated mithril salvage",
+"config": "PLATED_SALVAGE_MITHRIL_HUGE"
 },
 "47240": {
 "name": "Medium bladed adamant salvage",
 "config": "BLADED_SALVAGE_ADAMANT_MEDIUM"
 },
+"47248": {
+"name": "Small spiky adamant salvage",
+"config": "SPIKY_SALVAGE_ADAMANT_SMALL"
+},
+"47268": {
+"name": "Small plated adamant salvage",
+"config": "PLATED_SALVAGE_ADAMANT_SMALL"
+},
 "47270": {
 "name": "Medium plated adamant salvage",
 "config": "PLATED_SALVAGE_ADAMANT_MEDIUM"
+},
+"47274": {
+"name": "Huge plated adamant salvage",
+"config": "PLATED_SALVAGE_ADAMANT_HUGE"
 },
 "47280": {
 "name": "Medium bladed rune salvage",
@@ -4052,6 +4232,10 @@
 "47925": {
 "name": "Codex page",
 "config": "DINO_AGILITY_CURRENCY"
+},
+"47949": {
+"name": "Raw arcane apoterrasaur meat",
+"config": "CERT_DINO_GAME_CREATURE_MEAT_RAW_1"
 },
 "48022": {
 "name": "Dinosaur hide",
@@ -4281,6 +4465,146 @@
 "name": "Chronotes",
 "config": "ARCH_CURRENCY_CHRONOTES"
 },
+"49446": {
+"name": "Animal furs",
+"config": "ARCH_MATERIAL_ANIMAL_FURS"
+},
+"49448": {
+"name": "Fossilised bone",
+"config": "ARCH_MATERIAL_FOSSILISED_BONE"
+},
+"49450": {
+"name": "Goldrune",
+"config": "ARCH_MATERIAL_GOLDRUNE"
+},
+"49452": {
+"name": "Leather scraps",
+"config": "ARCH_MATERIAL_LEATHER_SCRAPS"
+},
+"49454": {
+"name": "Orthenglass",
+"config": "ARCH_MATERIAL_ORTHENGLASS"
+},
+"49456": {
+"name": "Samite silk",
+"config": "ARCH_MATERIAL_SAMITE_SILK"
+},
+"49458": {
+"name": "Soapstone",
+"config": "ARCH_MATERIAL_SOAPSTONE"
+},
+"49460": {
+"name": "Third Age iron",
+"config": "ARCH_MATERIAL_THIRD_AGE_IRON"
+},
+"49462": {
+"name": "Vellum",
+"config": "ARCH_MATERIAL_VELLUM"
+},
+"49464": {
+"name": "White oak",
+"config": "ARCH_MATERIAL_WHITE_OAK"
+},
+"49466": {
+"name": "Aetherium alloy",
+"config": "ARCH_MATERIAL_AETHERIUM_ALLOY"
+},
+"49468": {
+"name": "Armadylean yellow",
+"config": "ARCH_MATERIAL_ARMADYLEAN_YELLOW"
+},
+"49470": {
+"name": "Quintessence",
+"config": "ARCH_MATERIAL_QUINTESSENCE"
+},
+"49472": {
+"name": "Stormguard steel",
+"config": "ARCH_MATERIAL_STORMGUARD_STEEL"
+},
+"49474": {
+"name": "Wings of War",
+"config": "ARCH_MATERIAL_WINGS_OF_WAR"
+},
+"49476": {
+"name": "Malachite green",
+"config": "ARCH_MATERIAL_MALACHITE_GREEN"
+},
+"49478": {
+"name": "Mark of the Kyzaj",
+"config": "ARCH_MATERIAL_MARK_OF_THE_KYZAJ"
+},
+"49480": {
+"name": "Vulcanised rubber",
+"config": "ARCH_MATERIAL_VULCANISED_RUBBER"
+},
+"49482": {
+"name": "Warforged bronze",
+"config": "ARCH_MATERIAL_WARFORGED_BRONZE"
+},
+"49484": {
+"name": "Yu'biusk clay",
+"config": "ARCH_MATERIAL_YUBIUSK_CLAY"
+},
+"49486": {
+"name": "Cobalt blue",
+"config": "ARCH_MATERIAL_COBALT_BLUE"
+},
+"49488": {
+"name": "Everlight silvthril",
+"config": "ARCH_MATERIAL_EVERLIGHT_SILVTHRIL"
+},
+"49490": {
+"name": "Keramos",
+"config": "ARCH_MATERIAL_KERAMOS"
+},
+"49492": {
+"name": "Star of Saradomin",
+"config": "ARCH_MATERIAL_STAR_OF_SARADOMIN"
+},
+"49494": {
+"name": "White marble",
+"config": "ARCH_MATERIAL_WHITE_MARBLE"
+},
+"49496": {
+"name": "Cadmium red",
+"config": "ARCH_MATERIAL_CADMIUM_RED"
+},
+"49498": {
+"name": "Chaotic brimstone",
+"config": "ARCH_MATERIAL_CHAOTIC_BRIMSTONE"
+},
+"49500": {
+"name": "Demonhide",
+"config": "ARCH_MATERIAL_DEMONHIDE"
+},
+"49502": {
+"name": "Eye of Dagon",
+"config": "ARCH_MATERIAL_EYE_OF_DAGON"
+},
+"49504": {
+"name": "Hellfire metal",
+"config": "ARCH_MATERIAL_HELLFIRE_METAL"
+},
+"49506": {
+"name": "Ancient vis",
+"config": "ARCH_MATERIAL_ANCIENT_VIS"
+},
+"49508": {
+"name": "Blood of Orcus",
+"config": "ARCH_MATERIAL_BLOOD_OF_ORCUS"
+},
+"49510": {
+"name": "Imperial steel",
+"config": "ARCH_MATERIAL_IMPERIAL_STEEL"
+},
+"49512": {
+"name": "Tyrian purple",
+"config": "ARCH_MATERIAL_TYRIAN_PURPLE"
+},
+"49514": {
+"name": "Zarosian insignia",
+"config": "ARCH_MATERIAL_ZAROSIAN_INSIGNIA"
+},
 "49517": {
 "name": "Ancient gravel",
 "config": ""
@@ -4461,6 +4785,10 @@
 "name": "'XP Capacitor' blueprint (untradeable)",
 "config": "ARCH_STORMGUARD_UNTRADEABLE_BLUEPRINT_ITEM_XP_STORAGE"
 },
+"50177": {
+"name": "Ancient weapon gizmo",
+"config": "INVENT_ANCIENT_WEAPON_GIZMO"
+},
 "50423": {
 "name": "Remototem middle",
 "config": "DINO_TOTEM_REMOTE_PIECE_2"
@@ -4504,6 +4832,26 @@
 "50533": {
 "name": "Penguin spy device",
 "config": "PENG_SPY_DEVICE"
+},
+"50686": {
+"name": "Carbon black",
+"config": "ARCH_MATERIAL_CARBON_BLACK"
+},
+"50688": {
+"name": "Compass rose",
+"config": "ARCH_MATERIAL_COMPASS_ROSE"
+},
+"50690": {
+"name": "Dragon metal",
+"config": "ARCH_MATERIAL_DRAGON_METAL"
+},
+"50692": {
+"name": "Felt",
+"config": "ARCH_MATERIAL_FELT"
+},
+"50694": {
+"name": "Orgone",
+"config": "ARCH_MATERIAL_ORGONE"
 },
 "50696": {
 "name": "Volcanic ash",
@@ -4765,6 +5113,14 @@
 "name": "Oak wood spirit",
 "config": "WOODCUTTING_WOOD_SPIRIT_OAK"
 },
+"54920": {
+"name": "Acadia wood spirit",
+"config": "WOODCUTTING_WOOD_SPIRIT_ACADIA"
+},
+"54921": {
+"name": "Mahogany wood spirit",
+"config": "WOODCUTTING_WOOD_SPIRIT_MAHOGANY"
+},
 "54923": {
 "name": "Magic wood spirit",
 "config": "WOODCUTTING_WOOD_SPIRIT_MAGIC"
@@ -4929,6 +5285,10 @@
 "name": "Greater ensouled cloth",
 "config": "GREATER_ENSOULED_CLOTH"
 },
+"55621": {
+"name": "Ensouled thread",
+"config": "ENSOULED_THREAD"
+},
 "55622": {
 "name": "Greater ensouled thread",
 "config": "GREATER_ENSOULED_THREAD"
@@ -4952,6 +5312,10 @@
 "55631": {
 "name": "Powerful memento",
 "config": "NECRO_POWERFUL_MEMENTO"
+},
+"55635": {
+"name": "Regular ritual candle",
+"config": "REGULAR_RITUAL_CANDLE"
 },
 "55636": {
 "name": "Greater ritual candle",
@@ -5141,6 +5505,14 @@
 "name": "Sanguine matter",
 "config": "HAVENSILVER_SANGUINE_MATTER"
 },
+"60333": {
+"name": "Colossal bone",
+"config": "WENDLE_GIANT_BOSS_PRAYER_BONE"
+},
+"60336": {
+"name": "Magic skull mask",
+"config": "WENDLE_GIANT_BOSS_SKULL_CROWN"
+},
 "60338": {
 "name": "Silver spines",
 "config": "WENDLE_HEDGEHOG_BOSS_SPINE_SILVER"
@@ -5160,6 +5532,26 @@
 "60691": {
 "name": "Antisanguine (2)",
 "config": "_2DOSEANTISANGUINE"
+},
+"61699": {
+"name": "Burnt umber",
+"config": "ARCH_MATERIAL_BURNT_UMBER"
+},
+"61701": {
+"name": "Ivory",
+"config": "ARCH_MATERIAL_IVORY"
+},
+"61703": {
+"name": "Cashmere",
+"config": "ARCH_MATERIAL_CASHMERE"
+},
+"61705": {
+"name": "Triskelion",
+"config": "ARCH_MATERIAL_TRISKELION"
+},
+"61707": {
+"name": "Banded limestone",
+"config": "ARCH_MATERIAL_BANDED_LIMESTONE"
 },
 "61709": {
 "name": "Mossy peat",
