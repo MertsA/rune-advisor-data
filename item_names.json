@@ -2845,6 +2845,10 @@
 "name": "Superior leviathan ring (worn)",
 "config": "POP2_TANK_RING_UNTRADEABLE_USED"
 },
+"30656": {
+"name": "Reinforced slayer helmet",
+"config": "SLAYER_HELMET_ALLCOMBATS_TIER1"
+},
 "30776": {
 "name": "Ultra-growth potion (1)",
 "config": "MOLE2_GROWTHPOTION_1"
@@ -3208,6 +3212,10 @@
 "34269": {
 "name": "Hooded thieving cape (t)",
 "config": "SKILLCAPE_THIEVING_TRIMMED_HOODED"
+},
+"34279": {
+"name": "Hooded mining cape (t)",
+"config": "SKILLCAPE_MINING_TRIMMED_HOODED"
 },
 "34283": {
 "name": "Hooded fishing cape (t)",
