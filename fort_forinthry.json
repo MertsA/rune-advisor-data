@@ -1,0 +1,559 @@
+{
+ "source": "RuneScape Wiki: Fort Forinthry and the '<Building> tiers' templates; xp an hour from the Construction training guide (CC BY-NC-SA 3.0)",
+ "buildings": {
+  "Workshop": {
+   "var": "PLAYER_FORT_BUILDING_WORKSHOP",
+   "done": [],
+   "start": [
+    "New Foundations"
+   ],
+   "tiers": [
+    {
+     "tier": 1,
+     "level": 1,
+     "xp": 2304,
+     "materials": {
+      "Wooden frame": 8,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Access to the Fort Forinthry Construction training method.",
+      "Experience in Construction for using the Construction hotspots in the fort is increased by 5%.",
+      "Inventor's workbench.",
+      "Archaeologist's workbench and material storage container.",
+      "Furnace, two anvils, and two forges."
+     ],
+     "xp_per_hour": 28800
+    },
+    {
+     "tier": 2,
+     "level": 35,
+     "xp": 17280,
+     "materials": {
+      "Teak frame": 20,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Everything from tier 1.",
+      "Experience in Construction for using the Construction hotspots in the fort is increased by 10%.",
+      "Remote access to managing machines by Invention Machines."
+     ],
+     "xp_per_hour": 96000
+    },
+    {
+     "tier": 3,
+     "level": 75,
+     "xp": 110592,
+     "materials": {
+      "Yew frame": 48,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Everything from tier 2.",
+      "Experience in Construction for using the Construction hotspots in the fort is increased by 15%.",
+      "Power capacity of machines is increased by 25%."
+     ],
+     "xp_per_hour": 288000
+    }
+   ]
+  },
+  "Town Hall": {
+   "var": "PLAYER_FORT_BUILDING_TOWNHALL",
+   "done": [
+    "New Foundations"
+   ],
+   "tiers": [
+    {
+     "tier": 1,
+     "level": 10,
+     "xp": 4320,
+     "materials": {
+      "Oak frame": 10,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Collect rested experience while offline or skilling in the fort, which can be transferred to bonus experience.",
+      "  Every 100 points of rested experience yields bonus experience equivalent to a small prismatic fallen star.",
+      "One rested experience generated per 15 minutes logged out from anywhere.",
+      "  Exiting to the RuneScape Lobby is enough to accumulate rested experience in this way.",
+      "  Only uninterrupted time accumulates rested experience; the timer starts from zero after logging out.",
+      "One rested experience every three minutes of skilling in the fort.",
+      "Cap of 500 rested experience held.",
+      "Access to Copperpot the banker in the centre of the fort.",
+      "Ability to change tree decor to seasons with Zoe.",
+      "Access to a bank chest."
+     ],
+     "xp_per_hour": 43200
+    },
+    {
+     "tier": 2,
+     "level": 45,
+     "xp": 25344,
+     "materials": {
+      "Maple frame": 22,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Everything from tier 1.",
+      "Rate of rested experience while skilling in the fort is increased to two rested experience every three minutes.",
+      "Cap of held rested experience is increased to 1,000."
+     ],
+     "xp_per_hour": 128000
+    },
+    {
+     "tier": 3,
+     "level": 80,
+     "xp": 167040,
+     "materials": {
+      "Magic frame": 60,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Everything from tier 2.",
+      "Rate of rested experience while skilling in the fort is increased to three rested experience every three minutes.",
+      "Cap of held rested experience is increased to 1,500."
+     ],
+     "xp_per_hour": 397714
+    }
+   ]
+  },
+  "Chapel": {
+   "var": "PLAYER_FORT_BUILDING_CHAPEL",
+   "done": [
+    "New Foundations"
+   ],
+   "tiers": [
+    {
+     "tier": 1,
+     "level": 15,
+     "xp": 4320,
+     "materials": {
+      "Oak frame": 10,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Bank chest.",
+      "Altar and Chapel Burners.",
+      "200% experience in Prayer when offering ashes or bones at the altar.",
+      "Chapel Burners last for 15 seconds with 3% chance to save offerings at the altar."
+     ],
+     "xp_per_hour": 43200
+    },
+    {
+     "tier": 2,
+     "level": 55,
+     "xp": 35712,
+     "materials": {
+      "Acadia frame": 24,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Everything from tier 1.",
+      "Prayer experience from using the altar is increased to 250%.",
+      "Duration of Chapel Burners is increased to 18 seconds with 6% chance to save offerings at the altar."
+     ],
+     "xp_per_hour": 165333
+    },
+    {
+     "tier": 3,
+     "level": 90,
+     "xp": 165600,
+     "materials": {
+      "Elder frame": 50,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Everything from tier 2.",
+      "Prayer experience from using the altar is increased to 300%.",
+      "Duration of Chapel Burners is increased to 21 seconds with 10% chance to save offerings at the altar.",
+      "Prayer book swap is added to the altar.",
+      "Ability to change the decor to other gods."
+     ],
+     "xp_per_hour": 552000
+    }
+   ]
+  },
+  "Command Centre": {
+   "var": "PLAYER_FORT_BUILDING_COMMAND_CENTRE",
+   "done": [
+    "New Foundations"
+   ],
+   "tiers": [
+    {
+     "tier": 1,
+     "level": 25,
+     "xp": 7488,
+     "materials": {
+      "Willow frame": 12,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Player-owned port voyage success chance is increased by 3%.",
+      "Anachronia Table.",
+      "Miscellania Table.",
+      "Ports Table.",
+      "Research notes."
+     ],
+     "xp_per_hour": 62400
+    },
+    {
+     "tier": 2,
+     "level": 70,
+     "xp": 59904,
+     "materials": {
+      "Yew frame": 26,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Everything from tier 1.",
+      "Player-owned port voyage success chance is increased by further 3%, for a total of 6% improvement.",
+      "Five additional Anachronia base camp workers.",
+      "Chronotes cost for Archaeology research is reduced by 3%."
+     ],
+     "xp_per_hour": 288000
+    },
+    {
+     "tier": 3,
+     "level": 99,
+     "xp": 264960,
+     "materials": {
+      "Elder frame": 80,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Everything from tier 2.",
+      "Player-owned port voyage success chance is increased by further 4%, for a total of 10% improvement.",
+      "Five additional Anachronia base camp workers, for a total of ten extra.",
+      "Ability to boost and hold Miscellania approval rating through the Miscellania Table.",
+      "  Cost 750 gp per subject per day.",
+      "  Maximum of seven days can be purchased at once.",
+      "  Increases approval rating to 100% instantly and keeps it there for the purchased days.",
+      "Archaeology research speed is increased by 3%."
+     ],
+     "xp_per_hour": 552000
+    }
+   ]
+  },
+  "Kitchen": {
+   "var": "PLAYER_FORT_BUILDING_KITCHEN",
+   "done": [
+    "New Foundations"
+   ],
+   "start": [
+    "Murder on the Border"
+   ],
+   "tiers": [
+    {
+     "tier": 1,
+     "level": 25,
+     "xp": 7488,
+     "materials": {
+      "Willow frame": 12,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Access to the range, sink, and bank chest in the Kitchen.",
+      "Slashing or passing spiderwebs or their Wilderness variants will never fail again."
+     ],
+     "xp_per_hour": 62400
+    },
+    {
+     "tier": 2,
+     "level": 50,
+     "xp": 32736,
+     "materials": {
+      "Acadia frame": 22,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Everything from tier 1.",
+      "3% reduced chance to burn food while cooking in the Kitchen.",
+      "Access to the Rodney's Independent Trading Co from the Kitchen."
+     ],
+     "xp_per_hour": 165333
+    },
+    {
+     "tier": 3,
+     "level": 85,
+     "xp": 139200,
+     "materials": {
+      "Magic frame": 50,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Everything from tier 2.",
+      "5% increased base Cooking experience while cooking in the Kitchen.",
+      "Access to a soup creation station for creating port soups."
+     ],
+     "xp_per_hour": 397714
+    }
+   ]
+  },
+  "Guardhouse": {
+   "var": "PLAYER_FORT_BUILDING_GUARDHOUSE",
+   "done": [
+    "New Foundations"
+   ],
+   "start": [
+    "Unwelcome Guests"
+   ],
+   "tiers": [
+    {
+     "tier": 1,
+     "level": 40,
+     "xp": 16128,
+     "materials": {
+      "Maple frame": 14,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "+1% damage dealt on Slayer assignments. This is increased to +2% if the target is an undead.",
+      "2% increased spawn chance for elite monsters."
+     ],
+     "xp_per_hour": 128000
+    },
+    {
+     "tier": 2,
+     "level": 65,
+     "xp": 48672,
+     "materials": {
+      "Mahogany frame": 26,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Everything from tier 1.",
+      "5% increased ushabti capture rate.",
+      "2% further increased spawn chance for elite monsters, for a total of 4% improvement."
+     ],
+     "xp_per_hour": 234000
+    },
+    {
+     "tier": 3,
+     "level": 95,
+     "xp": 231840,
+     "materials": {
+      "Elder frame": 70,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Everything from tier 2.",
+      "Ultimate abilities have a 3% chance per hit caused by them to execute non-boss Slayer targets. Doesn't apply to the damage hits from Sunshine.",
+      "10% increased damage against non-boss Slayer targets below 25% life points.",
+      "2% further increased spawn chance for elite monsters, for a total of 6% improvement."
+     ],
+     "xp_per_hour": 552000
+    }
+   ]
+  },
+  "Grove": {
+   "var": "PLAYER_FORT_BUILDING_GROVE",
+   "done": [
+    "New Foundations",
+    "Unwelcome Guests"
+   ],
+   "tiers": [
+    {
+     "tier": 1,
+     "level": 50,
+     "xp": 2304,
+     "materials": {
+      "Wooden frame": 8,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Access to normal and oak trees in the Woodcutters' Grove.",
+      "Ability to store wood spirits in the wood boxes.",
+      "Log Piles in the Woodcutters' Grove can be used to deposit logs directly to the bank.",
+      "Bird's nests and crystal geodes found whilst woodcutting are automatically placed into the backpack."
+     ],
+     "xp_per_hour": 28800
+    },
+    {
+     "tier": 2,
+     "level": 50,
+     "xp": 17280,
+     "materials": {
+      "Teak frame": 20,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Everything from tier 1.",
+      "Access to willow trees, yew trees, and ivy in the Woodcutters' Grove.",
+      "Access to a fairy ring (BJP) in the Woodcutters' Grove.",
+      "Access to a Farming tree patch in the Woodcutters' Grove.",
+      "Bird's nests with items in them and crystal geodes can be stored in the wood boxes.",
+      "Bird's nests and crystal geodes found whilst woodcutting are automatically stored in the wood boxes."
+     ],
+     "xp_per_hour": 96000
+    },
+    {
+     "tier": 3,
+     "level": 60,
+     "xp": 89856,
+     "materials": {
+      "Mahogany frame": 48,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Everything from tier 2.",
+      "Access to an elder tree in the Woodcutters' Grove.",
+      "Bird's nests obtained from woodcutting after completing this upgrade have improved rewards.",
+      "Ability to obtain Imcando hatchet fragments from bird's nests.",
+      "Thurgo can create Imcando hatchets with all four Imcando hatchet fragments and additional materials."
+     ],
+     "xp_per_hour": 234000
+    }
+   ]
+  },
+  "Ranger's Workroom": {
+   "var": "PLAYER_FORT_BUILDING_RANGERS_WORKROOM",
+   "done": [
+    "New Foundations"
+   ],
+   "start": [
+    "Dead and Buried"
+   ],
+   "tiers": [
+    {
+     "tier": 1,
+     "level": 50,
+     "xp": 20832,
+     "materials": {
+      "Acadia frame": 14,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "2% chance for the workroom to save resources while fletching various weaponsWhich items? and ammo (arrows, bolts, and darts).",
+      "1% chance to fletch an extra bundle of arrow shafts in the workroom.",
+      "Access to a bank chest.",
+      "Access to a spinning wheel.",
+      "Access to a fletching workbench.",
+      "Access to a ranged target located a little north-west of the building."
+     ],
+     "xp_per_hour": 165333
+    },
+    {
+     "tier": 2,
+     "level": 65,
+     "xp": 44928,
+     "materials": {
+      "Mahogany frame": 24,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Everything from tier 1.",
+      "1% chance to fletch an extra bundle of ranged ammo and headless arrows in the workroom.",
+      "2% chance to fletch strung bows when fletching unstrung bows in the workroom."
+     ],
+     "xp_per_hour": 234000
+    },
+    {
+     "tier": 3,
+     "level": 80,
+     "xp": 116928,
+     "materials": {
+      "Magic frame": 42,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Everything from tier 2.",
+      "5% increase to earned Fletching XP while inside the ranger's workroom.",
+      "  The increase is added as base experience, enabling other experience boosts to stack multiplicatively with this one.",
+      "Unlocked Wisdom of Anima perks can be toggled via the fletching workbench to take effect inside the workroom.",
+      "With Wisdom of Anima enabled, dinarrows are imbued with great efficiency but award little XP."
+     ],
+     "xp_per_hour": 397714
+    }
+   ]
+  },
+  "Botanist's Workbench": {
+   "var": "PLAYER_FORT_BUILDING_BOTANISTS_WORKBENCH",
+   "done": [
+    "New Foundations",
+    "Ancient Awakening"
+   ],
+   "tiers": [
+    {
+     "tier": 1,
+     "level": 54,
+     "xp": 5952,
+     "materials": {
+      "Acadia frame": 4,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Access to Granny Rowan's Herblore services.",
+      "Granny Rowan can now decant your potions and blubbers for you."
+     ],
+     "xp_per_hour": 165333
+    },
+    {
+     "tier": 2,
+     "level": 78,
+     "xp": 18432,
+     "materials": {
+      "Yew frame": 8,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Everything from tier 1.",
+      "Granny Rowan has a limited stock of tradeable Herblore supplies available for purchase.",
+      "You are now able to receive unnoted vials of water from the Botanist's Workbench."
+     ],
+     "xp_per_hour": 288000
+    },
+    {
+     "tier": 3,
+     "level": 92,
+     "xp": 39744,
+     "materials": {
+      "Elder frame": 12,
+      "Stone wall segment": 6
+     },
+     "benefits": [
+      "Everything from tier 2.",
+      "Granny Rowan will prepare overloads and overload salves for you, allowing you to make them in larger quantities at the Botanist's Workbench."
+     ],
+     "xp_per_hour": 552000
+    }
+   ]
+  }
+ },
+ "extras": {
+  "Eternal reinforcement": {
+   "level": 105,
+   "xp": 499200,
+   "materials": {
+    "Eternal frame": 65,
+    "Stone wall segment": 6
+   },
+   "repeatable": true,
+   "note": "needs a building at tier 3; reinforces one at random",
+   "xp_per_hour": 891429
+  },
+  "Fort Forinthry lodestone": {
+   "level": 1,
+   "xp": 1100,
+   "materials": {
+    "Limestone brick": 10
+   }
+  },
+  "Side gate": {
+   "level": 50,
+   "xp": 1100,
+   "materials": {
+    "Stone wall segment": 5
+   },
+   "note": "needs the Grove at tier 1"
+  },
+  "Eastern border wall": {
+   "level": 1,
+   "xp": 3360,
+   "materials": {
+    "Stone wall segment": 6,
+    "Logs": 6
+   },
+   "note": "needs Unwelcome Guests; before the Grove"
+  }
+ }
+}
