@@ -1,0 +1,581 @@
+{
+ "source": "RuneScape Wiki: Anachronia base camp, its '<Building> tiers' templates, and Dream of Iaia (CC BY-NC-SA 3.0)",
+ "buildings": {
+  "Town Hall": {
+   "var": "DINO_BASE_CAMP_BUILDING_TIER_TOWNHALL",
+   "tiers": [
+    {
+     "tier": 1,
+     "needs": {},
+     "levels": {},
+     "resources": {
+      "WOOD": 1000,
+      "VINES": 1000,
+      "STONE": 1000
+     },
+     "items": {},
+     "benefits": [
+      "Allows construction for all tier 1 buildings in base camp",
+      "Attracts new visitors to the island",
+      "General store assistant",
+      "Compacted resources 100 each"
+     ]
+    },
+    {
+     "tier": 2,
+     "needs": {
+      "Storehouse": 1,
+      "Sleeping Quarters": 1
+     },
+     "levels": {},
+     "resources": {
+      "WOOD": 20000,
+      "VINES": 20000,
+      "STONE": 20000
+     },
+     "items": {},
+     "benefits": [
+      "Allows construction for all tier 2 buildings in base camp",
+      "Attracts new visitors to the island",
+      "Armour store assistant",
+      "Weapon store assistant",
+      "Compacted resources 200 each"
+     ]
+    },
+    {
+     "tier": 3,
+     "needs": {
+      "Storehouse": 2,
+      "Sleeping Quarters": 2
+     },
+     "levels": {},
+     "resources": {
+      "WOOD": 70000,
+      "VINES": 70000,
+      "STONE": 70000
+     },
+     "items": {},
+     "benefits": [
+      "Allows construction for all tier 3 buildings in base camp",
+      "Attracts new visitors to the island",
+      "Gem store assistant",
+      "Rune store assistant",
+      "Compacted resources 400 each"
+     ]
+    }
+   ]
+  },
+  "Storehouse": {
+   "var": "DINO_BASE_CAMP_BUILDING_TIER_STOREHOUSE",
+   "tiers": [
+    {
+     "tier": 1,
+     "needs": {
+      "Town Hall": 1
+     },
+     "levels": {},
+     "resources": {
+      "VINES": 3000,
+      "PELTS": 3000,
+      "STONE": 3000
+     },
+     "items": {},
+     "benefits": [
+      "Maximum resources increased to 25,000 per type"
+     ]
+    },
+    {
+     "tier": 2,
+     "needs": {
+      "Town Hall": 2
+     },
+     "levels": {},
+     "resources": {
+      "VINES": 22000,
+      "PELTS": 22000,
+      "STONE": 22000
+     },
+     "items": {},
+     "benefits": [
+      "Maximum resources increased to 80,000 per type"
+     ]
+    },
+    {
+     "tier": 3,
+     "needs": {
+      "Town Hall": 3
+     },
+     "levels": {},
+     "resources": {
+      "VINES": 75000,
+      "PELTS": 75000,
+      "STONE": 75000
+     },
+     "items": {},
+     "benefits": [
+      "Maximum resources increased to 150,000 per type"
+     ]
+    }
+   ]
+  },
+  "Sleeping Quarters": {
+   "var": "DINO_BASE_CAMP_BUILDING_TIER_SLEEPING_QUARTERS",
+   "tiers": [
+    {
+     "tier": 1,
+     "needs": {
+      "Town Hall": 1,
+      "Storehouse": 1
+     },
+     "levels": {},
+     "resources": {
+      "WOOD": 10000,
+      "LEAVES": 10000,
+      "PELTS": 10000
+     },
+     "items": {},
+     "benefits": [
+      "Workers increased by 5"
+     ]
+    },
+    {
+     "tier": 2,
+     "needs": {
+      "Town Hall": 2,
+      "Storehouse": 2
+     },
+     "levels": {},
+     "resources": {
+      "WOOD": 65000,
+      "LEAVES": 65000,
+      "PELTS": 65000
+     },
+     "items": {},
+     "benefits": [
+      "Workers increased by further 15"
+     ]
+    },
+    {
+     "tier": 3,
+     "needs": {
+      "Town Hall": 3,
+      "Storehouse": 3
+     },
+     "levels": {},
+     "resources": {
+      "WOOD": 130000,
+      "LEAVES": 130000,
+      "PELTS": 130000
+     },
+     "items": {},
+     "benefits": [
+      "Workers increased by further 30"
+     ]
+    }
+   ]
+  },
+  "Spa": {
+   "var": "DINO_BASE_CAMP_BUILDING_TIER_SPA",
+   "tiers": [
+    {
+     "tier": 1,
+     "needs": {
+      "Town Hall": 1,
+      "Storehouse": 1
+     },
+     "levels": {
+      "Agility": 40
+     },
+     "resources": {
+      "WOOD": 7500,
+      "LEAVES": 7500,
+      "CLAY": 7500
+     },
+     "items": {},
+     "benefits": [
+      "Agility base experience gain increased by 5% on Anachronia",
+      "Unlocks the salt-water, thermal, and mud treatments (same effects as Oo'glog pools)"
+     ]
+    },
+    {
+     "tier": 2,
+     "needs": {
+      "Town Hall": 2,
+      "Storehouse": 2
+     },
+     "levels": {
+      "Agility": 70
+     },
+     "resources": {
+      "WOOD": 60000,
+      "LEAVES": 60000,
+      "CLAY": 60000
+     },
+     "items": {},
+     "benefits": [
+      "Agility base experience gain increased by 7% on Anachronia"
+     ]
+    },
+    {
+     "tier": 3,
+     "needs": {
+      "Town Hall": 3,
+      "Storehouse": 3
+     },
+     "levels": {
+      "Agility": 90
+     },
+     "resources": {
+      "WOOD": 120000,
+      "LEAVES": 120000,
+      "CLAY": 120000
+     },
+     "items": {
+      "Essential oils": 1
+     },
+     "benefits": [
+      "Agility base experience gain increased by 10% on Anachronia",
+      "Spa pool effect lasts 50% longer, or are 50% more effective where applicable"
+     ]
+    }
+   ]
+  },
+  "Hunter Lodge": {
+   "var": "DINO_BASE_CAMP_BUILDING_TIER_HUNTER_LODGE",
+   "tiers": [
+    {
+     "tier": 1,
+     "needs": {
+      "Town Hall": 1,
+      "Storehouse": 1
+     },
+     "levels": {
+      "Hunter": 40
+     },
+     "resources": {
+      "WOOD": 7500,
+      "LEAVES": 7500,
+      "PELTS": 7500
+     },
+     "items": {},
+     "benefits": [
+      "10% chance of gathering additional Woodcutting resources in Big Game Hunter"
+     ]
+    },
+    {
+     "tier": 2,
+     "needs": {
+      "Town Hall": 2,
+      "Storehouse": 2
+     },
+     "levels": {
+      "Hunter": 70
+     },
+     "resources": {
+      "WOOD": 60000,
+      "LEAVES": 60000,
+      "PELTS": 60000
+     },
+     "items": {},
+     "benefits": [
+      "Big Game Hunter creatures now take an extra 2.4 seconds to catch you"
+     ]
+    },
+    {
+     "tier": 3,
+     "needs": {
+      "Town Hall": 3,
+      "Storehouse": 3
+     },
+     "levels": {
+      "Hunter": 90
+     },
+     "resources": {
+      "WOOD": 120000,
+      "LEAVES": 120000,
+      "PELTS": 120000
+     },
+     "items": {
+      "Reinforced dinosaur pelt": 1
+     },
+     "benefits": [
+      "One of the 3 types of frogs is removed at the start of each Big Game encounter"
+     ]
+    }
+   ]
+  },
+  "Slayer Lodge": {
+   "var": "DINO_BASE_CAMP_BUILDING_TIER_SLAYER_LODGE",
+   "tiers": [
+    {
+     "tier": 1,
+     "needs": {
+      "Town Hall": 1,
+      "Storehouse": 1
+     },
+     "levels": {
+      "Slayer": 40
+     },
+     "resources": {
+      "VINES": 7500,
+      "STONE": 7500,
+      "CLAY": 7500
+     },
+     "items": {},
+     "benefits": [
+      "+1% damage boost on Anachronia"
+     ]
+    },
+    {
+     "tier": 2,
+     "needs": {
+      "Town Hall": 2,
+      "Storehouse": 2
+     },
+     "levels": {
+      "Slayer": 70
+     },
+     "resources": {
+      "VINES": 60000,
+      "STONE": 60000,
+      "CLAY": 60000
+     },
+     "items": {},
+     "benefits": [
+      "+3% damage boost on Anachronia"
+     ]
+    },
+    {
+     "tier": 3,
+     "needs": {
+      "Town Hall": 3,
+      "Storehouse": 3
+     },
+     "levels": {
+      "Slayer": 90
+     },
+     "resources": {
+      "VINES": 120000,
+      "STONE": 120000,
+      "CLAY": 120000
+     },
+     "items": {
+      "Dinosaur tooth": 1
+     },
+     "benefits": [
+      "+6% damage boost on Anachronia",
+      "Slayer helmet stand – grants the bonus of the slayer helmet across Gielinor without needing to wear it when a helmet is placed on the stand"
+     ]
+    }
+   ]
+  },
+  "Player Lodge": {
+   "var": "DINO_BASE_CAMP_BUILDING_TIER_PLAYER_LODGE",
+   "tiers": [
+    {
+     "tier": 1,
+     "needs": {
+      "Town Hall": 1,
+      "Storehouse": 1
+     },
+     "levels": {
+      "Construction": 40
+     },
+     "resources": {
+      "VINES": 12000,
+      "PELTS": 12000,
+      "CLAY": 12000
+     },
+     "items": {},
+     "benefits": [
+      "Increases chance of finding building resources on Anachronia by 10%."
+     ]
+    },
+    {
+     "tier": 2,
+     "needs": {
+      "Town Hall": 2,
+      "Storehouse": 2
+     },
+     "levels": {
+      "Construction": 70
+     },
+     "resources": {
+      "VINES": 75000,
+      "PELTS": 75000,
+      "CLAY": 75000
+     },
+     "items": {},
+     "benefits": [
+      "Player Lodge restores health, prayer and summoning points when the player is standing inside.",
+      "When standing inside, the Player Lodge lowers the base life point regeneration cycle from 6 seconds to 1.8 seconds. This does not stack with Rapid Heal or Rapid Renewal; the most powerful effect takes priority.",
+      "When at full health when standing in the Player Lodge, the player regenerates 10% of the maximum prayer and summoning points during the life point regeneration cycle. The frequency will be affected by Rapid Renewal.",
+      "Ability to modify house teletabs to become Anachronia tablets to teleport to the Player Lodge."
+     ]
+    },
+    {
+     "tier": 3,
+     "needs": {
+      "Town Hall": 3,
+      "Storehouse": 3
+     },
+     "levels": {
+      "Construction": 90
+     },
+     "resources": {
+      "VINES": 150000,
+      "PELTS": 150000,
+      "CLAY": 150000
+     },
+     "items": {
+      "Dinosaur rib bone": 1
+     },
+     "benefits": [
+      "Skillcape rack – grants a passive skillcape perk effect without needing to wear it."
+     ]
+    }
+   ]
+  }
+ },
+ "one_off": {
+  "Bank chest": {
+   "var": "DINO_BASE_CAMP_BUILDING_TIER_BANK_CHEST",
+   "needs": {
+    "Town Hall": 1
+   },
+   "resources": {
+    "WOOD": 500,
+    "STONE": 500
+   },
+   "items": {},
+   "benefits": [
+    "A bank chest at the Town Hall"
+   ]
+  },
+  "Lodestone": {
+   "var": "DINO_BASE_CAMP_BUILDING_TIER_LODESTONE",
+   "needs": {
+    "Town Hall": 1
+   },
+   "resources": {
+    "STONE": 150,
+    "CLAY": 150
+   },
+   "items": {},
+   "benefits": [
+    "The Anachronia lodestone"
+   ]
+  },
+  "Remote totem access point": {
+   "var": "DINO_BASE_CAMP_BUILDING_TIER_TOTEM",
+   "needs": {
+    "Town Hall": 1
+   },
+   "resources": {
+    "STONE": 150000,
+    "VINES": 150000,
+    "WOOD": 150000
+   },
+   "items": {
+    "Remototem": 1
+   },
+   "benefits": [
+    "Change any totem on Anachronia remotely, from the base camp"
+   ]
+  },
+  "Deposit box (Western)": {
+   "var": "DINO_BASE_CAMP_BUILDING_DEPOSIT_BOX_1",
+   "needs": {
+    "Town Hall": 1
+   },
+   "resources": {
+    "WOOD": 30000,
+    "STONE": 30000
+   },
+   "items": {},
+   "benefits": [
+    "A deposit box (western)"
+   ]
+  },
+  "Deposit box (North-eastern)": {
+   "var": "DINO_BASE_CAMP_BUILDING_DEPOSIT_BOX_2",
+   "needs": {
+    "Town Hall": 1
+   },
+   "resources": {
+    "WOOD": 30000,
+    "STONE": 30000
+   },
+   "items": {},
+   "benefits": [
+    "A deposit box (north-eastern)"
+   ]
+  },
+  "Deposit box (South-eastern)": {
+   "var": "DINO_BASE_CAMP_BUILDING_DEPOSIT_BOX_3",
+   "needs": {
+    "Town Hall": 1
+   },
+   "resources": {
+    "WOOD": 30000,
+    "STONE": 30000
+   },
+   "items": {},
+   "benefits": [
+    "A deposit box (south-eastern)"
+   ]
+  },
+  "Deposit box (Central)": {
+   "var": "DINO_BASE_CAMP_BUILDING_DEPOSIT_BOX_4",
+   "needs": {
+    "Town Hall": 1
+   },
+   "resources": {
+    "WOOD": 30000,
+    "STONE": 30000
+   },
+   "items": {},
+   "benefits": [
+    "A deposit box (central)"
+   ]
+  }
+ },
+ "workers": {
+  "start": 10,
+  "Sleeping Quarters": [
+   5,
+   15,
+   30
+  ],
+  "Command Centre": {
+   "2": 5,
+   "3": 5
+  },
+  "per_hour": 60
+ },
+ "storehouse_cap": [
+  5000,
+  25000,
+  80000,
+  150000
+ ],
+ "dream_of_iaia": {
+  "stations": {
+   "Construction": "STONE",
+   "Crafting": "PELTS",
+   "Fishing": "CLAY",
+   "Fletching": "WOOD",
+   "Herblore": "LEAVES",
+   "Hunter": "VINES"
+  },
+  "build_level": 75,
+  "build_resources": 50000,
+  "build_stores": 135000,
+  "build_pays": 15000,
+  "resources_per_xp": 2,
+  "max_stored": 350000,
+  "xp_per_action": 175,
+  "ticks_per_action": 3,
+  "quest": "Extinction"
+ }
+}
