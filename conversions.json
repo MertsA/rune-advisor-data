@@ -1580,6 +1580,38 @@
    "other_skills": [],
    "facility": "Wendlewick fish farm food hatch",
    "conversion": true
+  },
+  {
+   "skill": "",
+   "output": "Raptor key",
+   "output_qty": 1.0,
+   "level": 1,
+   "xp": 0.0,
+   "ticks": 1.0,
+   "materials": [
+    [
+     "Raptor key part 1",
+     1.0
+    ],
+    [
+     "Raptor key part 2",
+     1.0
+    ],
+    [
+     "Raptor key part 3",
+     1.0
+    ],
+    [
+     "Raptor key part 4",
+     1.0
+    ]
+   ],
+   "members": true,
+   "quests": [],
+   "other_skills": [],
+   "facility": "Backpack (combine)",
+   "conversion": true,
+   "note": "the four parts used on each other (Raptor key page); parts drop on Slayer tasks only"
   }
  ],
  "note": " Sign of the porter, Mechanised chinchompa and Ultracompost rows added 2026-10-30 from their wiki pages. Fish farm feed (2026-11-22, the Fish farm page): any raw fish of a lower Fishing level than the pool's (Magnetic minnows excepted); listed for the lobster pool (below 40), the one pool the catch can't feed."
